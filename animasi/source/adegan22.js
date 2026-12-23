@@ -1,5 +1,5 @@
 // Scene 22 (318.2-333.1): the blanket becomes hills, the hills lead to the childhood bedroom. A whole night in one breath: everyone sleeps, one light does not.
-const I=require('./inti.js'),A=require('./alat2.js'),R=require('./kos.js'),J=require('./ranjang.js'),S=require('./desa.js'),{L,D,sj,ej,lin,ada,kf,jalur,lihat,goyang,bokeh,sinar,bintang,kaburKan,akhiri,kanvas,siluet,waktu,emas,amber}=I;
+const I=require('./inti.js'),A=require('./alat2.js'),AN=require('./anatomi.js'),R=require('./kos.js'),J=require('./ranjang.js'),S=require('./desa.js'),{L,D,sj,ej,lin,ada,kf,jalur,lihat,goyang,bokeh,sinar,bintang,kaburKan,akhiri,kanvas,siluet,waktu,emas,amber}=I;
 const {W,H,CX,CY,TAU,cl,lerp,sm,ease,mixc,rgb,pr,poly,wall,glow,at,st,disc,sR,rrct}=L;
 const LK=[321.5,322.5,323.5,324.5,325.5,326.5],DAHI=323.72;
 const kamera=(t,P,k=.8)=>{const v=jalur(t,P);return goyang(lihat(v.slice(0,3),v.slice(3,6),v[6]),t,k)};
@@ -41,7 +41,7 @@ function langkahB(o,t){const C=kamera(t,PB,.7),ph=Math.min(3,Math.max(0,fase(t))
 // ---------- C: the hand ----------
 function dahiC(o,t,op={}){const u=lin(t,323.4,325.2),k=ej(t,DAHI-.34,DAHI),p=ada(t,DAHI,324.75,.02,.5),K=J.atas(o,t,{cam:[.02,.06,lerp(1230,1420,u),lerp(-.05,.02,u)],hem:.27,w:1,anak:1,cahaya:.25,kucing:0,meja:0,gigil:lerp(.6,0,sj(t,DAHI,324.5)),demam:lerp(.8,.5,sj(t,DAHI,325)),dim:.2,pegang:1,muka:{sad:t<324.2,mouth:kf(t,[[323.6,-.35],[324.4,.15],[325,.3]]),ht:.04*Math.sin(t)}});
   o.save();const G=o.createRadialGradient(CX-500,-100,100,CX-500,-100,1500);G.addColorStop(0,'rgba(255,170,90,.2)');G.addColorStop(1,'rgba(255,150,90,0)');o.globalCompositeOperation='lighter';o.fillStyle=G;o.fillRect(0,0,W,H);o.restore();
-  const q=K.S(.012,-.115),X=lerp(q[0]+430,q[0],k),Y=lerp(q[1]-460,q[1],k),el=1+.012*Math.sin(t*2.2);A.tanganSil(o,X+16,Y+26,186*el,-2.25,{ly:4,lengan:.52,a:.0});o.save();o.globalAlpha=.34*k;o.filter='blur(14px) brightness(.2)';A.tanganSil(o,X+20,Y+34,186*el,-2.25,{ly:4,lengan:.52});o.filter='none';o.restore();A.tanganSil(o,X,Y,186*el,-2.25,{ly:4,lengan:.52,buka:.35,c:[[206,112,82],[116,54,62]],rims:[[-1.2,-1.4,[255,224,150],.9,1.9]]});
+  const q=K.S(.012,-.115),X=lerp(q[0]+430,q[0],k),Y=lerp(q[1]-460,q[1],k),el=1+.012*Math.sin(t*2.2);A.tanganSil(o,X+16,Y+26,186*el,-2.25,{ly:4,lengan:.52,a:.0});o.save();o.globalAlpha=.34*k;o.filter='blur(14px) brightness(.2)';A.tanganSil(o,X+20,Y+34,186*el,-2.25,{ly:4,lengan:.52});o.filter='none';o.restore();A.tanganSil(o,X,Y,186*el,-2.25,{ly:4,lengan:.60,pose:AN.campur('usap','datar',.35),bay:{a:.35,r:.12,x:.05,y:.10},c:[[206,112,82],[116,54,62]],rims:[[-1.2,-1.4,[255,224,150],.9,1.9]]});
   glow(o,q[0],q[1],520,[255,176,96],.2*p);for(let i=0;i<30;i++){const v=lin(t,DAHI+.02*i,DAHI+1.2+.02*i);if(v<=0||v>=1)continue;const a=i*2.4,R_=60+330*ease(v);glow(o,q[0]+R_*Math.cos(a),q[1]+R_*.8*Math.sin(a)-60*v,14,[255,226,160],.8*Math.sin(Math.PI*v))}
   for(const w of[0,.28]){const v=lin(t,DAHI+w,DAHI+w+1);if(v>0&&v<1){o.strokeStyle=rgb([255,220,160],.45*(1-v));o.lineWidth=7*(1-v)+1;o.beginPath();o.arc(q[0],q[1],120+560*ease(v),0,TAU);o.stroke()}}
   I.debu(o,t,46,[255,214,160],.6);return K}

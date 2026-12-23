@@ -8,7 +8,7 @@ const REL=[[198.6,[.1,1.5,-2.3,-.3,1.4,1.2,1100]],[204.9,[-1.3,1.5,-1.55,-.36,1.
 const kamera=t=>{const v=jalur(t,REL);return goyang(lihat(v.slice(0,3),v.slice(3,6),v[6]),t,.7)};
 const HX=(x,s=1)=>({rh:[.075,-1.03],lh:[-.075,-1.03]});
 // the cook reading the phone; m = mood
-function bacaHP(g,C,t,m={}){const P=K.berdiri(t,{rh:m.rh||[.085,-1.02],lh:[-.085,-1.02],rs:m.rs,ex:m.ex??0,ht:m.ht??.07,hy:m.hy??.015,nx:m.nx||0,...(m.p||{})});return K.koki(g,C,t,P,{warm:m.warm??.6,mouth:m.mouth??.3,sad:m.sad??0,talk:m.talk||0,blink:m.blink||0,dim:m.dim??.15,hati:m.hati||0,rims:[[0,-.95,[190,205,255],.55,.8],...(m.rims||[])],lagi:h=>K.hpPunggung(h,0,-1.09,0,1)})}
+function bacaHP(g,C,t,m={}){const P=K.berdiri(t,{rh:m.rh||[.085,-1.02],lh:[-.085,-1.02],rs:m.rs,ex:m.ex??0,ht:m.ht??.07,hy:m.hy??.015,nx:m.nx||0,...(m.p||{})});if(!m.rh)P.tr={tanpa:1};P.tl={tanpa:1};return K.koki(g,C,t,P,{warm:m.warm??.6,mouth:m.mouth??.3,sad:m.sad??0,talk:m.talk||0,blink:m.blink||0,dim:m.dim??.15,hati:m.hati||0,rims:[[0,-.95,[190,205,255],.55,.8],...(m.rims||[])],lagi:h=>K.hpPunggung(h,0,-1.09,0,1,1,[1,m.rh?0:1])})}
 // ---- A, E: the phone near the lens, kitchen behind ----
 const latar=(g,t,C)=>{const V=kanvas('lt14');K.belakang(V.g,C,t,{warm:.6,jarum:K.jarum(t)});K.bohlam(V.g,C,t,.6,1);kaburKan(g,V.c,13,1)};
 function hpA(o,t){const C=goyang(lihat([-.2+.1*(t-199),1.62,-1.9+.12*(t-199)],[.1,1.55,2.4],1050),t,1);latar(o,t,C);K.depan(o,t,C,.9,9);const n=A.tik(t,K1),u=sj(t,198.6,202.6),w=lerp(560,640,u),x=CX-70+70*u,y=690-40*u,rot=lerp(-.05,.03,u);

@@ -16,7 +16,7 @@ function jalan(t){const s=jarak(t),[x,z,dx,dz]=susur(JLN,s),v=jarak(t+.05)-jarak
 function orangnya(g,C,t){const q=jalan(t),duduk=ej(t,57.05,57.95),br=.008*Math.sin(t*1.8),hg=sj(t,47.95,49.5);let P,o={mouth:lerp(-.55,.3,sj(t,50.2,51.4)),sad:t<48.9,blink:kedip(t),dim:lerp(.55,.05,hg),aura:lerp(.45,.36,hg),auraC:mixc([176,190,255],[255,232,206],hg*(1-sj(t,57,59))),sc:1};
   const px=pr(C,q.x,0,q.z);if(px.D<.6)return;
   if(q.k<.02&&t<51.6){const nk=sj(t,48.15,48.9);P=pose({neck:[0,-1.45-br],head:[.012*Math.sin(t*.6)+.03*nk,-1.665-br],ht:.1*(1-nk)+.03*nk,ex:.05*nk,rh:[.205,-.8+br],lh:[-.205,-.8+br]})}
-  else if(duduk<=0){const samping=Math.abs(q.dx)>Math.abs(q.dz)*1.1;if(samping){const d=Math.sign(q.dx);P=L.walkP(q.ph,d);P.fd=d;if(d<0)P.lf=true;const m=1-q.k;for(const n of['rl','ll'])P[n]=P[n].map((v,i)=>lpP(v,[(n==='rl'?1:-1)*(i?.05:.035),i?-.02:-.4],m))}else{P=langkah(q.ph,q.k);o.back=q.dz>0;if(o.back){o.noheart=1;o.belakang=1}}}
+  else if(duduk<=0){const samping=Math.abs(q.dx)>Math.abs(q.dz)*1.1;if(samping){const d=Math.sign(q.dx);P=L.walkP(q.ph,d,{Lk:.66});P.fd=d;if(d<0)P.lf=true;const m=1-q.k;for(const n of['rl','ll'])P[n]=P[n].map((v,i)=>lpP(v,[(n==='rl'?1:-1)*(i?.05:.035),i?-.02:-.4],m))}else{P=langkah(q.ph,q.k,{Lk:.66});o.back=q.dz>0;if(o.back){o.noheart=1;o.belakang=1}}}
   else P=duduk_(t,duduk);
   bayang(g,C,q.x,q.z,.32,.42*(1-duduk));tokoh(g,C,q.x,0,q.z,P,t,{...o,rims:[[1.4*(t<52.05?1:0),-1.3,amber,(o.belakang?.16:.75)*hg*(1-sj(t,54,57)),1.7],[-1.2,-1.8,[150,176,255],.35,1.2]],shade:o.belakang?[mixc([255,186,140],[120,130,225],sj(t,52.8,54.4)),lerp(.14,.08,sj(t,52.8,54.4))]:[[100,116,225],.09*(1-hg)]})}
 const lpP=(a,b,k)=>[lerp(a[0],b[0],k),lerp(a[1],b[1],k)];

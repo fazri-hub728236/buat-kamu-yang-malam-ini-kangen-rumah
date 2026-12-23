@@ -1,7 +1,7 @@
 // Scene 44 (636.5-651): quiet steps to the front; the door opens on the night; the neighbour asks why the lamp is still on.
 const I=require('./inti.js'),A=require('./alat2.js'),JD=require('./jalandepan.js'),S12=require('./adegan12.js'),SR=require('./serangga.js'),A43=require('./adegan43.js'),T=require('./tiga.js'),{L,D,sj,ej,lin,ada,kf,jalur,lihat,goyang,kanvas,bokeh,sinar,siluet,sosok}=I;
 const {W,H,CX,CY,TAU,cl,lerp,sm,ease,mixc,rgb,pr,poly,wall,floor,floorY,glow,at,st,disc,sR,rrct,curtain}=L;
-const LK=[637.40,637.75,637.95,638.18,639.35,639.58,639.81,640.03,640.26],PJ=.43,BUKA=640.8;
+const AN=require('./anatomi.js'),LK=[637.40,637.75,637.95,638.18,639.35,639.58,639.81,640.03,640.26],PJ=.43,BUKA=640.8;
 // ---------- A: the hallway ----------
 const ZD=7.2,XL=1.25,CE=2.7;
 const kakiZ=(t,n)=>{let z=n*PJ*.5;for(let i=0;i<LK.length;i++)if(i%2===n)z=lerp(z,2.15+(i+1)*PJ,sm(cl((t-LK[i]+.30)/.30)));else if(i===0&&n===1);return z};
@@ -65,8 +65,9 @@ function lorong(o,t){const zb=badan(t),bk=ej(t,BUKA,BUKA+1.0),maju=ej(t,640.7,64
   for(const s of[-1,1]){const p=pr(C,s*.9,1.55,ZD-.05);sinar(o,p.x,p.y,Math.PI/2-s*.32,p.s*2.2,p.s*.36,p.s*.62,[255,196,120],.13)}
   // feet, body from behind
   const[za,ua]=KA(t),[zc,uc]=KB(t),br=.008*Math.sin(t*1.7),sw=.018*Math.sin((zb-2.15)/PJ*Math.PI),p=pr(C,sw+.0,0,zb),dim=1-maju*.0;
-  const bay=pr(C,0,.004,zb-.1);o.save();o.globalAlpha=.55;const sh=[[-.17,zb],[.17,zb],[.36,zb-2.0],[-.36,zb-2.0]].map(([x,z])=>pr(C,x,.004,Math.max(z,C.z+.45))),Gs=o.createLinearGradient(0,sh[0].y,0,sh[2].y);Gs.addColorStop(0,'rgba(12,2,16,.85)');Gs.addColorStop(1,'rgba(12,2,16,0)');o.fillStyle=Gs;I.jalurQ(o,sh);o.fill();o.restore();
-  for(const[z,u,s]of[[za,ua,-1],[zc,uc,1]].sort((a,b)=>b[0]-a[0])){const q=pr(C,s*.085,.0+.07*u,z);if(q.D<.4)continue;o.save();o.translate(q.x,q.y);o.scale(q.s,q.s);disc(o,'#a8604c',0,-.035,.046,.05);disc(o,'#7a3c3c',0,-.012,.05,.026);if(u>.05)disc(o,'#d99474',0,-.03+.02*u,.04,.05);st(o,.05,'#7a3c3c',[[0,-.06],[0,-.34]]);o.restore()}
+  o.save();o.globalAlpha=.13;for(let i=0;i<6;i++){const m=.05+.028*i,z1=zb+.16-.05*i,sh=[[-m,z1],[m,z1],[m*2.3,zb-2.0],[-m*2.3,zb-2.0]].map(([x,z])=>pr(C,x,.004,Math.max(z,C.z+.45))),Gs=o.createLinearGradient(0,sh[0].y,0,sh[2].y);Gs.addColorStop(0,'rgba(12,2,16,0)');Gs.addColorStop(.14,'rgba(12,2,16,1)');Gs.addColorStop(1,'rgba(12,2,16,0)');o.fillStyle=Gs;I.jalurQ(o,sh);o.fill()}o.restore();
+  // bare feet from behind: heel down, sole seen while the heel lifts; the shadow stays on the floor under them
+  for(const[z,u,s]of[[za,ua,-1],[zc,uc,1]].sort((a,b)=>b[0]-a[0])){const q=pr(C,s*.085,.05*u,z),q0=pr(C,s*.085,0,z);if(q.D<.4)continue;const F=q.s*.27;AN.bayangKaki(o,q0.x,q0.y,F*.8,.5,.05*u,.6);o.fillStyle='#6e363a';o.beginPath();AN.kapsul(o,[q.x,q.y-q.s*.46,0,q.s*.044],[q.x,q.y-F*(.34+.62*.7*u),0,q.s*.030]);o.fill();AN.kakiDepan(o,q.x,q.y,F,s,{bel:1,k:.7*u,isi:'#9a5648',garis:'#5e2a34',telapak:'#d99474',px:F})}
   if(p.D>.4){const tg=sj(t,640.42,640.8)*(1-sj(t,641.2,641.7));siluet(o,p.x,p.y-p.s*.02*Math.abs(Math.sin((zb-2.15)/PJ*Math.PI)),p.s*1.0,h=>{h.save();h.beginPath();h.rect(-2,-3,4,2.9);h.clip();sosok(h,{br,hx:sw*.6,ht:.03*Math.sin(t*1.3),kain:.012*Math.sin((zb)/PJ*Math.PI),L:[[-.28,-1.02],[-.24+.02*Math.sin(zb*7),-.78]],R:[[lerp(.29,.34,tg),-1.02],[lerp(.24,.40,tg),lerp(-.78,-1.06,tg)]]});h.restore()},{c1:[84,42,50],c2:[46,20,38],rims:[[0,-2.05,[255,206,130],.75,.5],[.34,-1.2,[255,190,110],lerp(.55,.85,bk),.34],[-.34,-1.2,[255,190,110],.55,.34],[.3,-.4,[255,180,104],.4,.3],[-.3,-.4,[255,180,104],.4,.3]]})}
   // a moth inside, dust in the light
   {const p=pr(C,.55+.2*Math.sin(t*1.1),1.72+.12*Math.sin(t*1.9),ZD-.5);o.save();o.translate(p.x,p.y);SR.ngengat(o,p.s*.045,t,{rot:.6*Math.sin(t*1.3),sd:2});o.restore()}

@@ -1,11 +1,12 @@
 // Parallel, resumable render. node potong.js <f0> <f1> [jobs] : segments of 90 frames, skipped when neither code nor range changed.
+// The grid is 0, 90, 180 ... with extra cuts where a part begins (BATAS), so every part is made of whole segments.
 const fs=require('fs'),path=require('path'),{spawn}=require('child_process'),crypto=require('crypto'),os=require('os');
-const SC=require('./urutan.js'),D=path.join(__dirname,'potongan'),N=90,[,,a='0',b='5400',j='7']=process.argv;fs.mkdirSync(D,{recursive:true});
+const SC=require('./urutan.js'),D=path.join(__dirname,'potongan'),N=90,BATAS=[5400,12700,20100],[,,a='0',b='5400',j='7']=process.argv;fs.mkdirSync(D,{recursive:true});
 const dep=(f,S=new Set())=>{if(S.has(f))return S;S.add(f);for(const m of fs.readFileSync(path.join(__dirname,f),'utf8').matchAll(/require\('\.\/([\w.]+)'\)/g))if(m[1]!=='urutan.js')dep(m[1],S);return S};
 const sidik={};const hash=n=>sidik[n]||(sidik[n]=(()=>{const h=crypto.createHash('sha1');for(const f of [...dep(`adegan${n}.js`)].sort())h.update(f+fs.readFileSync(path.join(__dirname,f)));return h.digest('hex').slice(0,12)})());
 const adeganDi=(f0,f1)=>SC.filter((s,i)=>{const s0=i?Math.round(SC[i-1][1]*30):0,s1=Math.round(s[1]*30);return s0<f1&&s1>f0}).map(s=>s[0]);
 const MF=path.join(D,'daftar.json'),M=fs.existsSync(MF)?JSON.parse(fs.readFileSync(MF)):{},Q=[];
-for(let f=+a;f<+b;f+=N){const e=Math.min(Math.round(SC[SC.length-1][1]*30),+b,f+N),k=String(f).padStart(5,'0'),h=adeganDi(f,e).map(hash).join('-'),o=path.join(D,k+'.mp4');if(M[k]===h&&fs.existsSync(o))continue;Q.push({f,e,k,h,o})}
+for(let f=+a,e;f<+b;f=e){e=Math.min(Math.round(SC[SC.length-1][1]*30),+b,(Math.floor(f/N)+1)*N,...BATAS.filter(x=>x>f));const k=String(f).padStart(5,'0'),h=adeganDi(f,e).map(hash).join('-')+(e-f===N?'':'/'+(e-f)),o=path.join(D,k+'.mp4');if(M[k]===h&&fs.existsSync(o))continue;Q.push({f,e,k,h,o})}
 // code changed: compare pixel fingerprints first, so a segment whose picture is the same is never rendered again
 const SF=path.join(D,'sidik.txt'),P={};if(fs.existsSync(SF))for(const l of fs.readFileSync(SF,'utf8').split('\n'))if(l.trim()){const[k,v]=JSON.parse(l);P[k]=v}
 const simpan=()=>{fs.writeFileSync(MF,JSON.stringify(M));fs.writeFileSync(SF,Object.keys(P).sort().map(k=>JSON.stringify([k,P[k]])).join('\n')+'\n')};

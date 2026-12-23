@@ -27,7 +27,7 @@ function keluarga(g,C,t,o={}){const d=o.diam||0,lam=o.lambai||0,n=x=>.02*Math.si
   D.kursi(g,C,KURSI,1.42,'#6a3142','#a05560');for(const x of[1.55,2.5,3.45])D.kursi(g,C,x,1.6,'#5a2a3c','#7a3f50');
   DUDUKI(g,C,1.55,1.42,ADIK,t,{h:.86,laugh:d<.5,ph:1,d:lerp(.3,-.6,d),R:[lerp(.24,.2,d)+n(1),lerp(-1.02+.1*Math.sin(t*3.1),-.9,d)-.5*lam],L:[-.22,-.92],tilt:lerp(.05*Math.sin(t*1.9),-.1,d)},.16);
   DUDUKI(g,C,2.5,1.42,BAPAK,t,{h:1,laugh:d<.5,ph:2,d:lerp(-.2,-.6,d),R:[.24,lerp(-1.0+.05*Math.sin(t*2.2),-.92,d)-.5*lam],L:[-.24,-.95],tilt:lerp(.03*Math.sin(t*1.3),-.08,d)});
-  DUDUKI(g,C,3.45,1.42,IBU,t,{h:.95,laugh:d<.5,ph:3,d:lerp(-.3,-.6,d),L:[-.26,lerp(-1.05+.07*Math.sin(t*2.7+1),-.93,d)-.45*lam],R:[.22,-.93],tilt:lerp(.04*Math.sin(t*1.6),-.09,d)},.3)}
+  DUDUKI(g,C,3.45,1.42,o.ibu||IBU,t,{h:.95,laugh:d<.5,ph:3,d:lerp(-.3,-.6,d),L:[-.26,lerp(-1.05+.07*Math.sin(t*2.7+1),-.93,d)-.45*lam],R:[.22,-.93],tilt:lerp(.04*Math.sin(t*1.6),-.09,d)},.3)}
 const mk=(g,c,x,y,r)=>disc(g,c,x,y,r,r*.5);
 const LAUK=[[1.12,.38,.17,'nasi'],[1.62,.3,.2,'sop'],[2.1,.62,.19,'ikan'],[2.12,.24,.16,'tempe'],[2.62,.36,.19,'sayur'],[3.1,.28,.15,'sambal'],[3.5,.44,.18,'telur'],[1.5,.72,.13,0],[2.5,.78,.13,0],[3.42,.76,.13,0]];
 function lauk(g,k,r,t){disc(g,'rgba(80,24,40,.35)',0,.005,r*1.18,r*.4);if(k==='sop'){rrct(g,'#e8a05c',-r*.95,-r*.95,r*1.9,r*1.0,r*.35);disc(g,'#c97a44',0,-r*.95,r*.95,r*.3);disc(g,'#ffd98a',0,-r*.95,r*.82,r*.24);for(let i=0;i<5;i++)disc(g,['#ef8a4a','#8fb45e','#fff0c8'][i%3],r*(-.5+i*.25),-r*(.93+.05*(i%2)),r*.1,r*.06);for(const s of[-1,1])st(g,r*.14,'#c97a44',[[s*r*.95,-r*.6],[s*r*1.18,-r*.62]]);return}

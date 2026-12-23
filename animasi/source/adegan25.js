@@ -5,7 +5,10 @@ const B1='Belum tidur. Kamu kenapa?',B2='Nggak apa-apa. Iseng aja.',B3='Kalau sa
 const RIW=[...A24.LAMA.slice(1),{s:A24.T2,saya:1,t:0}];
 // ---------- A: the room, the reply hangs in the air like a lamp ----------
 const PA=[[358,[-2.15,1.28,-.55,-2.25,.98,2,1000]],[359.8,[-1.95,1.36,-.6,-2.1,1.08,2,1010]],[362.2,[-1.75,1.3,-.35,-2.15,1.0,2,1060]]];
-function pegangHP(o,C,r,on=1){const p=pr(C,r.hem+.02,.9,1.52),s=p.s*.95,x=r.hx+r.r*1.75,y=r.hy+r.r*.12;glow(o,x,y,r.r*3.0,[205,220,255],.4*on);o.save();o.translate(x,y);o.rotate(.32);o.scale(s,s);K.hpPunggung(o,0,0,0,on);o.restore();sinar(o,x-r.r*.2,y,Math.PI+.05,r.r*1.6,r.r*.2,r.r*.75,[214,226,255],.3*on);return[x,y]}
+// the phone is held in front of the face; the elbow rests on the blanket
+function pegangHP(o,C,r,on=1){const p=pr(C,r.hem+.02,.9,1.52),s=p.s*.95,x=r.hx+r.r*1.75,y=r.hy+r.r*.12,AN=A.AN,R=r.r;glow(o,x,y,R*3.0,[205,220,255],.4*on);
+  const S_=[r.hx+R*1.02,r.hy+R*.98],E_=[x+R*.98,r.hy+R*1.22],w=[x+R*.36,y+R*.50],G=o.createLinearGradient(S_[0],S_[1],w[0],w[1]);G.addColorStop(0,'#aab4ea');G.addColorStop(1,'#eef1ff');o.fillStyle='rgba(12,10,50,.35)';AN.lenganDua(o,[S_[0]+4,S_[1]+8],[E_[0]+4,E_[1]+8],[w[0]+4,w[1]+8],R*.15,R*.135,R*.10);o.fillStyle=G;AN.lenganDua(o,S_,E_,w,R*.135,R*.12,R*.085);
+  o.save();o.translate(x,y);o.rotate(.32);o.scale(s,s);K.hpPunggung(o,0,0,0,on,1,[0,1]);o.restore();sinar(o,x-r.r*.2,y,Math.PI+.05,r.r*1.6,r.r*.2,r.r*.75,[214,226,255],.3*on);return[x,y]}
 function balonA(o,t){const C=A21.kamera(t,PA,.8),sn=ada(t,359.6,362.5,.4,.3),r=J.kamar3(o,C,t,{gigil:.45,demam:.55,tangan:0,muka:{sad:t<360.2,mouth:kf(t,[[358.4,-.35],[359.9,-.1],[360.3,.2],[361.5,.05],[362.2,-.2]]),blink:ada(t,359.2,359.34,.07,.09)},rim:[[.2,-.1,[214,226,255],.5,.9]]}),h=pegangHP(o,C,r);J.napas(o,r.hx+r.r*.4,r.hy+r.r*.6,r.r*1.2,t,1,{ph:1,dx:.3});
   // three dots hop out of the phone, then become words
   const bx=lerp(h[0],1010,ej(t,358.42,359)),by=lerp(h[1],330,ej(t,358.42,359))+9*Math.sin(t*1.7),fs=54,k=lin(t,TB1,TB1+.28);

@@ -18,7 +18,9 @@ const waktu=(t,K)=>{let s=K[0][0]+Math.min(0,t-K[0][0])*K[0][1];for(let i=1;i<K.
 const susur=(P,s)=>{for(let i=1;i<P.length;i++){const a=P[i-1],b=P[i],d=Math.hypot(b[0]-a[0],b[1]-a[1]);if(s<=d||i===P.length-1){const u=cl(s/d);return [lerp(a[0],b[0],u),lerp(a[1],b[1],u),(b[0]-a[0])/d,(b[1]-a[1])/d]}s-=d}};
 const panjang=P=>P.slice(1).reduce((a,b,i)=>a+Math.hypot(b[0]-P[i][0],b[1]-P[i][1]),0);
 // step cycle seen from the front or the back: feet lift in turn, phase follows the distance walked
-const langkah=(ph,k=1,o={})=>{const l=Math.max(0,Math.sin(ph))*.13*k,r=Math.max(0,-Math.sin(ph))*.13*k,y=-.022*Math.abs(Math.cos(ph))*k,w=.018*Math.sin(ph)*k;return pose({hip:[w,-.8+y],neck:[w*.6,-1.45+y],head:[w*.4,-1.68+y],rl:[[.055+w,-.41-r*.75],[.062,-.02-r]],ll:[[-.055+w,-.41-l*.75],[-.062,-.02-l]],rh:[.205,-.805+y-.09*Math.max(0,Math.sin(ph))*k],lh:[-.205,-.805+y-.09*Math.max(0,-Math.sin(ph))*k],...o})};
+// o.tilt = camera height / distance (planted feet stay on their spot while the body moves on), o.maju +1 towards the camera, -1 away
+const langkah=(ph,k=1,o={})=>{const N=L.anat(),Lk=o.Lk||.6,s=ph/Math.PI*Lk,tl=(o.tilt??.2)*(o.maju??1),J=[0,1].map(n=>{const j=N.jejak(s,Lk,n,{F:.15,geser:-N.MS,angkat:.075});return{z:(j.x-s)*k,y:j.y*k,k:cl(j.y*8+Math.max(0,j.th)*.9)*k}}),w=.020*Math.sin(ph)*k,y=.018*Math.cos(ph*2)*k,lg=(j,sd)=>{const x=sd*.060,Y=j.z*tl-j.y;return{f:{x,y:-Y,k:j.k*(o.maju<0?1:.5)},l:[[sd*.058+w*.6,lerp(-.8+y,Y,.5)-j.y*.9-.01],[x,Y-.045]]}},A_=lg(J[0],1),B_=lg(J[1],-1);
+  return pose({hip:[w,-.8+y],neck:[w*.6,-1.45+y],head:[w*.4,-1.68+y],rl:A_.l,ll:B_.l,fr:A_.f,fl:B_.f,rh:[.205,-.805+y-.07*Math.max(0,Math.sin(ph))*k],lh:[-.205,-.805+y-.07*Math.max(0,-Math.sin(ph))*k],...o})};
 // ---------- camera: eye, target, focal length ----------
 function lihat(e,q,f=1300,o={}){const dx=q[0]-e[0],dz=q[2]-e[2],yw=Math.atan2(dx,dz),d=Math.hypot(dx,dz),p=Math.atan2(e[1]-q[1],d);const C={x:e[0],y:e[1],z:e[2],f,o:CX,yw,yc:Math.cos(yw),ys:Math.sin(yw),hy:CY-f*Math.tan(p),calm:0};fin(C);C.roll=o.roll||0;return C}
 const goyang=(C,t,k=1)=>{const d={...C};d.x+=k*(.011*Math.sin(t*.83)+.005*Math.sin(t*2.1+1));d.y+=k*(.009*Math.sin(t*1.07+2)+.004*Math.sin(t*2.6));d.hy+=k*3*Math.sin(t*.9+1);d.yw+=k*.0016*Math.sin(t*.71+.4);d.yc=Math.cos(d.yw);d.ys=Math.sin(d.yw);return fin(d)};
@@ -27,7 +29,7 @@ const gulir=(g,r)=>{if(r){g.translate(CX,CY);g.rotate(r);const s=1+Math.abs(r)*1
 const siku=(n,h,side=1,a=.36,b=.33)=>{const dx=h[0]-n[0],dy=h[1]-n[1],d=Math.min(Math.hypot(dx,dy),a+b-.002),k=(a*a-b*b+d*d)/(2*d),q=Math.sqrt(Math.max(0,a*a-k*k)),L_=Math.hypot(dx,dy)||1,ux=dx/L_,uy=dy/L_;return [[n[0]+ux*k-uy*q*side,n[1]+uy*k+ux*q*side],[n[0]+ux*d,n[1]+uy*d]]};
 const lutut=(h,f,side=1)=>siku(h,f,side,.396,.394);
 // pose builder: hip, neck, head, feet and hands; elbows and knees are solved
-const pose=o=>{const P={hip:o.hip||[0,-.8],neck:o.neck||[0,-1.455],head:o.head||[0,-1.685],ht:o.ht||0,ex:o.ex||0,fd:o.fd||0,lf:o.lf??true,af:o.af};
+const pose=o=>{const P={hip:o.hip||[0,-.8],neck:o.neck||[0,-1.455],head:o.head||[0,-1.685],ht:o.ht||0,ex:o.ex||0,fd:o.fd||0,lf:o.lf??true,af:o.af,fr:o.fr,fl:o.fl,tr:o.tr,tl:o.tl,th:o.th};
   P.ra=o.ra||siku(P.neck,o.rh||[.15,-.82],o.rs??-1);P.la=o.la||siku(P.neck,o.lh||[-.15,-.82],o.ls??1);
   P.rl=o.rl||lutut(P.hip,o.rf||[.05,-.02],o.rk??-1);P.ll=o.ll||lutut(P.hip,o.lf_||[-.05,-.02],o.lk??1);return P};
 const hc=kan();
@@ -46,11 +48,13 @@ function siluet(g,x,y,s,draw,o={}){const h=sc.g,R=(o.r||1.3)*s,bx=Math.max(0,Mat
   h.setTransform(1,0,0,1,0,0);h.globalCompositeOperation='source-over';h.globalAlpha=1;h.clearRect(bx,by,w,q);h.save();h.beginPath();h.rect(bx,by,w,q);h.clip();h.save();h.translate(x,y);h.scale(s,s);h.lineCap=h.lineJoin='round';draw(h);h.restore();h.globalCompositeOperation='source-in';
   const G=h.createLinearGradient(x,by,x,ey);G.addColorStop(0,rgb(o.c1||[122,58,62]));G.addColorStop(1,rgb(o.c2||[74,34,56]));h.fillStyle=G;h.fillRect(bx,by,w,q);h.globalCompositeOperation='source-atop';
   for(const r of o.rims||[]){const X=x+r[0]*s,Y=y+r[1]*s,k=h.createRadialGradient(X,Y,0,X,Y,r[4]*s);k.addColorStop(0,rgb(r[2],r[3]));k.addColorStop(.5,rgb(r[2],r[3]*.35));k.addColorStop(1,rgb(r[2],0));h.fillStyle=k;h.fillRect(bx,by,w,q)}h.restore();g.drawImage(sc.c,bx,by,w,q,bx,by,w,q)}
+// elbow from the old control point: on the real limb, never a curve
+const siku2=(S,C,H_)=>[.22*S[0]+.56*C[0]+.22*H_[0],.22*S[1]+.56*C[1]+.22*H_[1]];
 // the person who calls: rounded head, loose shirt, sarong. arms are [elbow,hand] pairs
 function sosok(g,o={}){const br=o.br||0,hx=o.hx||0,lean=o.lean||0;g.save();g.lineCap=g.lineJoin='round';
-  g.fillStyle='#fff';g.beginPath();g.moveTo(-.15,-.86);g.quadraticCurveTo(-.19,-.5,-.155+(o.kain||0),-.13);g.quadraticCurveTo(0,-.09,.155+(o.kain||0),-.13);g.quadraticCurveTo(.19,-.5,.15,-.86);g.fill();for(const k of[-.07,.07]){g.strokeStyle='#fff';g.lineWidth=.06;g.beginPath();g.moveTo(k,-.2);g.lineTo(k*1.05,-.03);g.lineTo(k*1.6,-.025);g.stroke()}
+  g.fillStyle='#fff';g.beginPath();g.moveTo(-.15,-.86);g.quadraticCurveTo(-.19,-.5,-.155+(o.kain||0),-.13);g.quadraticCurveTo(0,-.09,.155+(o.kain||0),-.13);g.quadraticCurveTo(.19,-.5,.15,-.86);g.fill();{const N=L.anat();g.fillStyle='#fff';for(const k of[-1,1]){N.kakiDepan(g,k*.075,.0,.20,k,{isi:'#fff',polos:1,px:9,buka:.10});g.beginPath();N.kapsul(g,[k*.07,-.24,0,.036],[k*.075,-.06,0,.027]);g.fill()}}
   g.translate(lean*.1,0);g.beginPath();g.moveTo(-.08,-1.38-br);g.quadraticCurveTo(-.21,-1.34-br,-.2,-1.18);g.lineTo(-.175,-.76);g.quadraticCurveTo(0,-.71,.175,-.76);g.lineTo(.2,-1.18);g.quadraticCurveTo(.21,-1.34-br,.08,-1.38-br);g.fill();
-  for(const[a,s]of[[o.L||[[-.29,-1.0],[-.24,-.76]],-1],[o.R||[[.29,-1.0],[.24,-.76]],1]]){g.strokeStyle='#fff';g.lineWidth=.088;g.beginPath();g.moveTo(s*.165,-1.26-br);g.quadraticCurveTo(...a[0],...a[1]);g.stroke();disc(g,'#fff',...a[1],.052)}
+  for(const[a,s]of[[o.L||[[-.29,-1.0],[-.24,-.76]],-1],[o.R||[[.29,-1.0],[.24,-.76]],1]]){const N=L.anat(),S_=[s*.160,-1.27-br],h=a[1],e=siku2(S_,a[0],h),an=Math.atan2(h[1]-e[1],h[0]-e[0]),w=[h[0]-.03*Math.cos(an),h[1]-.03*Math.sin(an)],T0=g.getTransform(),O_=(s<0?o.tL:o.tR)||{},m=O_.m||s,A_=O_.ang??an;g.fillStyle='#fff';N.lenganDua(g,S_,e,w,.052,.043,.029);N.kecil(g,w[0],w[1],A_,.092*(O_.u||1),'#fff','#fff',O_.pose||'santai',{px:.092*Math.hypot(T0.a,T0.b),cermin:m<0,yaw:O_.yaw??N.putarT(A_,m,O_.jempol||[-s*.95,-.45]),telapak:O_.telapak})}
   g.lineWidth=.09;g.beginPath();g.moveTo(0,-1.36-br);g.lineTo(hx*.6,-1.46-br);g.stroke();g.save();g.translate(hx,-1.57-br);g.rotate(o.ht||0);disc(g,'#fff',0,0,.142,.158);g.beginPath();g.ellipse(0,-.045,.158,.13,0,0,TAU);g.fill();g.restore();g.restore()}
 // ---------- weather ----------
 const DR=Array.from({length:520},(_,i)=>({x:sR(i,901)*(W+300)-120,y:sR(i,902)*1400,l:i%4,v:.9+.25*sR(i,903)}));
@@ -92,4 +96,4 @@ function tetes(g,x,y,r,o={}){const a=o.a??1;if(a<=0)return;g.save();g.globalAlph
   g.save();path();g.clip();if(o.isi)o.isi(g,r);else{const q=g.createLinearGradient(0,-r*1.4,0,r);q.addColorStop(0,rgb(o.c1||[90,112,210],.35));q.addColorStop(.5,rgb(o.c2||[70,96,215],.55));q.addColorStop(1,rgb(o.c3||[206,224,255],.85));g.fillStyle=q;g.fillRect(-r*2,-r*3,r*4,r*5)}
   for(const[w,al]of[[.5,.1],[.28,.16],[.12,.34],[.04,.7]]){path();g.strokeStyle=rgb(o.tepi||[225,236,255],al);g.lineWidth=r*w;g.stroke()}g.restore();
   const kl=o.kilap??1;g.fillStyle=`rgba(255,255,255,${.9*kl})`;g.beginPath();g.ellipse(-r*.42,-r*.12,r*.13,r*.28,.35,0,TAU);g.fill();g.fillStyle=`rgba(255,255,255,${.55*kl})`;g.beginPath();g.arc(r*.4,r*.55,r*.09,0,TAU);g.fill();g.restore()}
-module.exports={VC0,waktu,susur,panjang,langkah,jalur3,L,D,kan,kanvas,bersih,sj,lin,ej,ada,kf,lpv,jalur,lihat,goyang,gulir,siku,lutut,pose,tokoh,bayang,kedip,siluet,sosok,hujan,riakHujan,debu,bokeh,sinar,bintang,kabur,kaburKan,cahaya4,mekar,vinyet,rias,kontras,akhiri,quad,jalurQ,amber,emas,dingin,gelas,tetes};
+module.exports={siku2,VC0,waktu,susur,panjang,langkah,jalur3,L,D,kan,kanvas,bersih,sj,lin,ej,ada,kf,lpv,jalur,lihat,goyang,gulir,siku,lutut,pose,tokoh,bayang,kedip,siluet,sosok,hujan,riakHujan,debu,bokeh,sinar,bintang,kabur,kaburKan,cahaya4,mekar,vinyet,rias,kontras,akhiri,quad,jalurQ,amber,emas,dingin,gelas,tetes};

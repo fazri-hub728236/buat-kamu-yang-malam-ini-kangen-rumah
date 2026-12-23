@@ -178,11 +178,97 @@ Set baru: dapur kos bersama, dunia di dalam wajan, ranjang sakit dari atas, kos-
 - **Aksi**: pesan diputar ulang di udara 407.4; jam membesar 412.3; kamera menyusuri benang cahaya balasan ke rumah yang gelap; satu tangan masih memegang HP, menunggu.
 - **Transisi**: cahaya HP memenuhi layar (420.93-423.33), bingkai bersih untuk 01.00.
 
+# Bagian 3 (423.33-670.0)
+
+Puncak perasaan seluruh video. Aturan tambahan: tidak ada bingkai yang sama dua kali berturut-turut, gelapnya benar-benar gelap (`kontras`), cahaya mekar hanya di sekitar sumber cahaya, dan setiap makhluk atau benda kecil yang dekat kamera digambar dengan sendi, kilap, dan bayangan. Orang yang merawat selalu siluet hangat, dari belakang, atau hanya tangan dan bayangan.
+
+## BAB 4: 01.00
+
+### 29. Galeri (423.33-438.7)
+- **Lapisan**: angka 01.00 di kaca HP; wajah tokoh di balik kaca; kamar dan hujan yang buram di belakangnya; ranjang dari atas; selimut bergelombang; kucing; debu; foto-foto melayang.
+- **Kamera**: dari dalam HP menembus kaca ke kamar; lalu tepat dari atas ranjang; lalu dari balik bahu; lalu meluncur di lorong foto.
+- **Aksi**: berbalik badan 425.60, selimut bergerak seperti ombak gelap; geser galeri 430.20, 431.10, 431.90, tiap geseran melempar foto keluar dari HP.
+- **Efek besar**: foto menjadi lorong bingkai melayang; kamera meluncur ke satu bingkai kecil bertanda 0:12.
+- **Transisi**: masuk ke dalam bingkai itu.
+
+### 30. Dua belas detik (438.7-453.0)
+- **Lapisan**: ruang makan; keluarga; uap; hujan di jendela dan lampu teras; bintik film; cahaya proyektor; tokoh tembus pandang; debu.
+- **Aksi**: diputar 438.70, "Sini, makan." siluet melambai ke kamera; diputar ulang 443.60 dan 445.90, tiap kali lebih lambat dan lebih dekat.
+- **Kamera**: genggam tangan dari sisi HP; lalu rendah di permukaan meja; lalu sangat dekat pada teh yang dituang dan sendok yang terlepas.
+- **Efek besar**: seluruh ruangan mundur menjadi garis cahaya lalu maju lagi.
+
+### 31. Sejak kapan (453.0-457.9)
+- **Tahan**: 453.03 semuanya membeku. Hanya kamera yang bergerak, menembus tetes teh, uap, dan sendok yang menggantung.
+- **Efek besar**: helai demi helai, rambut lelaki tua dan perempuan tua memutih dari akar ke ujung, serbuk putihnya jatuh seperti salju.
+
+### 32. Foto minggu lalu (457.9-477.0)
+- **Aksi**: foto dibuka 458.20, dicubit membesar; foto lama dan baru saling bergeser: pipi lebih tirus, punggung lebih bungkuk; kursi kosong 469.17 dengan baju di sandarannya, dalam seberkas cahaya.
+- **Efek besar**: "Di sini baik-baik aja": kamera menyelinap ke balik kertas foto, dua tangan saling menggenggam erat.
+
+### 33. Menghitung (477.0-489.0)
+- **Lapisan**: kipas angin dekat lensa; tokoh di ranjang dari lantai; lembar kalender; kereta; lentera; debu; hujan.
+- **Efek besar**: kalender pecah 480.70 menjadi badai kertas; kereta menembus lembaran, satu perjalanan pulang untuk tiap tahun; tiap tahun menyalakan lima lentera. Sepuluh baris, masing-masing lima. Detak jantung 488.03.
+
+### 34. Lima puluh hari (489.0-500.0)
+- **Tahan**: 492.13 badai jatuh serentak, kertas jadi debu, tersisa tepat 50 lentera (10 x 5) di gelap yang tidak berujung.
+- **Aksi**: 494.00 lentera terangkat pelan dan mengelilingi tokoh; takut berubah jadi sayang.
+
+### 35. Lima menit aja (500.0-512.0)
+- **Aksi**: satu lentera menjadi panggilan. Tokoh dan rumah duduk di satu bangku panjang, dari belakang lalu dari depan; ngobrol, tertawa, teh mengepul.
+- **Latar**: hujan berhenti, kereta jauh lewat, kota tenang.
+
+### 36. Suara yang masih bisa diputar (512.0-530.0)
+- **Efek besar**: gelombang suara video lama menjadi pegunungan bercahaya. Tokoh berjalan di punggungnya sampai puncak tertinggi, saat namanya dipanggil 521.91: lingkaran cahaya terbuka, orang tersayang dari bintang.
+- **Aksi**: "Putar aja" 525.00: gelombang mulai lagi, tenang, tanpa akhir.
+
+### 37. Pintu kamarmu (530.0-550.0)
+- **Aksi**: mata terpejam 530.60, selimut naik, 50 lentera menjadi bintang di jendela.
+- **Kamera**: 533.20 satu terbang tanpa putus: jendela, kota, rel, sungai, sawah berkabut, desa, lampu teras, lorong gelap.
+- **Efek besar**: pintu terbuka 538.60, segaris cahaya hangat tumbuh di lantai sampai ke ranjang kosong. **Tahan** di "Pintu kamarmu" 541.6.
+- **Transisi**: 547.60 debu di dalam cahaya menjadi jarum jam tua, 03.00.
+
+## BAB 5: 03.00
+
+### 38. Pelan-pelan (550.0-567.0)
+- **Lapisan**: kamar masa kecil yang sama dari Bab 3; bulan; ngengat; layang-layang; garis tinggi badan di kusen; tas sekolah; bola dari Bagian 1; debu.
+- **Aksi**: langkah berjinjit mulai 555.60, dilihat dari lantai di antara mainan.
+- **Efek besar**: "Padahal kasurnya kosong": sebentar ada anak dari cahaya yang tidur di sana, lalu tinggal kasurnya.
+
+### 39. Baju yang sudah terlipat (567.0-580.0)
+- **Aksi**: tangan merapikan sprei 567.60 dan 569.40, mengambil baju 573.40, melipat 576.00 dan 577.40.
+- **Efek besar**: di atas kain berlari sosok emas kecil: hari pertama sekolah, sepeda pertama, berangkat dengan koper.
+
+### 40. Dia tahu (580.0-594.0)
+- **Aksi**: duduk di pinggir ranjang 580.80; HP masih terbuka di "Lagi apa?".
+- **Efek besar**: layar terbelah, saling membelakangi: siluet di ranjang kosong, tokoh tidur jauh di kota, satu benang cahaya di antaranya.
+
+### 41. "Kamu sakit, ya?" (594.0-610.0)
+- **Aksi**: mengetik 596.00, huruf berdiri sebagai rumah kecil yang sama seperti adegan 24; dihapus mulai 604.00, padam satu per satu.
+- **Efek besar**: dua penghapusan berdampingan, milik tokoh dan milik rumah; huruf yang jatuh bertemu di tengah, di atas kota.
+
+### 42. Kata pertama (610.0-624.0)
+- **Efek besar**: suara 612.00 menjadi korsel hangat yang berputar mundur: dewasa, pelajar, anak, balita. Kata pertama melayang 619.50, ditangkap dua tangan, disimpan di dada sejak itu.
+
+### 43. Satu piring lagi (624.0-636.5)
+- **Efek besar**: meja dari atas 624.60, piring muncul melingkar seperti jam, malam demi malam, musim berganti di jendela, dan selalu ada satu piring lebih. **Tahan** 634.60: piring terakhir di kursi kosong.
+
+### 44. Ke depan sebentar (636.5-651.0)
+- **Lapisan**: lorong; pintu; jalan basah; rumah tetangga; pohon; kunang-kunang; ngengat; kucing; bulan.
+- **Aksi**: langkah 637.40, pintu 640.80, lampu teras; tetangga lewat dan bertanya; rumah lain mematikan lampunya satu per satu, tinggal yang ini.
+
+### 45. "Belum semua." (651.0-656.0)
+- **Tahan**: hanya bahu yang melunak, lalu benar-benar diam.
+- **Efek besar**: 654.60 lampu lebih terang, kamera naik, cahayanya berlari menyusuri jalan, sawah, sungai, rel, dan kota sampai ke satu jendela kecil. Detak jantung 655.00 di dua tempat sekaligus.
+- **Transisi**: cahaya naik ke dinding dan masuk ke jendela itu (656.4), kamera mendekat sampai 657.3, lalu larut ke rumah yang terasnya gelap.
+
+### 46. Tunggu sebentar, ya (656.0-670.0)
+- **Lapisan**: rumah dengan teras gelap; tokoh sendirian; bintang; rumput; embun; percik cahaya.
+- **Aksi**: percik cahaya yang sama dari Bagian 1 duduk di sebelahnya; berdua melihat ke cakrawala; 667.60 segaris biru fajar.
+- **Transisi**: bingkai bersih untuk 05.00.
+
 ## Garis besar bagian berikutnya
 
 | Bagian | Waktu | Jam | Isi | Yang harus tetap nyambung |
 |---|---|---|---|---|
-| Bab 4 | 423-543 | 01.00 | Video lama 12 detik dari meja makan. Rambut yang memutih, kursi kosong, hitungan hari. Tertidur. Sebuah pintu terbuka di rumah. | Keluarga yang sama seperti adegan 7 |
-| Bab 5 | 550-666 | 03.00 | Di rumah. Seseorang merapikan kasur kosong dan melipat baju. Dia tahu kamu bohong. Rahasia lampu teras dibuka di sini. | Lampu, pagar, dan pintu yang sama seperti adegan 2 dan 12 |
 | Bab 6 | 670-749 | 05.00 | Langit mulai biru, demam turun. Jujur lewat pesan. Menangis. Buat yang pesannya tidak akan dibalas: nyalakan lampu di kamar sendiri. | Kontak bernama hati dari adegan 11 |
 | Penutup | 753-822 | Fajar | Pertanyaan pembuka dijawab: kalimatnya saja yang berubah. Peluk diri. Nyalakan satu lampu, buat kamu. | Gelang cahaya dari adegan 2, kota dari adegan 1 |

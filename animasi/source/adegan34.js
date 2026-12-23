@@ -1,0 +1,14 @@
+// Scene 34 (489-500): not ten years, fifty days. The storm falls at once; fifty lanterns stay in the dark, 10 x 5. Then they let go and float around the character.
+const I=require('./inti.js'),Q5=require('./lima.js'),T=require('./tiga.js'),{L,sj,ej,lin,ada,lihat,goyang,pose,tokoh,kedip,bokeh}=I;const {W,H,CX,CY,TAU,cl,lerp,sm,ease,rgb,pr,glow,disc,sR}=L;const {orangnya}=require('./adegan33.js');
+// A: worm's eye, inside the eye of the storm
+function mata(o,t){const u=lin(t,488.6,491.9),C=goyang(lihat([lerp(-.75,-.35,u),lerp(.35,.55,u),lerp(-3.4,-3.05,u)],[0,lerp(3.5,2.7,u),-.4],820),t,.8);I.gulir(o,lerp(-.1,.05,u));Q5.gelap(o,C,t);Q5.badai(o,C,t,{lapis:1});Q5.kisi(o,C,t,{tali:1});Q5.rel(o,C,t);const p=orangnya(o,C,t,{ht:-.12});Q5.badai(o,C,t,{lapis:2,dekat:.7,am:.9});I.debu(o,t,50,[255,214,160],.7);return{x:p.x,y:p.y-p.s*1.68}}
+// B: straight on; absolutely still from 492.9 to 494
+const DEP=[0,1.9,-7.6,0,2.18,0,1210];
+function diam(o,t){const j=sj(t,491.0,492.1),k=ease(cl((t-Q5.LEPAS)/4.2)),C=lihat([0,lerp(1.9,1.75,k),lerp(DEP[2],-5.4,k)],[0,lerp(2.18,2.0,k),0],1210);if(t<492.1)C.z-=.25*(1-j),0;const dk=sj(t,492.13,492.9);Q5.gelap(o,C,Math.min(t,492.9),dk);const tl=1-sj(t,492.2,492.75);Q5.badai(o,C,t,{lapis:1});Q5.rel(o,C,t,tl);if(tl>0)o.save();
+  Q5.kisi(o,C,t<492.9?t:t<Q5.LEPAS?492.9:t,{tali:tl,diam:t>492.4&&t<Q5.LEPAS,lapis:t>Q5.LEPAS?1:0});if(tl>0)o.restore();const p=orangnya(o,C,t<492.9?t:Math.max(492.9,t-1.1*(t>=Q5.LEPAS)-(t<Q5.LEPAS?t-492.9:0)),{ht:-.05+.0*k});if(t>Q5.LEPAS)Q5.kisi(o,C,t,{tali:0,lapis:2});Q5.badai(o,C,t,{lapis:2,dekat:.9});return{x:p.x,y:p.y-p.s*1.6}}
+// C: the character turns to us, warm light on the face, fear becomes tenderness
+function lembut(o,t){const u=lin(t,496.9,500.6),a=lerp(.75,-.15,ease(u)),C=goyang(lihat([1.95*Math.sin(a),lerp(1.35,1.52,u),-1.5-2.5*Math.cos(a)],[lerp(.25,.1,u),1.52,-1.5],1080),t,.7);Q5.gelap(o,C,t,.7);Q5.kisi(o,C,t,{tali:0,lapis:1});const kd=sj(t,497.6,499.2),br=.008*Math.sin(t*1.7),P=pose({hip:[0,-.8],neck:[0,-1.455-br],head:[.01,-1.69-br],ht:lerp(.1,-.07,kd),ex:.02,rh:[lerp(.17,.4,kd),lerp(-.84,-1.33,kd)],lh:[-.17,-.84],ra:[[lerp(.24,.27,kd),lerp(-1.1,-1.13,kd)],[lerp(.17,.42,kd),lerp(-.84,-1.33,kd)]]});tokoh(o,C,0,0,-1.5,P,t,{...T.TK,sad:kd<.4,mouth:lerp(-.2,.55,kd),blink:kedip(t+.3),tears:.5*(1-kd),aura:.3,rims:[[.5,-1.7,[255,206,130],.75,.9],[-.5,-1.2,[255,170,110],.35,.8]]});Q5.kisi(o,C,t,{tali:0,lapis:2,cermin:0});I.debu(o,t,50,[255,224,170],.8);const h=pr(C,...Q5.posisi(Q5.PILIH,t));return{x:h.x,y:h.y,s:h.s}}
+const S=[{a:0,f:(o,t)=>require('./adegan33.js').gambar(o,t)},{a:489.4,d:.4,f:mata},{a:491.3,d:.35,f:diam},{a:497.3,d:.6,f:lembut}];
+function gambar(o,t){return T.urut(o,t,S,'tr34')}
+function frame(t,o){o.save();gambar(o,t);o.restore();const st_=sj(t,492.2,492.8)*(1-sj(t,494,495));bokeh(o,t,7,[[255,190,120],[160,160,255],[255,150,150]],.4*(1-st_),440,10,24,80);T.selesai(o,t,{b:.2,k:.3})}
+module.exports={frame,gambar};

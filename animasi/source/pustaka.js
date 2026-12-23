@@ -155,7 +155,7 @@ const HEART=(g,s)=>{g.beginPath();g.moveTo(0,.9*s);g.bezierCurveTo(-1.4*s,-.07*s
 const at=(g,C,X,Y,Z,fn)=>{const p=pr(C,X,Y,Z);if(p.D<.4)return;g.save();g.translate(p.x,p.y);g.scale(p.s,p.s);g.lineCap=g.lineJoin='round';fn(g,p);g.restore()};
 const st=(g,w,c,pts)=>{g.strokeStyle=c;g.lineWidth=w;g.beginPath();pts.forEach((q,i)=>g[i?'lineTo':'moveTo'](q[0],q[1]));g.stroke()};
 const rrct=(g,c,x,y,w,h,r)=>{g.fillStyle=c;g.beginPath();g.roundRect(x,y,w,h,r);g.fill()};
-const disc=(g,c,x,y,rx,ry=rx,a=0)=>{g.fillStyle=c;g.beginPath();g.ellipse(x,y,rx,ry,a,0,TAU);g.fill()};
+const disc=(g,c,x,y,rx,ry=rx,a=0)=>{if(!(rx>0&&ry>0))return;g.fillStyle=c;g.beginPath();g.ellipse(x,y,rx,ry,a,0,TAU);g.fill()};
 const lids=(g,c,x,y,d,r,w)=>{g.strokeStyle=c;g.lineWidth=w;for(const k of[-d,d]){g.beginPath();g.arc(x+k,y,r,.45,2.7);g.stroke()}};
 const floorY=(g,C,x0,x1,y,z0,z1,f)=>poly(g,C,[[x0,y,z0],[x1,y,z0],[x1,y,z1],[x0,y,z1]],f);
 function curtain(g,C,X0,X1,YA,YB,Z,t,col,amp){const n=7,L=[];for(let i=0;i<=n;i++){const u=i/n;L.push([lerp(X0,X1,u),Math.sin(t*1.7+u*4+X0)*amp*(.4+u)])}

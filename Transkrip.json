@@ -1,0 +1,8516 @@
+{
+"durasi": 843.33,
+"bagian": [
+{
+"nama": "pembuka",
+"mulai": 6.666666666666667
+},
+{
+"nama": "bab 1",
+"mulai": 60.0
+},
+{
+"nama": "bab 2",
+"mulai": 180.0
+},
+{
+"nama": "bab 3",
+"mulai": 310.0
+},
+{
+"nama": "bab 4",
+"mulai": 423.33333333333337
+},
+{
+"nama": "bab 5",
+"mulai": 550.0
+},
+{
+"nama": "bab 6",
+"mulai": 670.0
+},
+{
+"nama": "penutup",
+"mulai": 753.3333333333334
+}
+],
+"kata": [
+{
+"kata": "Kapan",
+"mulai": 6.67,
+"akhir": 6.93,
+"bagian": "pembuka",
+"baris": 0
+},
+{
+"kata": "terakhir",
+"mulai": 6.93,
+"akhir": 7.31,
+"bagian": "pembuka",
+"baris": 0
+},
+{
+"kata": "kali...",
+"mulai": 7.31,
+"akhir": 7.69,
+"bagian": "pembuka",
+"baris": 0
+},
+{
+"kata": "ada",
+"mulai": 7.69,
+"akhir": 8.95,
+"bagian": "pembuka",
+"baris": 0
+},
+{
+"kata": "yang",
+"mulai": 8.95,
+"akhir": 9.17,
+"bagian": "pembuka",
+"baris": 0
+},
+{
+"kata": "manggil",
+"mulai": 9.17,
+"akhir": 9.51,
+"bagian": "pembuka",
+"baris": 0
+},
+{
+"kata": "kamu",
+"mulai": 9.51,
+"akhir": 9.73,
+"bagian": "pembuka",
+"baris": 0
+},
+{
+"kata": "pulang?",
+"mulai": 9.73,
+"akhir": 10.19,
+"bagian": "pembuka",
+"baris": 0
+},
+{
+"kata": "Waktu",
+"mulai": 12.68,
+"akhir": 13.15,
+"bagian": "pembuka",
+"baris": 1
+},
+{
+"kata": "kecil,",
+"mulai": 13.15,
+"akhir": 13.65,
+"bagian": "pembuka",
+"baris": 1
+},
+{
+"kata": "setiap",
+"mulai": 13.65,
+"akhir": 14.79,
+"bagian": "pembuka",
+"baris": 1
+},
+{
+"kata": "menjelang",
+"mulai": 14.79,
+"akhir": 15.15,
+"bagian": "pembuka",
+"baris": 1
+},
+{
+"kata": "magrib,",
+"mulai": 15.15,
+"akhir": 15.55,
+"bagian": "pembuka",
+"baris": 1
+},
+{
+"kata": "selalu",
+"mulai": 16.01,
+"akhir": 16.77,
+"bagian": "pembuka",
+"baris": 1
+},
+{
+"kata": "ada",
+"mulai": 16.77,
+"akhir": 16.93,
+"bagian": "pembuka",
+"baris": 1
+},
+{
+"kata": "yang",
+"mulai": 16.93,
+"akhir": 17.05,
+"bagian": "pembuka",
+"baris": 1
+},
+{
+"kata": "berdiri",
+"mulai": 17.05,
+"akhir": 17.43,
+"bagian": "pembuka",
+"baris": 1
+},
+{
+"kata": "di",
+"mulai": 17.43,
+"akhir": 17.63,
+"bagian": "pembuka",
+"baris": 1
+},
+{
+"kata": "depan",
+"mulai": 17.63,
+"akhir": 17.87,
+"bagian": "pembuka",
+"baris": 1
+},
+{
+"kata": "rumah.",
+"mulai": 17.87,
+"akhir": 18.17,
+"bagian": "pembuka",
+"baris": 1
+},
+{
+"kata": "Manggil",
+"mulai": 18.89,
+"akhir": 19.47,
+"bagian": "pembuka",
+"baris": 1
+},
+{
+"kata": "namamu.",
+"mulai": 19.47,
+"akhir": 19.99,
+"bagian": "pembuka",
+"baris": 1
+},
+{
+"kata": "Kencang",
+"mulai": 20.49,
+"akhir": 21.11,
+"bagian": "pembuka",
+"baris": 1
+},
+{
+"kata": "sekali.",
+"mulai": 21.11,
+"akhir": 21.37,
+"bagian": "pembuka",
+"baris": 1
+},
+{
+"kata": "\"Pulang!",
+"mulai": 22.49,
+"akhir": 23.19,
+"bagian": "pembuka",
+"baris": 2
+},
+{
+"kata": "Sudah",
+"mulai": 23.97,
+"akhir": 24.45,
+"bagian": "pembuka",
+"baris": 2
+},
+{
+"kata": "malam!\"",
+"mulai": 24.45,
+"akhir": 24.99,
+"bagian": "pembuka",
+"baris": 2
+},
+{
+"kata": "Dan",
+"mulai": 27.0,
+"akhir": 27.47,
+"bagian": "pembuka",
+"baris": 3
+},
+{
+"kata": "kamu",
+"mulai": 27.47,
+"akhir": 27.77,
+"bagian": "pembuka",
+"baris": 3
+},
+{
+"kata": "kesal.",
+"mulai": 27.77,
+"akhir": 28.31,
+"bagian": "pembuka",
+"baris": 3
+},
+{
+"kata": "Kamu",
+"mulai": 29.07,
+"akhir": 29.33,
+"bagian": "pembuka",
+"baris": 3
+},
+{
+"kata": "masih",
+"mulai": 29.33,
+"akhir": 29.57,
+"bagian": "pembuka",
+"baris": 3
+},
+{
+"kata": "mau",
+"mulai": 29.57,
+"akhir": 29.75,
+"bagian": "pembuka",
+"baris": 3
+},
+{
+"kata": "main.",
+"mulai": 29.75,
+"akhir": 30.13,
+"bagian": "pembuka",
+"baris": 3
+},
+{
+"kata": "Kamu",
+"mulai": 30.87,
+"akhir": 31.19,
+"bagian": "pembuka",
+"baris": 3
+},
+{
+"kata": "jawab,",
+"mulai": 31.19,
+"akhir": 31.53,
+"bagian": "pembuka",
+"baris": 3
+},
+{
+"kata": "\"Sebentar",
+"mulai": 31.53,
+"akhir": 32.69,
+"bagian": "pembuka",
+"baris": 3
+},
+{
+"kata": "lagi!\"",
+"mulai": 32.69,
+"akhir": 33.21,
+"bagian": "pembuka",
+"baris": 3
+},
+{
+"kata": "Sekarang",
+"mulai": 36.67,
+"akhir": 37.23,
+"bagian": "pembuka",
+"baris": 4
+},
+{
+"kata": "sudah",
+"mulai": 37.23,
+"akhir": 37.41,
+"bagian": "pembuka",
+"baris": 4
+},
+{
+"kata": "malam.",
+"mulai": 37.41,
+"akhir": 37.97,
+"bagian": "pembuka",
+"baris": 4
+},
+{
+"kata": "Kamu",
+"mulai": 38.47,
+"akhir": 39.17,
+"bagian": "pembuka",
+"baris": 4
+},
+{
+"kata": "masih",
+"mulai": 39.17,
+"akhir": 39.43,
+"bagian": "pembuka",
+"baris": 4
+},
+{
+"kata": "di",
+"mulai": 39.43,
+"akhir": 39.59,
+"bagian": "pembuka",
+"baris": 4
+},
+{
+"kata": "luar.",
+"mulai": 39.59,
+"akhir": 39.97,
+"bagian": "pembuka",
+"baris": 4
+},
+{
+"kata": "Dan",
+"mulai": 40.39,
+"akhir": 41.01,
+"bagian": "pembuka",
+"baris": 5
+},
+{
+"kata": "nggak",
+"mulai": 41.01,
+"akhir": 41.21,
+"bagian": "pembuka",
+"baris": 5
+},
+{
+"kata": "ada",
+"mulai": 41.21,
+"akhir": 41.43,
+"bagian": "pembuka",
+"baris": 5
+},
+{
+"kata": "yang",
+"mulai": 41.43,
+"akhir": 41.57,
+"bagian": "pembuka",
+"baris": 5
+},
+{
+"kata": "manggil.",
+"mulai": 41.57,
+"akhir": 42.05,
+"bagian": "pembuka",
+"baris": 5
+},
+{
+"kata": "Kalau",
+"mulai": 44.27,
+"akhir": 44.97,
+"bagian": "pembuka",
+"baris": 6
+},
+{
+"kata": "malam",
+"mulai": 44.97,
+"akhir": 45.29,
+"bagian": "pembuka",
+"baris": 6
+},
+{
+"kata": "ini",
+"mulai": 45.29,
+"akhir": 45.55,
+"bagian": "pembuka",
+"baris": 6
+},
+{
+"kata": "kamu",
+"mulai": 45.97,
+"akhir": 46.27,
+"bagian": "pembuka",
+"baris": 6
+},
+{
+"kata": "kangen",
+"mulai": 46.27,
+"akhir": 46.63,
+"bagian": "pembuka",
+"baris": 6
+},
+{
+"kata": "suara",
+"mulai": 46.63,
+"akhir": 46.97,
+"bagian": "pembuka",
+"baris": 6
+},
+{
+"kata": "itu...",
+"mulai": 46.97,
+"akhir": 47.31,
+"bagian": "pembuka",
+"baris": 6
+},
+{
+"kata": "sini.",
+"mulai": 48.17,
+"akhir": 48.63,
+"bagian": "pembuka",
+"baris": 6
+},
+{
+"kata": "Duduk",
+"mulai": 49.23,
+"akhir": 49.55,
+"bagian": "pembuka",
+"baris": 6
+},
+{
+"kata": "dulu.",
+"mulai": 49.55,
+"akhir": 49.75,
+"bagian": "pembuka",
+"baris": 6
+},
+{
+"kata": "Aku",
+"mulai": 50.39,
+"akhir": 50.73,
+"bagian": "pembuka",
+"baris": 7
+},
+{
+"kata": "temani",
+"mulai": 50.73,
+"akhir": 51.03,
+"bagian": "pembuka",
+"baris": 7
+},
+{
+"kata": "kamu,",
+"mulai": 51.03,
+"akhir": 51.31,
+"bagian": "pembuka",
+"baris": 7
+},
+{
+"kata": "ya.",
+"mulai": 51.31,
+"akhir": 51.55,
+"bagian": "pembuka",
+"baris": 7
+},
+{
+"kata": "Sampai",
+"mulai": 52.53,
+"akhir": 52.85,
+"bagian": "pembuka",
+"baris": 7
+},
+{
+"kata": "pagi.",
+"mulai": 52.85,
+"akhir": 53.29,
+"bagian": "pembuka",
+"baris": 7
+},
+{
+"kata": "Jam",
+"mulai": 60.0,
+"akhir": 60.28,
+"bagian": "bab 1",
+"baris": 0
+},
+{
+"kata": "tujuh",
+"mulai": 60.28,
+"akhir": 60.62,
+"bagian": "bab 1",
+"baris": 0
+},
+{
+"kata": "malam.",
+"mulai": 60.62,
+"akhir": 61.14,
+"bagian": "bab 1",
+"baris": 0
+},
+{
+"kata": "HP-mu",
+"mulai": 61.82,
+"akhir": 62.46,
+"bagian": "bab 1",
+"baris": 1
+},
+{
+"kata": "bunyi.",
+"mulai": 62.46,
+"akhir": 62.8,
+"bagian": "bab 1",
+"baris": 1
+},
+{
+"kata": "Dari",
+"mulai": 63.64,
+"akhir": 64.32,
+"bagian": "bab 1",
+"baris": 1
+},
+{
+"kata": "rumah.",
+"mulai": 64.32,
+"akhir": 64.64,
+"bagian": "bab 1",
+"baris": 1
+},
+{
+"kata": "Kamu",
+"mulai": 65.34,
+"akhir": 65.72,
+"bagian": "bab 1",
+"baris": 2
+},
+{
+"kata": "nggak",
+"mulai": 65.72,
+"akhir": 65.88,
+"bagian": "bab 1",
+"baris": 2
+},
+{
+"kata": "langsung",
+"mulai": 65.88,
+"akhir": 66.18,
+"bagian": "bab 1",
+"baris": 2
+},
+{
+"kata": "angkat.",
+"mulai": 66.18,
+"akhir": 66.64,
+"bagian": "bab 1",
+"baris": 2
+},
+{
+"kata": "Kamu",
+"mulai": 67.2,
+"akhir": 67.66,
+"bagian": "bab 1",
+"baris": 2
+},
+{
+"kata": "usap",
+"mulai": 67.66,
+"akhir": 67.92,
+"bagian": "bab 1",
+"baris": 2
+},
+{
+"kata": "muka",
+"mulai": 67.92,
+"akhir": 68.1,
+"bagian": "bab 1",
+"baris": 2
+},
+{
+"kata": "dulu.",
+"mulai": 68.1,
+"akhir": 68.44,
+"bagian": "bab 1",
+"baris": 2
+},
+{
+"kata": "Kamu",
+"mulai": 69.3,
+"akhir": 69.58,
+"bagian": "bab 1",
+"baris": 2
+},
+{
+"kata": "coba",
+"mulai": 69.58,
+"akhir": 69.94,
+"bagian": "bab 1",
+"baris": 2
+},
+{
+"kata": "suaramu",
+"mulai": 69.94,
+"akhir": 70.18,
+"bagian": "bab 1",
+"baris": 2
+},
+{
+"kata": "pelan-pelan.",
+"mulai": 70.58,
+"akhir": 70.94,
+"bagian": "bab 1",
+"baris": 2
+},
+{
+"kata": "\"Halo.",
+"mulai": 71.7,
+"akhir": 72.08,
+"bagian": "bab 1",
+"baris": 2
+},
+{
+"kata": "Halo.\"",
+"mulai": 73.22,
+"akhir": 73.64,
+"bagian": "bab 1",
+"baris": 2
+},
+{
+"kata": "Sampai",
+"mulai": 74.94,
+"akhir": 75.36,
+"bagian": "bab 1",
+"baris": 2
+},
+{
+"kata": "kedengarannya",
+"mulai": 75.36,
+"akhir": 76.04,
+"bagian": "bab 1",
+"baris": 2
+},
+{
+"kata": "seperti",
+"mulai": 76.04,
+"akhir": 76.76,
+"bagian": "bab 1",
+"baris": 2
+},
+{
+"kata": "orang",
+"mulai": 76.76,
+"akhir": 77.16,
+"bagian": "bab 1",
+"baris": 2
+},
+{
+"kata": "yang",
+"mulai": 77.16,
+"akhir": 77.34,
+"bagian": "bab 1",
+"baris": 2
+},
+{
+"kata": "baik-baik",
+"mulai": 77.52,
+"akhir": 77.74,
+"bagian": "bab 1",
+"baris": 2
+},
+{
+"kata": "aja.",
+"mulai": 77.74,
+"akhir": 78.04,
+"bagian": "bab 1",
+"baris": 2
+},
+{
+"kata": "\"Sudah",
+"mulai": 79.26,
+"akhir": 79.96,
+"bagian": "bab 1",
+"baris": 3
+},
+{
+"kata": "makan?\"",
+"mulai": 79.96,
+"akhir": 80.18,
+"bagian": "bab 1",
+"baris": 3
+},
+{
+"kata": "\"Sudah.\"",
+"mulai": 81.02,
+"akhir": 81.5,
+"bagian": "bab 1",
+"baris": 4
+},
+{
+"kata": "\"Makan",
+"mulai": 81.5,
+"akhir": 82.82,
+"bagian": "bab 1",
+"baris": 5
+},
+{
+"kata": "apa?\"",
+"mulai": 82.82,
+"akhir": 83.14,
+"bagian": "bab 1",
+"baris": 5
+},
+{
+"kata": "Kamu",
+"mulai": 84.04,
+"akhir": 84.26,
+"bagian": "bab 1",
+"baris": 6
+},
+{
+"kata": "lihat",
+"mulai": 84.26,
+"akhir": 84.52,
+"bagian": "bab 1",
+"baris": 6
+},
+{
+"kata": "mejamu.",
+"mulai": 84.52,
+"akhir": 85.08,
+"bagian": "bab 1",
+"baris": 6
+},
+{
+"kata": "Kosong.",
+"mulai": 85.86,
+"akhir": 86.46,
+"bagian": "bab 1",
+"baris": 6
+},
+{
+"kata": "\"Ayam.\"",
+"mulai": 87.54,
+"akhir": 87.98,
+"bagian": "bab 1",
+"baris": 7
+},
+{
+"kata": "\"Syukurlah.",
+"mulai": 89.22,
+"akhir": 90.3,
+"bagian": "bab 1",
+"baris": 8
+},
+{
+"kata": "Tadi",
+"mulai": 90.8,
+"akhir": 91.3,
+"bagian": "bab 1",
+"baris": 8
+},
+{
+"kata": "di",
+"mulai": 91.3,
+"akhir": 91.44,
+"bagian": "bab 1",
+"baris": 8
+},
+{
+"kata": "sini",
+"mulai": 91.44,
+"akhir": 91.62,
+"bagian": "bab 1",
+"baris": 8
+},
+{
+"kata": "masak",
+"mulai": 91.62,
+"akhir": 91.96,
+"bagian": "bab 1",
+"baris": 8
+},
+{
+"kata": "kesukaanmu.",
+"mulai": 91.96,
+"akhir": 92.68,
+"bagian": "bab 1",
+"baris": 8
+},
+{
+"kata": "Kebanyakan.",
+"mulai": 93.38,
+"akhir": 94.06,
+"bagian": "bab 1",
+"baris": 8
+},
+{
+"kata": "Lupa...",
+"mulai": 94.92,
+"akhir": 95.8,
+"bagian": "bab 1",
+"baris": 8
+},
+{
+"kata": "kamu",
+"mulai": 95.8,
+"akhir": 96.34,
+"bagian": "bab 1",
+"baris": 8
+},
+{
+"kata": "nggak",
+"mulai": 96.34,
+"akhir": 96.5,
+"bagian": "bab 1",
+"baris": 8
+},
+{
+"kata": "di",
+"mulai": 96.5,
+"akhir": 96.6,
+"bagian": "bab 1",
+"baris": 8
+},
+{
+"kata": "rumah.\"",
+"mulai": 96.6,
+"akhir": 96.9,
+"bagian": "bab 1",
+"baris": 8
+},
+{
+"kata": "Kamu",
+"mulai": 98.92,
+"akhir": 99.46,
+"bagian": "bab 1",
+"baris": 9
+},
+{
+"kata": "ketawa.",
+"mulai": 99.46,
+"akhir": 99.82,
+"bagian": "bab 1",
+"baris": 9
+},
+{
+"kata": "Kamu",
+"mulai": 100.76,
+"akhir": 101.06,
+"bagian": "bab 1",
+"baris": 9
+},
+{
+"kata": "bilang,",
+"mulai": 101.06,
+"akhir": 101.38,
+"bagian": "bab 1",
+"baris": 9
+},
+{
+"kata": "\"Habiskan",
+"mulai": 102.12,
+"akhir": 102.66,
+"bagian": "bab 1",
+"baris": 9
+},
+{
+"kata": "aja.\"",
+"mulai": 102.66,
+"akhir": 103.02,
+"bagian": "bab 1",
+"baris": 9
+},
+{
+"kata": "Padahal",
+"mulai": 104.54,
+"akhir": 105.3,
+"bagian": "bab 1",
+"baris": 10
+},
+{
+"kata": "kamu",
+"mulai": 105.3,
+"akhir": 106.02,
+"bagian": "bab 1",
+"baris": 10
+},
+{
+"kata": "ingin",
+"mulai": 106.02,
+"akhir": 106.26,
+"bagian": "bab 1",
+"baris": 10
+},
+{
+"kata": "sekali",
+"mulai": 106.26,
+"akhir": 106.48,
+"bagian": "bab 1",
+"baris": 10
+},
+{
+"kata": "bilang,",
+"mulai": 106.48,
+"akhir": 106.94,
+"bagian": "bab 1",
+"baris": 10
+},
+{
+"kata": "\"Sisakan",
+"mulai": 107.84,
+"akhir": 108.42,
+"bagian": "bab 1",
+"baris": 10
+},
+{
+"kata": "buat",
+"mulai": 108.42,
+"akhir": 108.64,
+"bagian": "bab 1",
+"baris": 10
+},
+{
+"kata": "aku.\"",
+"mulai": 108.64,
+"akhir": 109.0,
+"bagian": "bab 1",
+"baris": 10
+},
+{
+"kata": "\"Ya",
+"mulai": 110.36,
+"akhir": 111.16,
+"bagian": "bab 1",
+"baris": 11
+},
+{
+"kata": "sudah.",
+"mulai": 111.16,
+"akhir": 111.38,
+"bagian": "bab 1",
+"baris": 11
+},
+{
+"kata": "Istirahat,",
+"mulai": 112.04,
+"akhir": 112.58,
+"bagian": "bab 1",
+"baris": 11
+},
+{
+"kata": "ya.",
+"mulai": 112.58,
+"akhir": 112.76,
+"bagian": "bab 1",
+"baris": 11
+},
+{
+"kata": "Jangan",
+"mulai": 113.42,
+"akhir": 113.78,
+"bagian": "bab 1",
+"baris": 11
+},
+{
+"kata": "tidur",
+"mulai": 113.78,
+"akhir": 114.06,
+"bagian": "bab 1",
+"baris": 11
+},
+{
+"kata": "malam-malam.\"",
+"mulai": 114.28,
+"akhir": 114.94,
+"bagian": "bab 1",
+"baris": 11
+},
+{
+"kata": "\"Iya.\"",
+"mulai": 114.96,
+"akhir": 115.76,
+"bagian": "bab 1",
+"baris": 12
+},
+{
+"kata": "Teleponnya",
+"mulai": 117.08,
+"akhir": 117.58,
+"bagian": "bab 1",
+"baris": 13
+},
+{
+"kata": "mati.",
+"mulai": 117.58,
+"akhir": 117.98,
+"bagian": "bab 1",
+"baris": 13
+},
+{
+"kata": "Tapi",
+"mulai": 118.64,
+"akhir": 119.0,
+"bagian": "bab 1",
+"baris": 14
+},
+{
+"kata": "HP",
+"mulai": 119.0,
+"akhir": 119.72,
+"bagian": "bab 1",
+"baris": 14
+},
+{
+"kata": "itu",
+"mulai": 119.72,
+"akhir": 119.88,
+"bagian": "bab 1",
+"baris": 14
+},
+{
+"kata": "masih",
+"mulai": 119.88,
+"akhir": 120.18,
+"bagian": "bab 1",
+"baris": 14
+},
+{
+"kata": "kamu",
+"mulai": 120.18,
+"akhir": 120.46,
+"bagian": "bab 1",
+"baris": 14
+},
+{
+"kata": "tempelkan",
+"mulai": 120.46,
+"akhir": 120.94,
+"bagian": "bab 1",
+"baris": 14
+},
+{
+"kata": "di",
+"mulai": 120.94,
+"akhir": 121.12,
+"bagian": "bab 1",
+"baris": 14
+},
+{
+"kata": "telinga.",
+"mulai": 121.12,
+"akhir": 121.52,
+"bagian": "bab 1",
+"baris": 14
+},
+{
+"kata": "Lama",
+"mulai": 122.22,
+"akhir": 122.66,
+"bagian": "bab 1",
+"baris": 14
+},
+{
+"kata": "sekali.",
+"mulai": 122.66,
+"akhir": 123.06,
+"bagian": "bab 1",
+"baris": 14
+},
+{
+"kata": "Dan",
+"mulai": 123.86,
+"akhir": 124.32,
+"bagian": "bab 1",
+"baris": 14
+},
+{
+"kata": "pelan-pelan,",
+"mulai": 124.6,
+"akhir": 125.0,
+"bagian": "bab 1",
+"baris": 14
+},
+{
+"kata": "ke",
+"mulai": 125.6,
+"akhir": 125.84,
+"bagian": "bab 1",
+"baris": 14
+},
+{
+"kata": "telepon",
+"mulai": 125.84,
+"akhir": 126.06,
+"bagian": "bab 1",
+"baris": 14
+},
+{
+"kata": "yang",
+"mulai": 126.06,
+"akhir": 126.32,
+"bagian": "bab 1",
+"baris": 14
+},
+{
+"kata": "sudah",
+"mulai": 126.32,
+"akhir": 126.52,
+"bagian": "bab 1",
+"baris": 14
+},
+{
+"kata": "nggak",
+"mulai": 126.52,
+"akhir": 126.8,
+"bagian": "bab 1",
+"baris": 14
+},
+{
+"kata": "ada",
+"mulai": 126.8,
+"akhir": 127.04,
+"bagian": "bab 1",
+"baris": 14
+},
+{
+"kata": "siapa-siapa...",
+"mulai": 127.28,
+"akhir": 127.74,
+"bagian": "bab 1",
+"baris": 14
+},
+{
+"kata": "kamu",
+"mulai": 128.46,
+"akhir": 128.84,
+"bagian": "bab 1",
+"baris": 14
+},
+{
+"kata": "bilang,",
+"mulai": 128.84,
+"akhir": 129.16,
+"bagian": "bab 1",
+"baris": 14
+},
+{
+"kata": "\"Aku",
+"mulai": 130.24,
+"akhir": 131.08,
+"bagian": "bab 1",
+"baris": 15
+},
+{
+"kata": "belum",
+"mulai": 131.08,
+"akhir": 131.32,
+"bagian": "bab 1",
+"baris": 15
+},
+{
+"kata": "makan.\"",
+"mulai": 131.32,
+"akhir": 131.78,
+"bagian": "bab 1",
+"baris": 15
+},
+{
+"kata": "Aku",
+"mulai": 133.0,
+"akhir": 133.64,
+"bagian": "bab 1",
+"baris": 16
+},
+{
+"kata": "tahu",
+"mulai": 133.64,
+"akhir": 133.92,
+"bagian": "bab 1",
+"baris": 16
+},
+{
+"kata": "kenapa",
+"mulai": 133.92,
+"akhir": 134.26,
+"bagian": "bab 1",
+"baris": 16
+},
+{
+"kata": "kamu",
+"mulai": 134.26,
+"akhir": 134.48,
+"bagian": "bab 1",
+"baris": 16
+},
+{
+"kata": "bohong.",
+"mulai": 134.48,
+"akhir": 134.88,
+"bagian": "bab 1",
+"baris": 16
+},
+{
+"kata": "Kamu",
+"mulai": 135.3,
+"akhir": 136.02,
+"bagian": "bab 1",
+"baris": 16
+},
+{
+"kata": "nggak",
+"mulai": 136.02,
+"akhir": 136.2,
+"bagian": "bab 1",
+"baris": 16
+},
+{
+"kata": "mau",
+"mulai": 136.2,
+"akhir": 136.48,
+"bagian": "bab 1",
+"baris": 16
+},
+{
+"kata": "mereka",
+"mulai": 136.94,
+"akhir": 137.06,
+"bagian": "bab 1",
+"baris": 16
+},
+{
+"kata": "ikut",
+"mulai": 137.06,
+"akhir": 137.32,
+"bagian": "bab 1",
+"baris": 16
+},
+{
+"kata": "susah",
+"mulai": 137.32,
+"akhir": 137.58,
+"bagian": "bab 1",
+"baris": 16
+},
+{
+"kata": "tidur.",
+"mulai": 137.58,
+"akhir": 137.98,
+"bagian": "bab 1",
+"baris": 16
+},
+{
+"kata": "Tapi",
+"mulai": 138.6,
+"akhir": 139.24,
+"bagian": "bab 1",
+"baris": 17
+},
+{
+"kata": "malam",
+"mulai": 139.24,
+"akhir": 139.54,
+"bagian": "bab 1",
+"baris": 17
+},
+{
+"kata": "ini,",
+"mulai": 139.54,
+"akhir": 139.8,
+"bagian": "bab 1",
+"baris": 17
+},
+{
+"kata": "ada",
+"mulai": 139.8,
+"akhir": 140.6,
+"bagian": "bab 1",
+"baris": 17
+},
+{
+"kata": "satu",
+"mulai": 140.6,
+"akhir": 140.86,
+"bagian": "bab 1",
+"baris": 17
+},
+{
+"kata": "orang",
+"mulai": 140.86,
+"akhir": 141.14,
+"bagian": "bab 1",
+"baris": 17
+},
+{
+"kata": "yang",
+"mulai": 141.14,
+"akhir": 141.34,
+"bagian": "bab 1",
+"baris": 17
+},
+{
+"kata": "tahu",
+"mulai": 141.34,
+"akhir": 141.54,
+"bagian": "bab 1",
+"baris": 17
+},
+{
+"kata": "kamu",
+"mulai": 141.54,
+"akhir": 141.76,
+"bagian": "bab 1",
+"baris": 17
+},
+{
+"kata": "belum",
+"mulai": 141.76,
+"akhir": 141.92,
+"bagian": "bab 1",
+"baris": 17
+},
+{
+"kata": "makan.",
+"mulai": 141.92,
+"akhir": 142.24,
+"bagian": "bab 1",
+"baris": 17
+},
+{
+"kata": "Kamu",
+"mulai": 143.0,
+"akhir": 143.38,
+"bagian": "bab 1",
+"baris": 17
+},
+{
+"kata": "sendiri.",
+"mulai": 143.38,
+"akhir": 143.76,
+"bagian": "bab 1",
+"baris": 17
+},
+{
+"kata": "Jadi",
+"mulai": 144.72,
+"akhir": 145.0,
+"bagian": "bab 1",
+"baris": 17
+},
+{
+"kata": "tolong,",
+"mulai": 145.0,
+"akhir": 145.48,
+"bagian": "bab 1",
+"baris": 17
+},
+{
+"kata": "jangan",
+"mulai": 145.48,
+"akhir": 146.36,
+"bagian": "bab 1",
+"baris": 17
+},
+{
+"kata": "ikut",
+"mulai": 146.36,
+"akhir": 146.68,
+"bagian": "bab 1",
+"baris": 17
+},
+{
+"kata": "pura-pura",
+"mulai": 146.9,
+"akhir": 147.04,
+"bagian": "bab 1",
+"baris": 17
+},
+{
+"kata": "nggak",
+"mulai": 147.04,
+"akhir": 147.2,
+"bagian": "bab 1",
+"baris": 17
+},
+{
+"kata": "tahu.",
+"mulai": 147.2,
+"akhir": 147.54,
+"bagian": "bab 1",
+"baris": 17
+},
+{
+"kata": "Dan",
+"mulai": 148.6,
+"akhir": 149.24,
+"bagian": "bab 1",
+"baris": 18
+},
+{
+"kata": "kalau",
+"mulai": 149.24,
+"akhir": 149.72,
+"bagian": "bab 1",
+"baris": 18
+},
+{
+"kata": "nomor",
+"mulai": 149.72,
+"akhir": 150.02,
+"bagian": "bab 1",
+"baris": 18
+},
+{
+"kata": "dari",
+"mulai": 150.02,
+"akhir": 150.18,
+"bagian": "bab 1",
+"baris": 18
+},
+{
+"kata": "rumah",
+"mulai": 150.18,
+"akhir": 150.42,
+"bagian": "bab 1",
+"baris": 18
+},
+{
+"kata": "itu",
+"mulai": 150.42,
+"akhir": 150.78,
+"bagian": "bab 1",
+"baris": 18
+},
+{
+"kata": "sekarang",
+"mulai": 150.78,
+"akhir": 151.62,
+"bagian": "bab 1",
+"baris": 18
+},
+{
+"kata": "sudah",
+"mulai": 151.62,
+"akhir": 151.88,
+"bagian": "bab 1",
+"baris": 18
+},
+{
+"kata": "nggak",
+"mulai": 151.88,
+"akhir": 152.08,
+"bagian": "bab 1",
+"baris": 18
+},
+{
+"kata": "akan",
+"mulai": 152.08,
+"akhir": 152.3,
+"bagian": "bab 1",
+"baris": 18
+},
+{
+"kata": "pernah",
+"mulai": 152.3,
+"akhir": 152.54,
+"bagian": "bab 1",
+"baris": 18
+},
+{
+"kata": "menelepon",
+"mulai": 152.54,
+"akhir": 152.96,
+"bagian": "bab 1",
+"baris": 18
+},
+{
+"kata": "lagi...",
+"mulai": 152.96,
+"akhir": 153.32,
+"bagian": "bab 1",
+"baris": 18
+},
+{
+"kata": "tapi",
+"mulai": 153.96,
+"akhir": 154.48,
+"bagian": "bab 1",
+"baris": 18
+},
+{
+"kata": "sampai",
+"mulai": 154.48,
+"akhir": 155.16,
+"bagian": "bab 1",
+"baris": 18
+},
+{
+"kata": "hari",
+"mulai": 155.16,
+"akhir": 155.38,
+"bagian": "bab 1",
+"baris": 18
+},
+{
+"kata": "ini",
+"mulai": 155.38,
+"akhir": 155.66,
+"bagian": "bab 1",
+"baris": 18
+},
+{
+"kata": "belum",
+"mulai": 155.66,
+"akhir": 156.4,
+"bagian": "bab 1",
+"baris": 18
+},
+{
+"kata": "berani",
+"mulai": 156.4,
+"akhir": 156.68,
+"bagian": "bab 1",
+"baris": 18
+},
+{
+"kata": "kamu",
+"mulai": 156.68,
+"akhir": 156.92,
+"bagian": "bab 1",
+"baris": 18
+},
+{
+"kata": "hapus...",
+"mulai": 156.92,
+"akhir": 157.4,
+"bagian": "bab 1",
+"baris": 18
+},
+{
+"kata": "Nggak",
+"mulai": 158.26,
+"akhir": 158.98,
+"bagian": "bab 1",
+"baris": 19
+},
+{
+"kata": "apa-apa.",
+"mulai": 159.24,
+"akhir": 159.56,
+"bagian": "bab 1",
+"baris": 19
+},
+{
+"kata": "Simpan",
+"mulai": 160.28,
+"akhir": 160.72,
+"bagian": "bab 1",
+"baris": 19
+},
+{
+"kata": "aja.",
+"mulai": 160.72,
+"akhir": 160.92,
+"bagian": "bab 1",
+"baris": 19
+},
+{
+"kata": "Oh",
+"mulai": 161.86,
+"akhir": 162.58,
+"bagian": "bab 1",
+"baris": 20
+},
+{
+"kata": "iya.",
+"mulai": 162.58,
+"akhir": 162.84,
+"bagian": "bab 1",
+"baris": 20
+},
+{
+"kata": "Tadi,",
+"mulai": 163.46,
+"akhir": 163.78,
+"bagian": "bab 1",
+"baris": 20
+},
+{
+"kata": "sebelum",
+"mulai": 163.78,
+"akhir": 164.76,
+"bagian": "bab 1",
+"baris": 20
+},
+{
+"kata": "teleponnya",
+"mulai": 164.76,
+"akhir": 165.18,
+"bagian": "bab 1",
+"baris": 20
+},
+{
+"kata": "ditutup,",
+"mulai": 165.18,
+"akhir": 165.66,
+"bagian": "bab 1",
+"baris": 20
+},
+{
+"kata": "ada",
+"mulai": 166.18,
+"akhir": 166.4,
+"bagian": "bab 1",
+"baris": 20
+},
+{
+"kata": "satu",
+"mulai": 166.4,
+"akhir": 166.64,
+"bagian": "bab 1",
+"baris": 20
+},
+{
+"kata": "kalimat",
+"mulai": 166.64,
+"akhir": 166.98,
+"bagian": "bab 1",
+"baris": 20
+},
+{
+"kata": "yang",
+"mulai": 166.98,
+"akhir": 167.2,
+"bagian": "bab 1",
+"baris": 20
+},
+{
+"kata": "hampir",
+"mulai": 167.2,
+"akhir": 167.62,
+"bagian": "bab 1",
+"baris": 20
+},
+{
+"kata": "nggak",
+"mulai": 167.62,
+"akhir": 167.76,
+"bagian": "bab 1",
+"baris": 20
+},
+{
+"kata": "kamu",
+"mulai": 167.76,
+"akhir": 167.96,
+"bagian": "bab 1",
+"baris": 20
+},
+{
+"kata": "dengar.",
+"mulai": 167.96,
+"akhir": 168.34,
+"bagian": "bab 1",
+"baris": 20
+},
+{
+"kata": "\"Lampu",
+"mulai": 169.2,
+"akhir": 169.64,
+"bagian": "bab 1",
+"baris": 21
+},
+{
+"kata": "depan",
+"mulai": 169.64,
+"akhir": 170.02,
+"bagian": "bab 1",
+"baris": 21
+},
+{
+"kata": "masih",
+"mulai": 170.02,
+"akhir": 170.4,
+"bagian": "bab 1",
+"baris": 21
+},
+{
+"kata": "kita",
+"mulai": 170.4,
+"akhir": 170.6,
+"bagian": "bab 1",
+"baris": 21
+},
+{
+"kata": "nyalakan,",
+"mulai": 170.6,
+"akhir": 171.0,
+"bagian": "bab 1",
+"baris": 21
+},
+{
+"kata": "ya.\"",
+"mulai": 171.0,
+"akhir": 171.22,
+"bagian": "bab 1",
+"baris": 21
+},
+{
+"kata": "Kamu",
+"mulai": 172.06,
+"akhir": 172.3,
+"bagian": "bab 1",
+"baris": 22
+},
+{
+"kata": "nggak",
+"mulai": 172.3,
+"akhir": 172.48,
+"bagian": "bab 1",
+"baris": 22
+},
+{
+"kata": "sempat",
+"mulai": 172.48,
+"akhir": 172.78,
+"bagian": "bab 1",
+"baris": 22
+},
+{
+"kata": "tanya...",
+"mulai": 172.78,
+"akhir": 173.08,
+"bagian": "bab 1",
+"baris": 22
+},
+{
+"kata": "buat",
+"mulai": 173.88,
+"akhir": 174.16,
+"bagian": "bab 1",
+"baris": 22
+},
+{
+"kata": "siapa.",
+"mulai": 174.16,
+"akhir": 174.52,
+"bagian": "bab 1",
+"baris": 22
+},
+{
+"kata": "Jam",
+"mulai": 180.0,
+"akhir": 180.24,
+"bagian": "bab 2",
+"baris": 0
+},
+{
+"kata": "sembilan",
+"mulai": 180.24,
+"akhir": 180.62,
+"bagian": "bab 2",
+"baris": 0
+},
+{
+"kata": "malam.",
+"mulai": 180.62,
+"akhir": 181.18,
+"bagian": "bab 2",
+"baris": 0
+},
+{
+"kata": "Perutmu",
+"mulai": 181.92,
+"akhir": 182.9,
+"bagian": "bab 2",
+"baris": 1
+},
+{
+"kata": "bunyi.",
+"mulai": 182.9,
+"akhir": 183.28,
+"bagian": "bab 2",
+"baris": 1
+},
+{
+"kata": "Dari",
+"mulai": 183.28,
+"akhir": 184.44,
+"bagian": "bab 2",
+"baris": 1
+},
+{
+"kata": "tadi",
+"mulai": 184.44,
+"akhir": 184.76,
+"bagian": "bab 2",
+"baris": 1
+},
+{
+"kata": "kamu",
+"mulai": 184.76,
+"akhir": 185.34,
+"bagian": "bab 2",
+"baris": 1
+},
+{
+"kata": "tahan.",
+"mulai": 185.34,
+"akhir": 185.74,
+"bagian": "bab 2",
+"baris": 1
+},
+{
+"kata": "Kamu",
+"mulai": 186.38,
+"akhir": 186.98,
+"bagian": "bab 2",
+"baris": 2
+},
+{
+"kata": "buka",
+"mulai": 186.98,
+"akhir": 187.22,
+"bagian": "bab 2",
+"baris": 2
+},
+{
+"kata": "lemari.",
+"mulai": 187.22,
+"akhir": 187.68,
+"bagian": "bab 2",
+"baris": 2
+},
+{
+"kata": "Ada",
+"mulai": 188.4,
+"akhir": 188.9,
+"bagian": "bab 2",
+"baris": 2
+},
+{
+"kata": "sisa",
+"mulai": 188.9,
+"akhir": 189.0,
+"bagian": "bab 2",
+"baris": 2
+},
+{
+"kata": "nasi,",
+"mulai": 188.9,
+"akhir": 189.68,
+"bagian": "bab 2",
+"baris": 2
+},
+{
+"kata": "dan",
+"mulai": 190.22,
+"akhir": 190.76,
+"bagian": "bab 2",
+"baris": 2
+},
+{
+"kata": "satu",
+"mulai": 190.76,
+"akhir": 191.04,
+"bagian": "bab 2",
+"baris": 2
+},
+{
+"kata": "telur.",
+"mulai": 191.04,
+"akhir": 191.48,
+"bagian": "bab 2",
+"baris": 2
+},
+{
+"kata": "Tiba-tiba",
+"mulai": 193.0,
+"akhir": 193.36,
+"bagian": "bab 2",
+"baris": 2
+},
+{
+"kata": "kamu",
+"mulai": 193.36,
+"akhir": 194.24,
+"bagian": "bab 2",
+"baris": 2
+},
+{
+"kata": "ingin",
+"mulai": 194.24,
+"akhir": 194.48,
+"bagian": "bab 2",
+"baris": 2
+},
+{
+"kata": "sekali",
+"mulai": 194.48,
+"akhir": 194.76,
+"bagian": "bab 2",
+"baris": 2
+},
+{
+"kata": "masak",
+"mulai": 194.76,
+"akhir": 195.44,
+"bagian": "bab 2",
+"baris": 2
+},
+{
+"kata": "yang",
+"mulai": 195.44,
+"akhir": 195.58,
+"bagian": "bab 2",
+"baris": 2
+},
+{
+"kata": "rasanya",
+"mulai": 195.58,
+"akhir": 196.08,
+"bagian": "bab 2",
+"baris": 2
+},
+{
+"kata": "seperti",
+"mulai": 196.08,
+"akhir": 197.26,
+"bagian": "bab 2",
+"baris": 2
+},
+{
+"kata": "di",
+"mulai": 197.26,
+"akhir": 197.54,
+"bagian": "bab 2",
+"baris": 2
+},
+{
+"kata": "rumah.",
+"mulai": 197.54,
+"akhir": 197.78,
+"bagian": "bab 2",
+"baris": 2
+},
+{
+"kata": "Kamu",
+"mulai": 198.78,
+"akhir": 199.26,
+"bagian": "bab 2",
+"baris": 3
+},
+{
+"kata": "kirim",
+"mulai": 199.26,
+"akhir": 199.46,
+"bagian": "bab 2",
+"baris": 3
+},
+{
+"kata": "pesan.",
+"mulai": 199.46,
+"akhir": 199.8,
+"bagian": "bab 2",
+"baris": 3
+},
+{
+"kata": "\"Telur",
+"mulai": 200.76,
+"akhir": 201.2,
+"bagian": "bab 2",
+"baris": 3
+},
+{
+"kata": "yang",
+"mulai": 201.2,
+"akhir": 201.32,
+"bagian": "bab 2",
+"baris": 3
+},
+{
+"kata": "biasa",
+"mulai": 201.32,
+"akhir": 201.72,
+"bagian": "bab 2",
+"baris": 3
+},
+{
+"kata": "itu,",
+"mulai": 201.72,
+"akhir": 202.16,
+"bagian": "bab 2",
+"baris": 3
+},
+{
+"kata": "bumbunya",
+"mulai": 202.16,
+"akhir": 203.08,
+"bagian": "bab 2",
+"baris": 3
+},
+{
+"kata": "apa",
+"mulai": 203.08,
+"akhir": 203.32,
+"bagian": "bab 2",
+"baris": 3
+},
+{
+"kata": "aja?",
+"mulai": 203.32,
+"akhir": 203.68,
+"bagian": "bab 2",
+"baris": 3
+},
+{
+"kata": "Buat",
+"mulai": 203.68,
+"akhir": 204.64,
+"bagian": "bab 2",
+"baris": 3
+},
+{
+"kata": "besok.\"",
+"mulai": 204.64,
+"akhir": 205.06,
+"bagian": "bab 2",
+"baris": 3
+},
+{
+"kata": "\"Bawang,",
+"mulai": 205.06,
+"akhir": 206.6,
+"bagian": "bab 2",
+"baris": 4
+},
+{
+"kata": "cabai,",
+"mulai": 207.06,
+"akhir": 207.68,
+"bagian": "bab 2",
+"baris": 4
+},
+{
+"kata": "sama",
+"mulai": 207.68,
+"akhir": 207.92,
+"bagian": "bab 2",
+"baris": 4
+},
+{
+"kata": "kecap.",
+"mulai": 207.92,
+"akhir": 208.32,
+"bagian": "bab 2",
+"baris": 4
+},
+{
+"kata": "Garamnya",
+"mulai": 209.18,
+"akhir": 209.66,
+"bagian": "bab 2",
+"baris": 4
+},
+{
+"kata": "jangan",
+"mulai": 209.66,
+"akhir": 209.84,
+"bagian": "bab 2",
+"baris": 4
+},
+{
+"kata": "lupa.\"",
+"mulai": 209.84,
+"akhir": 210.12,
+"bagian": "bab 2",
+"baris": 4
+},
+{
+"kata": "\"Garamnya",
+"mulai": 210.9,
+"akhir": 211.8,
+"bagian": "bab 2",
+"baris": 5
+},
+{
+"kata": "seberapa?\"",
+"mulai": 211.8,
+"akhir": 212.26,
+"bagian": "bab 2",
+"baris": 5
+},
+{
+"kata": "\"Secukupnya.\"",
+"mulai": 212.26,
+"akhir": 213.96,
+"bagian": "bab 2",
+"baris": 6
+},
+{
+"kata": "Kamu",
+"mulai": 214.54,
+"akhir": 215.4,
+"bagian": "bab 2",
+"baris": 7
+},
+{
+"kata": "masak.",
+"mulai": 215.4,
+"akhir": 215.9,
+"bagian": "bab 2",
+"baris": 7
+},
+{
+"kata": "Kamu",
+"mulai": 216.66,
+"akhir": 217.1,
+"bagian": "bab 2",
+"baris": 7
+},
+{
+"kata": "cicipi.",
+"mulai": 217.1,
+"akhir": 217.7,
+"bagian": "bab 2",
+"baris": 7
+},
+{
+"kata": "Ada",
+"mulai": 218.42,
+"akhir": 218.98,
+"bagian": "bab 2",
+"baris": 7
+},
+{
+"kata": "yang",
+"mulai": 218.98,
+"akhir": 219.14,
+"bagian": "bab 2",
+"baris": 7
+},
+{
+"kata": "kurang.",
+"mulai": 219.14,
+"akhir": 219.6,
+"bagian": "bab 2",
+"baris": 7
+},
+{
+"kata": "Kamu",
+"mulai": 220.38,
+"akhir": 220.9,
+"bagian": "bab 2",
+"baris": 8
+},
+{
+"kata": "tambah",
+"mulai": 220.9,
+"akhir": 221.12,
+"bagian": "bab 2",
+"baris": 8
+},
+{
+"kata": "garam.",
+"mulai": 221.12,
+"akhir": 221.58,
+"bagian": "bab 2",
+"baris": 8
+},
+{
+"kata": "Kamu",
+"mulai": 222.44,
+"akhir": 222.82,
+"bagian": "bab 2",
+"baris": 8
+},
+{
+"kata": "cicipi",
+"mulai": 222.82,
+"akhir": 223.26,
+"bagian": "bab 2",
+"baris": 8
+},
+{
+"kata": "lagi.",
+"mulai": 223.26,
+"akhir": 223.5,
+"bagian": "bab 2",
+"baris": 8
+},
+{
+"kata": "Masih",
+"mulai": 224.34,
+"akhir": 224.84,
+"bagian": "bab 2",
+"baris": 8
+},
+{
+"kata": "kurang.",
+"mulai": 224.84,
+"akhir": 225.58,
+"bagian": "bab 2",
+"baris": 8
+},
+{
+"kata": "Kamu",
+"mulai": 226.64,
+"akhir": 227.0,
+"bagian": "bab 2",
+"baris": 9
+},
+{
+"kata": "tambah",
+"mulai": 227.0,
+"akhir": 227.32,
+"bagian": "bab 2",
+"baris": 9
+},
+{
+"kata": "terus,",
+"mulai": 227.32,
+"akhir": 227.62,
+"bagian": "bab 2",
+"baris": 9
+},
+{
+"kata": "sampai",
+"mulai": 228.4,
+"akhir": 228.9,
+"bagian": "bab 2",
+"baris": 9
+},
+{
+"kata": "keasinan.",
+"mulai": 229.1,
+"akhir": 229.56,
+"bagian": "bab 2",
+"baris": 9
+},
+{
+"kata": "Dan",
+"mulai": 230.6,
+"akhir": 231.08,
+"bagian": "bab 2",
+"baris": 9
+},
+{
+"kata": "rasanya",
+"mulai": 231.08,
+"akhir": 232.3,
+"bagian": "bab 2",
+"baris": 9
+},
+{
+"kata": "tetap",
+"mulai": 232.3,
+"akhir": 233.52,
+"bagian": "bab 2",
+"baris": 9
+},
+{
+"kata": "bukan",
+"mulai": 233.52,
+"akhir": 233.76,
+"bagian": "bab 2",
+"baris": 9
+},
+{
+"kata": "rumah.",
+"mulai": 233.76,
+"akhir": 234.06,
+"bagian": "bab 2",
+"baris": 9
+},
+{
+"kata": "Akhirnya",
+"mulai": 236.62,
+"akhir": 237.44,
+"bagian": "bab 2",
+"baris": 10
+},
+{
+"kata": "kamu",
+"mulai": 237.44,
+"akhir": 238.26,
+"bagian": "bab 2",
+"baris": 10
+},
+{
+"kata": "makan",
+"mulai": 238.26,
+"akhir": 238.48,
+"bagian": "bab 2",
+"baris": 10
+},
+{
+"kata": "juga.",
+"mulai": 238.48,
+"akhir": 238.84,
+"bagian": "bab 2",
+"baris": 10
+},
+{
+"kata": "Sendirian.",
+"mulai": 239.8,
+"akhir": 240.56,
+"bagian": "bab 2",
+"baris": 10
+},
+{
+"kata": "Lalu",
+"mulai": 241.26,
+"akhir": 241.98,
+"bagian": "bab 2",
+"baris": 11
+},
+{
+"kata": "kamu",
+"mulai": 241.98,
+"akhir": 242.22,
+"bagian": "bab 2",
+"baris": 11
+},
+{
+"kata": "ingat.",
+"mulai": 242.22,
+"akhir": 242.6,
+"bagian": "bab 2",
+"baris": 11
+},
+{
+"kata": "Dulu,",
+"mulai": 243.4,
+"akhir": 243.72,
+"bagian": "bab 2",
+"baris": 11
+},
+{
+"kata": "di",
+"mulai": 243.72,
+"akhir": 244.32,
+"bagian": "bab 2",
+"baris": 11
+},
+{
+"kata": "meja",
+"mulai": 244.32,
+"akhir": 244.54,
+"bagian": "bab 2",
+"baris": 11
+},
+{
+"kata": "makan,",
+"mulai": 244.54,
+"akhir": 244.88,
+"bagian": "bab 2",
+"baris": 11
+},
+{
+"kata": "kalau",
+"mulai": 245.54,
+"akhir": 245.94,
+"bagian": "bab 2",
+"baris": 11
+},
+{
+"kata": "lauknya",
+"mulai": 245.94,
+"akhir": 246.36,
+"bagian": "bab 2",
+"baris": 11
+},
+{
+"kata": "tinggal",
+"mulai": 246.36,
+"akhir": 246.64,
+"bagian": "bab 2",
+"baris": 11
+},
+{
+"kata": "satu...",
+"mulai": 246.64,
+"akhir": 247.12,
+"bagian": "bab 2",
+"baris": 11
+},
+{
+"kata": "selalu",
+"mulai": 247.96,
+"akhir": 248.34,
+"bagian": "bab 2",
+"baris": 11
+},
+{
+"kata": "ada",
+"mulai": 248.34,
+"akhir": 248.54,
+"bagian": "bab 2",
+"baris": 11
+},
+{
+"kata": "yang",
+"mulai": 248.54,
+"akhir": 248.68,
+"bagian": "bab 2",
+"baris": 11
+},
+{
+"kata": "memindahkannya",
+"mulai": 248.68,
+"akhir": 249.26,
+"bagian": "bab 2",
+"baris": 11
+},
+{
+"kata": "ke",
+"mulai": 249.26,
+"akhir": 249.42,
+"bagian": "bab 2",
+"baris": 11
+},
+{
+"kata": "piringmu.",
+"mulai": 249.42,
+"akhir": 249.86,
+"bagian": "bab 2",
+"baris": 11
+},
+{
+"kata": "\"Buat",
+"mulai": 250.78,
+"akhir": 251.04,
+"bagian": "bab 2",
+"baris": 12
+},
+{
+"kata": "kamu",
+"mulai": 251.04,
+"akhir": 251.28,
+"bagian": "bab 2",
+"baris": 12
+},
+{
+"kata": "aja.",
+"mulai": 251.28,
+"akhir": 251.62,
+"bagian": "bab 2",
+"baris": 12
+},
+{
+"kata": "Aku",
+"mulai": 252.42,
+"akhir": 252.74,
+"bagian": "bab 2",
+"baris": 12
+},
+{
+"kata": "sudah",
+"mulai": 252.74,
+"akhir": 252.94,
+"bagian": "bab 2",
+"baris": 12
+},
+{
+"kata": "kenyang.\"",
+"mulai": 252.94,
+"akhir": 253.34,
+"bagian": "bab 2",
+"baris": 12
+},
+{
+"kata": "Dan",
+"mulai": 254.4,
+"akhir": 254.58,
+"bagian": "bab 2",
+"baris": 13
+},
+{
+"kata": "kamu",
+"mulai": 254.58,
+"akhir": 254.82,
+"bagian": "bab 2",
+"baris": 13
+},
+{
+"kata": "percaya.",
+"mulai": 254.82,
+"akhir": 255.34,
+"bagian": "bab 2",
+"baris": 13
+},
+{
+"kata": "Kamu",
+"mulai": 256.44,
+"akhir": 256.76,
+"bagian": "bab 2",
+"baris": 13
+},
+{
+"kata": "habiskan",
+"mulai": 256.76,
+"akhir": 257.3,
+"bagian": "bab 2",
+"baris": 13
+},
+{
+"kata": "semuanya.",
+"mulai": 257.3,
+"akhir": 257.78,
+"bagian": "bab 2",
+"baris": 13
+},
+{
+"kata": "Malam",
+"mulai": 258.56,
+"akhir": 259.32,
+"bagian": "bab 2",
+"baris": 14
+},
+{
+"kata": "ini,",
+"mulai": 259.32,
+"akhir": 259.62,
+"bagian": "bab 2",
+"baris": 14
+},
+{
+"kata": "dengan",
+"mulai": 259.62,
+"akhir": 260.34,
+"bagian": "bab 2",
+"baris": 14
+},
+{
+"kata": "satu",
+"mulai": 260.34,
+"akhir": 260.64,
+"bagian": "bab 2",
+"baris": 14
+},
+{
+"kata": "telur",
+"mulai": 260.64,
+"akhir": 261.02,
+"bagian": "bab 2",
+"baris": 14
+},
+{
+"kata": "di",
+"mulai": 261.02,
+"akhir": 261.16,
+"bagian": "bab 2",
+"baris": 14
+},
+{
+"kata": "piringmu,",
+"mulai": 261.16,
+"akhir": 261.64,
+"bagian": "bab 2",
+"baris": 14
+},
+{
+"kata": "kamu",
+"mulai": 262.26,
+"akhir": 262.82,
+"bagian": "bab 2",
+"baris": 14
+},
+{
+"kata": "baru",
+"mulai": 262.82,
+"akhir": 263.04,
+"bagian": "bab 2",
+"baris": 14
+},
+{
+"kata": "mengerti.",
+"mulai": 263.04,
+"akhir": 263.58,
+"bagian": "bab 2",
+"baris": 14
+},
+{
+"kata": "Waktu",
+"mulai": 264.36,
+"akhir": 264.74,
+"bagian": "bab 2",
+"baris": 15
+},
+{
+"kata": "itu...",
+"mulai": 264.74,
+"akhir": 265.18,
+"bagian": "bab 2",
+"baris": 15
+},
+{
+"kata": "dia",
+"mulai": 265.18,
+"akhir": 266.44,
+"bagian": "bab 2",
+"baris": 15
+},
+{
+"kata": "belum",
+"mulai": 266.44,
+"akhir": 266.64,
+"bagian": "bab 2",
+"baris": 15
+},
+{
+"kata": "kenyang.",
+"mulai": 266.64,
+"akhir": 267.12,
+"bagian": "bab 2",
+"baris": 15
+},
+{
+"kata": "Aku",
+"mulai": 267.88,
+"akhir": 268.54,
+"bagian": "bab 2",
+"baris": 16
+},
+{
+"kata": "tahu,",
+"mulai": 268.54,
+"akhir": 268.84,
+"bagian": "bab 2",
+"baris": 16
+},
+{
+"kata": "sekarang",
+"mulai": 268.84,
+"akhir": 269.96,
+"bagian": "bab 2",
+"baris": 16
+},
+{
+"kata": "kamu",
+"mulai": 269.96,
+"akhir": 270.2,
+"bagian": "bab 2",
+"baris": 16
+},
+{
+"kata": "ingin",
+"mulai": 270.2,
+"akhir": 270.4,
+"bagian": "bab 2",
+"baris": 16
+},
+{
+"kata": "minta",
+"mulai": 270.4,
+"akhir": 270.6,
+"bagian": "bab 2",
+"baris": 16
+},
+{
+"kata": "maaf.",
+"mulai": 270.6,
+"akhir": 271.02,
+"bagian": "bab 2",
+"baris": 16
+},
+{
+"kata": "Nggak",
+"mulai": 271.82,
+"akhir": 272.04,
+"bagian": "bab 2",
+"baris": 16
+},
+{
+"kata": "usah.",
+"mulai": 272.04,
+"akhir": 272.32,
+"bagian": "bab 2",
+"baris": 16
+},
+{
+"kata": "Dia",
+"mulai": 273.14,
+"akhir": 273.58,
+"bagian": "bab 2",
+"baris": 16
+},
+{
+"kata": "nggak",
+"mulai": 273.58,
+"akhir": 273.72,
+"bagian": "bab 2",
+"baris": 16
+},
+{
+"kata": "pernah",
+"mulai": 273.72,
+"akhir": 273.96,
+"bagian": "bab 2",
+"baris": 16
+},
+{
+"kata": "menyesal.",
+"mulai": 273.96,
+"akhir": 274.5,
+"bagian": "bab 2",
+"baris": 16
+},
+{
+"kata": "Dia",
+"mulai": 275.5,
+"akhir": 275.62,
+"bagian": "bab 2",
+"baris": 16
+},
+{
+"kata": "cuma",
+"mulai": 275.62,
+"akhir": 275.8,
+"bagian": "bab 2",
+"baris": 16
+},
+{
+"kata": "senang",
+"mulai": 275.8,
+"akhir": 276.16,
+"bagian": "bab 2",
+"baris": 16
+},
+{
+"kata": "lihat",
+"mulai": 276.16,
+"akhir": 276.38,
+"bagian": "bab 2",
+"baris": 16
+},
+{
+"kata": "kamu",
+"mulai": 276.38,
+"akhir": 276.64,
+"bagian": "bab 2",
+"baris": 16
+},
+{
+"kata": "makan.",
+"mulai": 276.64,
+"akhir": 276.98,
+"bagian": "bab 2",
+"baris": 16
+},
+{
+"kata": "Jadi",
+"mulai": 277.68,
+"akhir": 278.06,
+"bagian": "bab 2",
+"baris": 17
+},
+{
+"kata": "malam",
+"mulai": 278.06,
+"akhir": 278.38,
+"bagian": "bab 2",
+"baris": 17
+},
+{
+"kata": "ini,",
+"mulai": 278.38,
+"akhir": 278.66,
+"bagian": "bab 2",
+"baris": 17
+},
+{
+"kata": "habiskan,",
+"mulai": 278.66,
+"akhir": 279.68,
+"bagian": "bab 2",
+"baris": 17
+},
+{
+"kata": "ya.",
+"mulai": 279.68,
+"akhir": 279.92,
+"bagian": "bab 2",
+"baris": 17
+},
+{
+"kata": "Walaupun",
+"mulai": 280.62,
+"akhir": 281.0,
+"bagian": "bab 2",
+"baris": 17
+},
+{
+"kata": "keasinan.",
+"mulai": 281.0,
+"akhir": 281.62,
+"bagian": "bab 2",
+"baris": 17
+},
+{
+"kata": "Dan",
+"mulai": 282.47,
+"akhir": 282.82,
+"bagian": "bab 2",
+"baris": 18
+},
+{
+"kata": "kalau",
+"mulai": 282.82,
+"akhir": 283.04,
+"bagian": "bab 2",
+"baris": 18
+},
+{
+"kata": "orang",
+"mulai": 283.04,
+"akhir": 283.32,
+"bagian": "bab 2",
+"baris": 18
+},
+{
+"kata": "yang",
+"mulai": 283.32,
+"akhir": 283.5,
+"bagian": "bab 2",
+"baris": 18
+},
+{
+"kata": "hafal",
+"mulai": 283.5,
+"akhir": 283.82,
+"bagian": "bab 2",
+"baris": 18
+},
+{
+"kata": "resep",
+"mulai": 283.82,
+"akhir": 284.2,
+"bagian": "bab 2",
+"baris": 18
+},
+{
+"kata": "itu",
+"mulai": 284.2,
+"akhir": 284.5,
+"bagian": "bab 2",
+"baris": 18
+},
+{
+"kata": "sekarang",
+"mulai": 284.76,
+"akhir": 285.48,
+"bagian": "bab 2",
+"baris": 18
+},
+{
+"kata": "sudah",
+"mulai": 285.48,
+"akhir": 285.7,
+"bagian": "bab 2",
+"baris": 18
+},
+{
+"kata": "nggak",
+"mulai": 285.7,
+"akhir": 285.84,
+"bagian": "bab 2",
+"baris": 18
+},
+{
+"kata": "bisa",
+"mulai": 285.84,
+"akhir": 286.02,
+"bagian": "bab 2",
+"baris": 18
+},
+{
+"kata": "kamu",
+"mulai": 286.02,
+"akhir": 286.22,
+"bagian": "bab 2",
+"baris": 18
+},
+{
+"kata": "tanya",
+"mulai": 286.22,
+"akhir": 286.5,
+"bagian": "bab 2",
+"baris": 18
+},
+{
+"kata": "lagi...",
+"mulai": 286.5,
+"akhir": 286.94,
+"bagian": "bab 2",
+"baris": 18
+},
+{
+"kata": "tapi",
+"mulai": 287.82,
+"akhir": 288.48,
+"bagian": "bab 2",
+"baris": 18
+},
+{
+"kata": "kamu",
+"mulai": 288.48,
+"akhir": 288.68,
+"bagian": "bab 2",
+"baris": 18
+},
+{
+"kata": "masih",
+"mulai": 288.68,
+"akhir": 288.88,
+"bagian": "bab 2",
+"baris": 18
+},
+{
+"kata": "terus",
+"mulai": 288.88,
+"akhir": 289.06,
+"bagian": "bab 2",
+"baris": 18
+},
+{
+"kata": "coba",
+"mulai": 289.06,
+"akhir": 289.32,
+"bagian": "bab 2",
+"baris": 18
+},
+{
+"kata": "masak,",
+"mulai": 289.32,
+"akhir": 289.84,
+"bagian": "bab 2",
+"baris": 18
+},
+{
+"kata": "sampai",
+"mulai": 290.12,
+"akhir": 290.7,
+"bagian": "bab 2",
+"baris": 18
+},
+{
+"kata": "rasanya",
+"mulai": 290.7,
+"akhir": 291.18,
+"bagian": "bab 2",
+"baris": 18
+},
+{
+"kata": "mirip...",
+"mulai": 291.18,
+"akhir": 291.6,
+"bagian": "bab 2",
+"baris": 18
+},
+{
+"kata": "Nggak",
+"mulai": 292.34,
+"akhir": 292.68,
+"bagian": "bab 2",
+"baris": 19
+},
+{
+"kata": "apa-apa.",
+"mulai": 292.9,
+"akhir": 293.32,
+"bagian": "bab 2",
+"baris": 19
+},
+{
+"kata": "Besok",
+"mulai": 294.0,
+"akhir": 294.36,
+"bagian": "bab 2",
+"baris": 19
+},
+{
+"kata": "coba",
+"mulai": 294.36,
+"akhir": 294.58,
+"bagian": "bab 2",
+"baris": 19
+},
+{
+"kata": "lagi.",
+"mulai": 294.58,
+"akhir": 294.92,
+"bagian": "bab 2",
+"baris": 19
+},
+{
+"kata": "HP-mu",
+"mulai": 296.3,
+"akhir": 296.96,
+"bagian": "bab 2",
+"baris": 20
+},
+{
+"kata": "bunyi.",
+"mulai": 296.96,
+"akhir": 297.3,
+"bagian": "bab 2",
+"baris": 20
+},
+{
+"kata": "\"Sudah",
+"mulai": 298.0,
+"akhir": 298.44,
+"bagian": "bab 2",
+"baris": 21
+},
+{
+"kata": "dicoba?",
+"mulai": 298.44,
+"akhir": 298.82,
+"bagian": "bab 2",
+"baris": 21
+},
+{
+"kata": "Enak?\"",
+"mulai": 299.46,
+"akhir": 299.84,
+"bagian": "bab 2",
+"baris": 21
+},
+{
+"kata": "Kamu",
+"mulai": 300.64,
+"akhir": 300.92,
+"bagian": "bab 2",
+"baris": 22
+},
+{
+"kata": "lihat",
+"mulai": 300.92,
+"akhir": 301.16,
+"bagian": "bab 2",
+"baris": 22
+},
+{
+"kata": "piringmu.",
+"mulai": 301.16,
+"akhir": 301.62,
+"bagian": "bab 2",
+"baris": 22
+},
+{
+"kata": "\"Enak.",
+"mulai": 302.28,
+"akhir": 302.78,
+"bagian": "bab 2",
+"baris": 23
+},
+{
+"kata": "Persis",
+"mulai": 303.5,
+"akhir": 304.22,
+"bagian": "bab 2",
+"baris": 23
+},
+{
+"kata": "seperti",
+"mulai": 304.22,
+"akhir": 304.46,
+"bagian": "bab 2",
+"baris": 23
+},
+{
+"kata": "di",
+"mulai": 304.46,
+"akhir": 304.7,
+"bagian": "bab 2",
+"baris": 23
+},
+{
+"kata": "rumah.\"",
+"mulai": 304.7,
+"akhir": 304.86,
+"bagian": "bab 2",
+"baris": 23
+},
+{
+"kata": "Jam",
+"mulai": 310.0,
+"akhir": 310.22,
+"bagian": "bab 3",
+"baris": 0
+},
+{
+"kata": "sebelas",
+"mulai": 310.22,
+"akhir": 310.56,
+"bagian": "bab 3",
+"baris": 0
+},
+{
+"kata": "malam.",
+"mulai": 310.56,
+"akhir": 311.52,
+"bagian": "bab 3",
+"baris": 0
+},
+{
+"kata": "Badanmu",
+"mulai": 311.96,
+"akhir": 312.76,
+"bagian": "bab 3",
+"baris": 1
+},
+{
+"kata": "panas.",
+"mulai": 312.76,
+"akhir": 313.4,
+"bagian": "bab 3",
+"baris": 1
+},
+{
+"kata": "Kamu",
+"mulai": 314.14,
+"akhir": 314.44,
+"bagian": "bab 3",
+"baris": 1
+},
+{
+"kata": "tarik",
+"mulai": 314.44,
+"akhir": 314.8,
+"bagian": "bab 3",
+"baris": 1
+},
+{
+"kata": "selimut",
+"mulai": 314.8,
+"akhir": 315.28,
+"bagian": "bab 3",
+"baris": 1
+},
+{
+"kata": "sampai",
+"mulai": 315.28,
+"akhir": 315.64,
+"bagian": "bab 3",
+"baris": 1
+},
+{
+"kata": "ke",
+"mulai": 315.64,
+"akhir": 315.74,
+"bagian": "bab 3",
+"baris": 1
+},
+{
+"kata": "leher,",
+"mulai": 315.64,
+"akhir": 316.22,
+"bagian": "bab 3",
+"baris": 1
+},
+{
+"kata": "tapi",
+"mulai": 316.5,
+"akhir": 317.26,
+"bagian": "bab 3",
+"baris": 1
+},
+{
+"kata": "tetap",
+"mulai": 317.26,
+"akhir": 317.62,
+"bagian": "bab 3",
+"baris": 1
+},
+{
+"kata": "menggigil.",
+"mulai": 317.62,
+"akhir": 318.14,
+"bagian": "bab 3",
+"baris": 1
+},
+{
+"kata": "Waktu",
+"mulai": 319.28,
+"akhir": 319.72,
+"bagian": "bab 3",
+"baris": 2
+},
+{
+"kata": "kecil,",
+"mulai": 319.72,
+"akhir": 320.3,
+"bagian": "bab 3",
+"baris": 2
+},
+{
+"kata": "kalau",
+"mulai": 320.94,
+"akhir": 321.18,
+"bagian": "bab 3",
+"baris": 2
+},
+{
+"kata": "kamu",
+"mulai": 321.18,
+"akhir": 321.44,
+"bagian": "bab 3",
+"baris": 2
+},
+{
+"kata": "demam,",
+"mulai": 321.44,
+"akhir": 321.94,
+"bagian": "bab 3",
+"baris": 2
+},
+{
+"kata": "ada",
+"mulai": 322.44,
+"akhir": 322.62,
+"bagian": "bab 3",
+"baris": 2
+},
+{
+"kata": "tangan",
+"mulai": 322.62,
+"akhir": 322.98,
+"bagian": "bab 3",
+"baris": 2
+},
+{
+"kata": "yang",
+"mulai": 322.98,
+"akhir": 323.12,
+"bagian": "bab 3",
+"baris": 2
+},
+{
+"kata": "bolak-balik",
+"mulai": 323.4,
+"akhir": 323.72,
+"bagian": "bab 3",
+"baris": 2
+},
+{
+"kata": "menempel",
+"mulai": 323.72,
+"akhir": 324.22,
+"bagian": "bab 3",
+"baris": 2
+},
+{
+"kata": "di",
+"mulai": 324.22,
+"akhir": 324.38,
+"bagian": "bab 3",
+"baris": 2
+},
+{
+"kata": "keningmu.",
+"mulai": 324.38,
+"akhir": 324.78,
+"bagian": "bab 3",
+"baris": 2
+},
+{
+"kata": "Semalaman.",
+"mulai": 325.54,
+"akhir": 326.2,
+"bagian": "bab 3",
+"baris": 2
+},
+{
+"kata": "Kamu",
+"mulai": 327.28,
+"akhir": 327.64,
+"bagian": "bab 3",
+"baris": 2
+},
+{
+"kata": "kira",
+"mulai": 327.64,
+"akhir": 327.8,
+"bagian": "bab 3",
+"baris": 2
+},
+{
+"kata": "semua",
+"mulai": 327.8,
+"akhir": 328.0,
+"bagian": "bab 3",
+"baris": 2
+},
+{
+"kata": "orang",
+"mulai": 328.0,
+"akhir": 328.32,
+"bagian": "bab 3",
+"baris": 2
+},
+{
+"kata": "sudah",
+"mulai": 328.32,
+"akhir": 328.54,
+"bagian": "bab 3",
+"baris": 2
+},
+{
+"kata": "tidur.",
+"mulai": 328.54,
+"akhir": 329.06,
+"bagian": "bab 3",
+"baris": 2
+},
+{
+"kata": "Padahal",
+"mulai": 329.86,
+"akhir": 330.66,
+"bagian": "bab 3",
+"baris": 2
+},
+{
+"kata": "ada",
+"mulai": 330.66,
+"akhir": 331.28,
+"bagian": "bab 3",
+"baris": 2
+},
+{
+"kata": "satu",
+"mulai": 331.28,
+"akhir": 331.7,
+"bagian": "bab 3",
+"baris": 2
+},
+{
+"kata": "yang",
+"mulai": 331.7,
+"akhir": 331.94,
+"bagian": "bab 3",
+"baris": 2
+},
+{
+"kata": "nggak",
+"mulai": 331.94,
+"akhir": 332.1,
+"bagian": "bab 3",
+"baris": 2
+},
+{
+"kata": "tidur",
+"mulai": 332.1,
+"akhir": 332.52,
+"bagian": "bab 3",
+"baris": 2
+},
+{
+"kata": "sama",
+"mulai": 332.52,
+"akhir": 332.68,
+"bagian": "bab 3",
+"baris": 2
+},
+{
+"kata": "sekali.",
+"mulai": 332.68,
+"akhir": 333.06,
+"bagian": "bab 3",
+"baris": 2
+},
+{
+"kata": "Malam",
+"mulai": 334.12,
+"akhir": 334.88,
+"bagian": "bab 3",
+"baris": 3
+},
+{
+"kata": "ini,",
+"mulai": 334.88,
+"akhir": 335.24,
+"bagian": "bab 3",
+"baris": 3
+},
+{
+"kata": "kamu",
+"mulai": 335.82,
+"akhir": 336.18,
+"bagian": "bab 3",
+"baris": 3
+},
+{
+"kata": "taruh",
+"mulai": 336.18,
+"akhir": 336.54,
+"bagian": "bab 3",
+"baris": 3
+},
+{
+"kata": "tanganmu",
+"mulai": 336.54,
+"akhir": 336.92,
+"bagian": "bab 3",
+"baris": 3
+},
+{
+"kata": "sendiri",
+"mulai": 336.92,
+"akhir": 337.22,
+"bagian": "bab 3",
+"baris": 3
+},
+{
+"kata": "di",
+"mulai": 337.22,
+"akhir": 337.42,
+"bagian": "bab 3",
+"baris": 3
+},
+{
+"kata": "kening.",
+"mulai": 337.42,
+"akhir": 337.64,
+"bagian": "bab 3",
+"baris": 3
+},
+{
+"kata": "Nggak",
+"mulai": 338.44,
+"akhir": 339.2,
+"bagian": "bab 3",
+"baris": 4
+},
+{
+"kata": "terasa",
+"mulai": 339.2,
+"akhir": 339.48,
+"bagian": "bab 3",
+"baris": 4
+},
+{
+"kata": "apa-apa.",
+"mulai": 339.74,
+"akhir": 339.98,
+"bagian": "bab 3",
+"baris": 4
+},
+{
+"kata": "Tanganmu",
+"mulai": 340.52,
+"akhir": 341.54,
+"bagian": "bab 3",
+"baris": 4
+},
+{
+"kata": "sama",
+"mulai": 341.54,
+"akhir": 341.8,
+"bagian": "bab 3",
+"baris": 4
+},
+{
+"kata": "panasnya.",
+"mulai": 341.8,
+"akhir": 342.56,
+"bagian": "bab 3",
+"baris": 4
+},
+{
+"kata": "Kamu",
+"mulai": 343.28,
+"akhir": 343.92,
+"bagian": "bab 3",
+"baris": 5
+},
+{
+"kata": "ambil",
+"mulai": 343.92,
+"akhir": 344.18,
+"bagian": "bab 3",
+"baris": 5
+},
+{
+"kata": "HP.",
+"mulai": 344.18,
+"akhir": 344.46,
+"bagian": "bab 3",
+"baris": 5
+},
+{
+"kata": "Kamu",
+"mulai": 345.48,
+"akhir": 345.82,
+"bagian": "bab 3",
+"baris": 5
+},
+{
+"kata": "ketik,",
+"mulai": 345.82,
+"akhir": 346.3,
+"bagian": "bab 3",
+"baris": 5
+},
+{
+"kata": "\"Aku",
+"mulai": 346.92,
+"akhir": 347.4,
+"bagian": "bab 3",
+"baris": 5
+},
+{
+"kata": "sakit.\"",
+"mulai": 347.4,
+"akhir": 347.82,
+"bagian": "bab 3",
+"baris": 5
+},
+{
+"kata": "Kamu",
+"mulai": 348.92,
+"akhir": 349.42,
+"bagian": "bab 3",
+"baris": 6
+},
+{
+"kata": "lihat",
+"mulai": 349.42,
+"akhir": 349.7,
+"bagian": "bab 3",
+"baris": 6
+},
+{
+"kata": "lama",
+"mulai": 349.7,
+"akhir": 350.1,
+"bagian": "bab 3",
+"baris": 6
+},
+{
+"kata": "sekali.",
+"mulai": 350.1,
+"akhir": 350.46,
+"bagian": "bab 3",
+"baris": 6
+},
+{
+"kata": "Lalu",
+"mulai": 351.8,
+"akhir": 352.04,
+"bagian": "bab 3",
+"baris": 6
+},
+{
+"kata": "kamu",
+"mulai": 352.04,
+"akhir": 352.26,
+"bagian": "bab 3",
+"baris": 6
+},
+{
+"kata": "hapus",
+"mulai": 352.26,
+"akhir": 352.54,
+"bagian": "bab 3",
+"baris": 6
+},
+{
+"kata": "lagi,",
+"mulai": 352.54,
+"akhir": 352.94,
+"bagian": "bab 3",
+"baris": 6
+},
+{
+"kata": "pelan-pelan.",
+"mulai": 353.92,
+"akhir": 354.3,
+"bagian": "bab 3",
+"baris": 6
+},
+{
+"kata": "Kamu",
+"mulai": 355.22,
+"akhir": 355.54,
+"bagian": "bab 3",
+"baris": 6
+},
+{
+"kata": "ganti",
+"mulai": 355.54,
+"akhir": 355.78,
+"bagian": "bab 3",
+"baris": 6
+},
+{
+"kata": "jadi,",
+"mulai": 355.78,
+"akhir": 356.24,
+"bagian": "bab 3",
+"baris": 6
+},
+{
+"kata": "\"Lagi",
+"mulai": 357.2,
+"akhir": 357.5,
+"bagian": "bab 3",
+"baris": 6
+},
+{
+"kata": "apa?\"",
+"mulai": 357.5,
+"akhir": 357.8,
+"bagian": "bab 3",
+"baris": 6
+},
+{
+"kata": "Langsung",
+"mulai": 358.8,
+"akhir": 359.34,
+"bagian": "bab 3",
+"baris": 7
+},
+{
+"kata": "dibalas.",
+"mulai": 359.34,
+"akhir": 359.86,
+"bagian": "bab 3",
+"baris": 7
+},
+{
+"kata": "\"Belum",
+"mulai": 360.24,
+"akhir": 360.96,
+"bagian": "bab 3",
+"baris": 8
+},
+{
+"kata": "tidur.",
+"mulai": 360.96,
+"akhir": 361.56,
+"bagian": "bab 3",
+"baris": 8
+},
+{
+"kata": "Kamu",
+"mulai": 362.0,
+"akhir": 362.2,
+"bagian": "bab 3",
+"baris": 8
+},
+{
+"kata": "kenapa?\"",
+"mulai": 362.2,
+"akhir": 362.62,
+"bagian": "bab 3",
+"baris": 8
+},
+{
+"kata": "\"Nggak",
+"mulai": 363.94,
+"akhir": 364.16,
+"bagian": "bab 3",
+"baris": 9
+},
+{
+"kata": "apa-apa.",
+"mulai": 364.3,
+"akhir": 364.68,
+"bagian": "bab 3",
+"baris": 9
+},
+{
+"kata": "Iseng",
+"mulai": 365.24,
+"akhir": 365.44,
+"bagian": "bab 3",
+"baris": 9
+},
+{
+"kata": "aja.\"",
+"mulai": 365.44,
+"akhir": 365.74,
+"bagian": "bab 3",
+"baris": 9
+},
+{
+"kata": "\"Kalau",
+"mulai": 366.66,
+"akhir": 367.2,
+"bagian": "bab 3",
+"baris": 10
+},
+{
+"kata": "sakit,",
+"mulai": 367.2,
+"akhir": 367.6,
+"bagian": "bab 3",
+"baris": 10
+},
+{
+"kata": "bilang,",
+"mulai": 367.86,
+"akhir": 368.06,
+"bagian": "bab 3",
+"baris": 10
+},
+{
+"kata": "ya.\"",
+"mulai": 368.06,
+"akhir": 368.32,
+"bagian": "bab 3",
+"baris": 10
+},
+{
+"kata": "Kamu",
+"mulai": 369.4,
+"akhir": 369.78,
+"bagian": "bab 3",
+"baris": 11
+},
+{
+"kata": "baca",
+"mulai": 369.78,
+"akhir": 370.1,
+"bagian": "bab 3",
+"baris": 11
+},
+{
+"kata": "kalimat",
+"mulai": 370.1,
+"akhir": 370.44,
+"bagian": "bab 3",
+"baris": 11
+},
+{
+"kata": "itu",
+"mulai": 370.44,
+"akhir": 370.74,
+"bagian": "bab 3",
+"baris": 11
+},
+{
+"kata": "berkali-kali,",
+"mulai": 370.74,
+"akhir": 371.28,
+"bagian": "bab 3",
+"baris": 11
+},
+{
+"kata": "sampai",
+"mulai": 372.18,
+"akhir": 372.68,
+"bagian": "bab 3",
+"baris": 11
+},
+{
+"kata": "hurufnya",
+"mulai": 372.68,
+"akhir": 373.12,
+"bagian": "bab 3",
+"baris": 11
+},
+{
+"kata": "kabur.",
+"mulai": 373.12,
+"akhir": 373.56,
+"bagian": "bab 3",
+"baris": 11
+},
+{
+"kata": "Lalu",
+"mulai": 374.4,
+"akhir": 374.8,
+"bagian": "bab 3",
+"baris": 11
+},
+{
+"kata": "kamu",
+"mulai": 374.8,
+"akhir": 375.02,
+"bagian": "bab 3",
+"baris": 11
+},
+{
+"kata": "balas...",
+"mulai": 375.02,
+"akhir": 375.58,
+"bagian": "bab 3",
+"baris": 11
+},
+{
+"kata": "\"Iya.\"",
+"mulai": 376.58,
+"akhir": 376.88,
+"bagian": "bab 3",
+"baris": 11
+},
+{
+"kata": "Dengar",
+"mulai": 378.02,
+"akhir": 378.36,
+"bagian": "bab 3",
+"baris": 12
+},
+{
+"kata": "aku,",
+"mulai": 378.36,
+"akhir": 378.58,
+"bagian": "bab 3",
+"baris": 12
+},
+{
+"kata": "ya.",
+"mulai": 378.58,
+"akhir": 378.78,
+"bagian": "bab 3",
+"baris": 12
+},
+{
+"kata": "Kamu",
+"mulai": 379.68,
+"akhir": 379.98,
+"bagian": "bab 3",
+"baris": 12
+},
+{
+"kata": "nggak",
+"mulai": 379.98,
+"akhir": 380.16,
+"bagian": "bab 3",
+"baris": 12
+},
+{
+"kata": "merepotkan",
+"mulai": 380.16,
+"akhir": 380.78,
+"bagian": "bab 3",
+"baris": 12
+},
+{
+"kata": "siapa-siapa.",
+"mulai": 381.28,
+"akhir": 381.74,
+"bagian": "bab 3",
+"baris": 12
+},
+{
+"kata": "Kalau",
+"mulai": 382.74,
+"akhir": 383.18,
+"bagian": "bab 3",
+"baris": 13
+},
+{
+"kata": "malam",
+"mulai": 383.18,
+"akhir": 383.52,
+"bagian": "bab 3",
+"baris": 13
+},
+{
+"kata": "ini",
+"mulai": 383.52,
+"akhir": 383.66,
+"bagian": "bab 3",
+"baris": 13
+},
+{
+"kata": "kamu",
+"mulai": 383.66,
+"akhir": 383.88,
+"bagian": "bab 3",
+"baris": 13
+},
+{
+"kata": "sakit,",
+"mulai": 383.88,
+"akhir": 384.48,
+"bagian": "bab 3",
+"baris": 13
+},
+{
+"kata": "ketuk",
+"mulai": 384.9,
+"akhir": 385.32,
+"bagian": "bab 3",
+"baris": 13
+},
+{
+"kata": "pintu",
+"mulai": 385.32,
+"akhir": 385.62,
+"bagian": "bab 3",
+"baris": 13
+},
+{
+"kata": "sebelah.",
+"mulai": 385.62,
+"akhir": 386.0,
+"bagian": "bab 3",
+"baris": 13
+},
+{
+"kata": "Atau",
+"mulai": 386.56,
+"akhir": 387.22,
+"bagian": "bab 3",
+"baris": 13
+},
+{
+"kata": "kirim",
+"mulai": 387.22,
+"akhir": 387.52,
+"bagian": "bab 3",
+"baris": 13
+},
+{
+"kata": "pesan",
+"mulai": 387.52,
+"akhir": 387.86,
+"bagian": "bab 3",
+"baris": 13
+},
+{
+"kata": "ke",
+"mulai": 387.86,
+"akhir": 387.96,
+"bagian": "bab 3",
+"baris": 13
+},
+{
+"kata": "satu",
+"mulai": 387.96,
+"akhir": 388.2,
+"bagian": "bab 3",
+"baris": 13
+},
+{
+"kata": "teman.",
+"mulai": 388.2,
+"akhir": 388.46,
+"bagian": "bab 3",
+"baris": 13
+},
+{
+"kata": "Bilang",
+"mulai": 389.22,
+"akhir": 389.58,
+"bagian": "bab 3",
+"baris": 13
+},
+{
+"kata": "aja,",
+"mulai": 389.58,
+"akhir": 389.9,
+"bagian": "bab 3",
+"baris": 13
+},
+{
+"kata": "\"Aku",
+"mulai": 390.72,
+"akhir": 391.04,
+"bagian": "bab 3",
+"baris": 13
+},
+{
+"kata": "sakit.",
+"mulai": 391.04,
+"akhir": 391.52,
+"bagian": "bab 3",
+"baris": 13
+},
+{
+"kata": "Temani",
+"mulai": 392.22,
+"akhir": 392.62,
+"bagian": "bab 3",
+"baris": 13
+},
+{
+"kata": "aku,",
+"mulai": 392.62,
+"akhir": 392.88,
+"bagian": "bab 3",
+"baris": 13
+},
+{
+"kata": "ya.\"",
+"mulai": 392.88,
+"akhir": 393.1,
+"bagian": "bab 3",
+"baris": 13
+},
+{
+"kata": "Kamu",
+"mulai": 394.18,
+"akhir": 394.56,
+"bagian": "bab 3",
+"baris": 13
+},
+{
+"kata": "nggak",
+"mulai": 394.56,
+"akhir": 394.68,
+"bagian": "bab 3",
+"baris": 13
+},
+{
+"kata": "harus",
+"mulai": 394.68,
+"akhir": 394.94,
+"bagian": "bab 3",
+"baris": 13
+},
+{
+"kata": "sembuh",
+"mulai": 394.94,
+"akhir": 395.24,
+"bagian": "bab 3",
+"baris": 13
+},
+{
+"kata": "sendirian.",
+"mulai": 395.24,
+"akhir": 395.8,
+"bagian": "bab 3",
+"baris": 13
+},
+{
+"kata": "Sekarang,",
+"mulai": 396.98,
+"akhir": 397.74,
+"bagian": "bab 3",
+"baris": 14
+},
+{
+"kata": "taruh",
+"mulai": 398.32,
+"akhir": 398.64,
+"bagian": "bab 3",
+"baris": 14
+},
+{
+"kata": "lagi",
+"mulai": 398.64,
+"akhir": 398.88,
+"bagian": "bab 3",
+"baris": 14
+},
+{
+"kata": "tanganmu",
+"mulai": 398.88,
+"akhir": 399.22,
+"bagian": "bab 3",
+"baris": 14
+},
+{
+"kata": "di",
+"mulai": 399.22,
+"akhir": 399.36,
+"bagian": "bab 3",
+"baris": 14
+},
+{
+"kata": "kening.",
+"mulai": 399.36,
+"akhir": 399.54,
+"bagian": "bab 3",
+"baris": 14
+},
+{
+"kata": "Biarkan",
+"mulai": 400.52,
+"akhir": 400.98,
+"bagian": "bab 3",
+"baris": 14
+},
+{
+"kata": "di",
+"mulai": 400.98,
+"akhir": 401.22,
+"bagian": "bab 3",
+"baris": 14
+},
+{
+"kata": "situ",
+"mulai": 401.22,
+"akhir": 401.42,
+"bagian": "bab 3",
+"baris": 14
+},
+{
+"kata": "sebentar.",
+"mulai": 401.42,
+"akhir": 401.82,
+"bagian": "bab 3",
+"baris": 14
+},
+{
+"kata": "Supaya",
+"mulai": 402.78,
+"akhir": 403.32,
+"bagian": "bab 3",
+"baris": 14
+},
+{
+"kata": "badanmu",
+"mulai": 403.32,
+"akhir": 403.72,
+"bagian": "bab 3",
+"baris": 14
+},
+{
+"kata": "tahu,",
+"mulai": 403.72,
+"akhir": 404.08,
+"bagian": "bab 3",
+"baris": 14
+},
+{
+"kata": "malam",
+"mulai": 404.9,
+"akhir": 405.18,
+"bagian": "bab 3",
+"baris": 14
+},
+{
+"kata": "ini",
+"mulai": 405.18,
+"akhir": 405.56,
+"bagian": "bab 3",
+"baris": 14
+},
+{
+"kata": "ada",
+"mulai": 405.56,
+"akhir": 406.26,
+"bagian": "bab 3",
+"baris": 14
+},
+{
+"kata": "yang",
+"mulai": 406.26,
+"akhir": 406.44,
+"bagian": "bab 3",
+"baris": 14
+},
+{
+"kata": "jaga.",
+"mulai": 406.44,
+"akhir": 406.96,
+"bagian": "bab 3",
+"baris": 14
+},
+{
+"kata": "Oh",
+"mulai": 407.82,
+"akhir": 408.48,
+"bagian": "bab 3",
+"baris": 15
+},
+{
+"kata": "iya.",
+"mulai": 408.48,
+"akhir": 408.8,
+"bagian": "bab 3",
+"baris": 15
+},
+{
+"kata": "Ada",
+"mulai": 409.46,
+"akhir": 409.78,
+"bagian": "bab 3",
+"baris": 15
+},
+{
+"kata": "satu",
+"mulai": 409.78,
+"akhir": 410.02,
+"bagian": "bab 3",
+"baris": 15
+},
+{
+"kata": "hal",
+"mulai": 410.02,
+"akhir": 410.34,
+"bagian": "bab 3",
+"baris": 15
+},
+{
+"kata": "yang",
+"mulai": 410.34,
+"akhir": 410.5,
+"bagian": "bab 3",
+"baris": 15
+},
+{
+"kata": "tadi",
+"mulai": 410.5,
+"akhir": 410.82,
+"bagian": "bab 3",
+"baris": 15
+},
+{
+"kata": "nggak",
+"mulai": 410.82,
+"akhir": 410.98,
+"bagian": "bab 3",
+"baris": 15
+},
+{
+"kata": "kamu",
+"mulai": 410.98,
+"akhir": 411.2,
+"bagian": "bab 3",
+"baris": 15
+},
+{
+"kata": "sadari.",
+"mulai": 411.2,
+"akhir": 411.64,
+"bagian": "bab 3",
+"baris": 15
+},
+{
+"kata": "Itu",
+"mulai": 412.34,
+"akhir": 412.94,
+"bagian": "bab 3",
+"baris": 16
+},
+{
+"kata": "sudah",
+"mulai": 412.94,
+"akhir": 413.18,
+"bagian": "bab 3",
+"baris": 16
+},
+{
+"kata": "jam",
+"mulai": 413.18,
+"akhir": 413.42,
+"bagian": "bab 3",
+"baris": 16
+},
+{
+"kata": "sebelas",
+"mulai": 413.42,
+"akhir": 413.72,
+"bagian": "bab 3",
+"baris": 16
+},
+{
+"kata": "malam.",
+"mulai": 413.72,
+"akhir": 414.22,
+"bagian": "bab 3",
+"baris": 16
+},
+{
+"kata": "Dan",
+"mulai": 414.88,
+"akhir": 415.28,
+"bagian": "bab 3",
+"baris": 16
+},
+{
+"kata": "pesanmu",
+"mulai": 415.28,
+"akhir": 415.7,
+"bagian": "bab 3",
+"baris": 16
+},
+{
+"kata": "dibalas...",
+"mulai": 415.7,
+"akhir": 416.34,
+"bagian": "bab 3",
+"baris": 16
+},
+{
+"kata": "nggak",
+"mulai": 416.98,
+"akhir": 417.32,
+"bagian": "bab 3",
+"baris": 16
+},
+{
+"kata": "sampai",
+"mulai": 417.32,
+"akhir": 417.68,
+"bagian": "bab 3",
+"baris": 16
+},
+{
+"kata": "satu",
+"mulai": 417.68,
+"akhir": 417.92,
+"bagian": "bab 3",
+"baris": 16
+},
+{
+"kata": "menit.",
+"mulai": 417.92,
+"akhir": 418.18,
+"bagian": "bab 3",
+"baris": 16
+},
+{
+"kata": "Jam",
+"mulai": 423.33,
+"akhir": 423.61,
+"bagian": "bab 4",
+"baris": 0
+},
+{
+"kata": "satu",
+"mulai": 423.61,
+"akhir": 423.91,
+"bagian": "bab 4",
+"baris": 0
+},
+{
+"kata": "malam.",
+"mulai": 423.91,
+"akhir": 424.43,
+"bagian": "bab 4",
+"baris": 0
+},
+{
+"kata": "Kamu",
+"mulai": 426.13,
+"akhir": 426.89,
+"bagian": "bab 4",
+"baris": 1
+},
+{
+"kata": "nggak",
+"mulai": 426.89,
+"akhir": 427.03,
+"bagian": "bab 4",
+"baris": 1
+},
+{
+"kata": "bisa",
+"mulai": 427.03,
+"akhir": 427.23,
+"bagian": "bab 4",
+"baris": 1
+},
+{
+"kata": "tidur.",
+"mulai": 427.23,
+"akhir": 427.71,
+"bagian": "bab 4",
+"baris": 1
+},
+{
+"kata": "Kamu",
+"mulai": 428.45,
+"akhir": 429.11,
+"bagian": "bab 4",
+"baris": 1
+},
+{
+"kata": "buka",
+"mulai": 429.11,
+"akhir": 429.35,
+"bagian": "bab 4",
+"baris": 1
+},
+{
+"kata": "galeri,",
+"mulai": 429.35,
+"akhir": 429.81,
+"bagian": "bab 4",
+"baris": 1
+},
+{
+"kata": "dan",
+"mulai": 430.21,
+"akhir": 430.59,
+"bagian": "bab 4",
+"baris": 1
+},
+{
+"kata": "kamu",
+"mulai": 430.59,
+"akhir": 430.83,
+"bagian": "bab 4",
+"baris": 1
+},
+{
+"kata": "temukan",
+"mulai": 430.83,
+"akhir": 431.21,
+"bagian": "bab 4",
+"baris": 1
+},
+{
+"kata": "satu",
+"mulai": 431.21,
+"akhir": 431.71,
+"bagian": "bab 4",
+"baris": 1
+},
+{
+"kata": "video",
+"mulai": 431.71,
+"akhir": 432.03,
+"bagian": "bab 4",
+"baris": 1
+},
+{
+"kata": "lama.",
+"mulai": 432.03,
+"akhir": 432.35,
+"bagian": "bab 4",
+"baris": 1
+},
+{
+"kata": "Cuma",
+"mulai": 433.27,
+"akhir": 433.65,
+"bagian": "bab 4",
+"baris": 1
+},
+{
+"kata": "dua",
+"mulai": 433.65,
+"akhir": 433.84,
+"bagian": "bab 4",
+"baris": 1
+},
+{
+"kata": "belas",
+"mulai": 433.84,
+"akhir": 434.03,
+"bagian": "bab 4",
+"baris": 1
+},
+{
+"kata": "detik.",
+"mulai": 434.03,
+"akhir": 434.55,
+"bagian": "bab 4",
+"baris": 1
+},
+{
+"kata": "Meja",
+"mulai": 435.17,
+"akhir": 435.57,
+"bagian": "bab 4",
+"baris": 1
+},
+{
+"kata": "makan",
+"mulai": 435.57,
+"akhir": 435.77,
+"bagian": "bab 4",
+"baris": 1
+},
+{
+"kata": "di",
+"mulai": 435.77,
+"akhir": 435.99,
+"bagian": "bab 4",
+"baris": 1
+},
+{
+"kata": "rumah,",
+"mulai": 435.99,
+"akhir": 436.25,
+"bagian": "bab 4",
+"baris": 1
+},
+{
+"kata": "waktu",
+"mulai": 436.93,
+"akhir": 437.17,
+"bagian": "bab 4",
+"baris": 1
+},
+{
+"kata": "kamu",
+"mulai": 437.17,
+"akhir": 437.43,
+"bagian": "bab 4",
+"baris": 1
+},
+{
+"kata": "terakhir",
+"mulai": 437.43,
+"akhir": 437.79,
+"bagian": "bab 4",
+"baris": 1
+},
+{
+"kata": "pulang.",
+"mulai": 437.79,
+"akhir": 438.17,
+"bagian": "bab 4",
+"baris": 1
+},
+{
+"kata": "\"Sudah,",
+"mulai": 439.19,
+"akhir": 439.95,
+"bagian": "bab 4",
+"baris": 2
+},
+{
+"kata": "jangan",
+"mulai": 439.95,
+"akhir": 440.25,
+"bagian": "bab 4",
+"baris": 2
+},
+{
+"kata": "direkam",
+"mulai": 440.25,
+"akhir": 440.63,
+"bagian": "bab 4",
+"baris": 2
+},
+{
+"kata": "terus.",
+"mulai": 440.63,
+"akhir": 440.93,
+"bagian": "bab 4",
+"baris": 2
+},
+{
+"kata": "Sini,",
+"mulai": 441.55,
+"akhir": 441.81,
+"bagian": "bab 4",
+"baris": 2
+},
+{
+"kata": "makan.\"",
+"mulai": 441.81,
+"akhir": 442.25,
+"bagian": "bab 4",
+"baris": 2
+},
+{
+"kata": "Kamu",
+"mulai": 443.49,
+"akhir": 444.23,
+"bagian": "bab 4",
+"baris": 3
+},
+{
+"kata": "putar",
+"mulai": 444.23,
+"akhir": 444.49,
+"bagian": "bab 4",
+"baris": 3
+},
+{
+"kata": "lagi.",
+"mulai": 444.49,
+"akhir": 444.81,
+"bagian": "bab 4",
+"baris": 3
+},
+{
+"kata": "Lalu",
+"mulai": 445.75,
+"akhir": 446.13,
+"bagian": "bab 4",
+"baris": 3
+},
+{
+"kata": "sekali",
+"mulai": 446.13,
+"akhir": 446.59,
+"bagian": "bab 4",
+"baris": 3
+},
+{
+"kata": "lagi.",
+"mulai": 446.59,
+"akhir": 447.01,
+"bagian": "bab 4",
+"baris": 3
+},
+{
+"kata": "Dan",
+"mulai": 448.11,
+"akhir": 448.47,
+"bagian": "bab 4",
+"baris": 4
+},
+{
+"kata": "baru",
+"mulai": 448.47,
+"akhir": 449.37,
+"bagian": "bab 4",
+"baris": 4
+},
+{
+"kata": "di",
+"mulai": 449.37,
+"akhir": 449.53,
+"bagian": "bab 4",
+"baris": 4
+},
+{
+"kata": "putaran",
+"mulai": 449.53,
+"akhir": 449.85,
+"bagian": "bab 4",
+"baris": 4
+},
+{
+"kata": "ketiga,",
+"mulai": 449.85,
+"akhir": 450.39,
+"bagian": "bab 4",
+"baris": 4
+},
+{
+"kata": "kamu",
+"mulai": 451.11,
+"akhir": 451.33,
+"bagian": "bab 4",
+"baris": 4
+},
+{
+"kata": "lihat",
+"mulai": 451.33,
+"akhir": 451.61,
+"bagian": "bab 4",
+"baris": 4
+},
+{
+"kata": "sesuatu.",
+"mulai": 451.61,
+"akhir": 452.09,
+"bagian": "bab 4",
+"baris": 4
+},
+{
+"kata": "Rambutnya.",
+"mulai": 453.03,
+"akhir": 453.85,
+"bagian": "bab 4",
+"baris": 4
+},
+{
+"kata": "Sejak",
+"mulai": 454.59,
+"akhir": 455.11,
+"bagian": "bab 4",
+"baris": 4
+},
+{
+"kata": "kapan",
+"mulai": 455.11,
+"akhir": 455.41,
+"bagian": "bab 4",
+"baris": 4
+},
+{
+"kata": "jadi",
+"mulai": 455.41,
+"akhir": 455.59,
+"bagian": "bab 4",
+"baris": 4
+},
+{
+"kata": "seputih",
+"mulai": 455.59,
+"akhir": 456.05,
+"bagian": "bab 4",
+"baris": 4
+},
+{
+"kata": "itu?",
+"mulai": 456.05,
+"akhir": 456.31,
+"bagian": "bab 4",
+"baris": 4
+},
+{
+"kata": "Kamu",
+"mulai": 457.85,
+"akhir": 458.55,
+"bagian": "bab 4",
+"baris": 5
+},
+{
+"kata": "buka",
+"mulai": 458.55,
+"akhir": 458.79,
+"bagian": "bab 4",
+"baris": 5
+},
+{
+"kata": "foto",
+"mulai": 458.79,
+"akhir": 459.07,
+"bagian": "bab 4",
+"baris": 5
+},
+{
+"kata": "yang",
+"mulai": 459.07,
+"akhir": 459.25,
+"bagian": "bab 4",
+"baris": 5
+},
+{
+"kata": "mereka",
+"mulai": 459.25,
+"akhir": 459.45,
+"bagian": "bab 4",
+"baris": 5
+},
+{
+"kata": "kirim",
+"mulai": 459.45,
+"akhir": 459.79,
+"bagian": "bab 4",
+"baris": 5
+},
+{
+"kata": "minggu",
+"mulai": 459.79,
+"akhir": 460.01,
+"bagian": "bab 4",
+"baris": 5
+},
+{
+"kata": "lalu.",
+"mulai": 460.01,
+"akhir": 460.37,
+"bagian": "bab 4",
+"baris": 5
+},
+{
+"kata": "Kamu",
+"mulai": 461.07,
+"akhir": 461.57,
+"bagian": "bab 4",
+"baris": 5
+},
+{
+"kata": "besarkan.",
+"mulai": 461.57,
+"akhir": 461.95,
+"bagian": "bab 4",
+"baris": 5
+},
+{
+"kata": "Pipinya",
+"mulai": 462.91,
+"akhir": 463.33,
+"bagian": "bab 4",
+"baris": 5
+},
+{
+"kata": "lebih",
+"mulai": 463.33,
+"akhir": 463.55,
+"bagian": "bab 4",
+"baris": 5
+},
+{
+"kata": "tirus.",
+"mulai": 463.55,
+"akhir": 464.13,
+"bagian": "bab 4",
+"baris": 5
+},
+{
+"kata": "Punggungnya",
+"mulai": 464.91,
+"akhir": 465.37,
+"bagian": "bab 4",
+"baris": 5
+},
+{
+"kata": "lebih",
+"mulai": 465.37,
+"akhir": 465.61,
+"bagian": "bab 4",
+"baris": 5
+},
+{
+"kata": "bungkuk.",
+"mulai": 465.61,
+"akhir": 466.15,
+"bagian": "bab 4",
+"baris": 5
+},
+{
+"kata": "Dan",
+"mulai": 466.89,
+"akhir": 467.21,
+"bagian": "bab 4",
+"baris": 5
+},
+{
+"kata": "di",
+"mulai": 467.21,
+"akhir": 467.31,
+"bagian": "bab 4",
+"baris": 5
+},
+{
+"kata": "sebelahnya,",
+"mulai": 467.21,
+"akhir": 467.93,
+"bagian": "bab 4",
+"baris": 5
+},
+{
+"kata": "ada",
+"mulai": 468.47,
+"akhir": 468.91,
+"bagian": "bab 4",
+"baris": 5
+},
+{
+"kata": "satu",
+"mulai": 468.91,
+"akhir": 469.17,
+"bagian": "bab 4",
+"baris": 5
+},
+{
+"kata": "kursi",
+"mulai": 469.17,
+"akhir": 469.51,
+"bagian": "bab 4",
+"baris": 5
+},
+{
+"kata": "yang",
+"mulai": 469.51,
+"akhir": 469.63,
+"bagian": "bab 4",
+"baris": 5
+},
+{
+"kata": "kosong.",
+"mulai": 469.63,
+"akhir": 470.07,
+"bagian": "bab 4",
+"baris": 5
+},
+{
+"kata": "Nggak",
+"mulai": 471.29,
+"akhir": 472.01,
+"bagian": "bab 4",
+"baris": 6
+},
+{
+"kata": "ada",
+"mulai": 472.01,
+"akhir": 472.13,
+"bagian": "bab 4",
+"baris": 6
+},
+{
+"kata": "yang",
+"mulai": 472.13,
+"akhir": 472.27,
+"bagian": "bab 4",
+"baris": 6
+},
+{
+"kata": "cerita.",
+"mulai": 472.27,
+"akhir": 472.73,
+"bagian": "bab 4",
+"baris": 6
+},
+{
+"kata": "Mereka",
+"mulai": 473.47,
+"akhir": 473.79,
+"bagian": "bab 4",
+"baris": 6
+},
+{
+"kata": "cuma",
+"mulai": 473.79,
+"akhir": 474.01,
+"bagian": "bab 4",
+"baris": 6
+},
+{
+"kata": "bilang,",
+"mulai": 474.01,
+"akhir": 474.39,
+"bagian": "bab 4",
+"baris": 6
+},
+{
+"kata": "\"Di",
+"mulai": 474.97,
+"akhir": 475.15,
+"bagian": "bab 4",
+"baris": 6
+},
+{
+"kata": "sini",
+"mulai": 475.15,
+"akhir": 475.35,
+"bagian": "bab 4",
+"baris": 6
+},
+{
+"kata": "baik-baik",
+"mulai": 475.53,
+"akhir": 475.77,
+"bagian": "bab 4",
+"baris": 6
+},
+{
+"kata": "aja.\"",
+"mulai": 475.77,
+"akhir": 476.11,
+"bagian": "bab 4",
+"baris": 6
+},
+{
+"kata": "Lalu",
+"mulai": 477.65,
+"akhir": 478.21,
+"bagian": "bab 4",
+"baris": 7
+},
+{
+"kata": "kamu",
+"mulai": 478.69,
+"akhir": 479.09,
+"bagian": "bab 4",
+"baris": 7
+},
+{
+"kata": "mulai",
+"mulai": 479.09,
+"akhir": 479.39,
+"bagian": "bab 4",
+"baris": 7
+},
+{
+"kata": "menghitung.",
+"mulai": 479.39,
+"akhir": 479.83,
+"bagian": "bab 4",
+"baris": 7
+},
+{
+"kata": "Kamu",
+"mulai": 480.69,
+"akhir": 481.37,
+"bagian": "bab 4",
+"baris": 8
+},
+{
+"kata": "pulang",
+"mulai": 481.37,
+"akhir": 481.65,
+"bagian": "bab 4",
+"baris": 8
+},
+{
+"kata": "setahun",
+"mulai": 481.65,
+"akhir": 482.09,
+"bagian": "bab 4",
+"baris": 8
+},
+{
+"kata": "sekali.",
+"mulai": 482.09,
+"akhir": 482.43,
+"bagian": "bab 4",
+"baris": 8
+},
+{
+"kata": "Lima",
+"mulai": 483.09,
+"akhir": 483.53,
+"bagian": "bab 4",
+"baris": 8
+},
+{
+"kata": "hari.",
+"mulai": 483.53,
+"akhir": 483.79,
+"bagian": "bab 4",
+"baris": 8
+},
+{
+"kata": "Kalau",
+"mulai": 484.99,
+"akhir": 485.67,
+"bagian": "bab 4",
+"baris": 8
+},
+{
+"kata": "mereka",
+"mulai": 485.67,
+"akhir": 485.95,
+"bagian": "bab 4",
+"baris": 8
+},
+{
+"kata": "masih",
+"mulai": 485.95,
+"akhir": 486.25,
+"bagian": "bab 4",
+"baris": 8
+},
+{
+"kata": "ada",
+"mulai": 486.25,
+"akhir": 486.43,
+"bagian": "bab 4",
+"baris": 8
+},
+{
+"kata": "sepuluh",
+"mulai": 486.43,
+"akhir": 486.83,
+"bagian": "bab 4",
+"baris": 8
+},
+{
+"kata": "tahun",
+"mulai": 486.83,
+"akhir": 486.99,
+"bagian": "bab 4",
+"baris": 8
+},
+{
+"kata": "lagi...",
+"mulai": 486.99,
+"akhir": 487.43,
+"bagian": "bab 4",
+"baris": 8
+},
+{
+"kata": "Itu",
+"mulai": 489.03,
+"akhir": 489.71,
+"bagian": "bab 4",
+"baris": 9
+},
+{
+"kata": "bukan",
+"mulai": 489.71,
+"akhir": 489.97,
+"bagian": "bab 4",
+"baris": 9
+},
+{
+"kata": "sepuluh",
+"mulai": 489.97,
+"akhir": 490.45,
+"bagian": "bab 4",
+"baris": 9
+},
+{
+"kata": "tahun.",
+"mulai": 490.45,
+"akhir": 490.77,
+"bagian": "bab 4",
+"baris": 9
+},
+{
+"kata": "Itu",
+"mulai": 491.79,
+"akhir": 492.13,
+"bagian": "bab 4",
+"baris": 9
+},
+{
+"kata": "lima",
+"mulai": 492.13,
+"akhir": 492.41,
+"bagian": "bab 4",
+"baris": 9
+},
+{
+"kata": "puluh",
+"mulai": 492.41,
+"akhir": 492.71,
+"bagian": "bab 4",
+"baris": 9
+},
+{
+"kata": "hari.",
+"mulai": 492.71,
+"akhir": 493.05,
+"bagian": "bab 4",
+"baris": 9
+},
+{
+"kata": "Aku",
+"mulai": 494.65,
+"akhir": 495.33,
+"bagian": "bab 4",
+"baris": 10
+},
+{
+"kata": "nggak",
+"mulai": 495.33,
+"akhir": 495.53,
+"bagian": "bab 4",
+"baris": 10
+},
+{
+"kata": "bilang",
+"mulai": 495.53,
+"akhir": 495.69,
+"bagian": "bab 4",
+"baris": 10
+},
+{
+"kata": "ini",
+"mulai": 495.69,
+"akhir": 495.93,
+"bagian": "bab 4",
+"baris": 10
+},
+{
+"kata": "supaya",
+"mulai": 495.93,
+"akhir": 496.21,
+"bagian": "bab 4",
+"baris": 10
+},
+{
+"kata": "kamu",
+"mulai": 496.21,
+"akhir": 496.45,
+"bagian": "bab 4",
+"baris": 10
+},
+{
+"kata": "takut.",
+"mulai": 496.45,
+"akhir": 496.93,
+"bagian": "bab 4",
+"baris": 10
+},
+{
+"kata": "Aku",
+"mulai": 497.55,
+"akhir": 497.87,
+"bagian": "bab 4",
+"baris": 10
+},
+{
+"kata": "tahu",
+"mulai": 497.87,
+"akhir": 498.17,
+"bagian": "bab 4",
+"baris": 10
+},
+{
+"kata": "kamu",
+"mulai": 498.17,
+"akhir": 498.49,
+"bagian": "bab 4",
+"baris": 10
+},
+{
+"kata": "pergi",
+"mulai": 498.49,
+"akhir": 498.73,
+"bagian": "bab 4",
+"baris": 10
+},
+{
+"kata": "bukan",
+"mulai": 498.73,
+"akhir": 499.01,
+"bagian": "bab 4",
+"baris": 10
+},
+{
+"kata": "karena",
+"mulai": 499.01,
+"akhir": 499.27,
+"bagian": "bab 4",
+"baris": 10
+},
+{
+"kata": "nggak",
+"mulai": 499.27,
+"akhir": 499.47,
+"bagian": "bab 4",
+"baris": 10
+},
+{
+"kata": "sayang.",
+"mulai": 499.47,
+"akhir": 499.93,
+"bagian": "bab 4",
+"baris": 10
+},
+{
+"kata": "Tapi",
+"mulai": 500.53,
+"akhir": 501.05,
+"bagian": "bab 4",
+"baris": 11
+},
+{
+"kata": "besok,",
+"mulai": 501.05,
+"akhir": 501.47,
+"bagian": "bab 4",
+"baris": 11
+},
+{
+"kata": "kalau",
+"mulai": 502.07,
+"akhir": 502.31,
+"bagian": "bab 4",
+"baris": 11
+},
+{
+"kata": "mereka",
+"mulai": 502.31,
+"akhir": 502.55,
+"bagian": "bab 4",
+"baris": 11
+},
+{
+"kata": "menelepon,",
+"mulai": 502.55,
+"akhir": 503.07,
+"bagian": "bab 4",
+"baris": 11
+},
+{
+"kata": "jangan",
+"mulai": 503.73,
+"akhir": 504.05,
+"bagian": "bab 4",
+"baris": 11
+},
+{
+"kata": "buru-buru",
+"mulai": 504.31,
+"akhir": 504.45,
+"bagian": "bab 4",
+"baris": 11
+},
+{
+"kata": "ditutup,",
+"mulai": 504.45,
+"akhir": 504.91,
+"bagian": "bab 4",
+"baris": 11
+},
+{
+"kata": "ya.",
+"mulai": 504.91,
+"akhir": 505.03,
+"bagian": "bab 4",
+"baris": 11
+},
+{
+"kata": "Tambah",
+"mulai": 505.79,
+"akhir": 506.29,
+"bagian": "bab 4",
+"baris": 11
+},
+{
+"kata": "lima",
+"mulai": 506.29,
+"akhir": 506.57,
+"bagian": "bab 4",
+"baris": 11
+},
+{
+"kata": "menit",
+"mulai": 506.57,
+"akhir": 506.81,
+"bagian": "bab 4",
+"baris": 11
+},
+{
+"kata": "aja.",
+"mulai": 506.81,
+"akhir": 507.05,
+"bagian": "bab 4",
+"baris": 11
+},
+{
+"kata": "Tanya,",
+"mulai": 508.11,
+"akhir": 508.53,
+"bagian": "bab 4",
+"baris": 11
+},
+{
+"kata": "hari",
+"mulai": 509.05,
+"akhir": 509.41,
+"bagian": "bab 4",
+"baris": 11
+},
+{
+"kata": "ini",
+"mulai": 509.41,
+"akhir": 509.63,
+"bagian": "bab 4",
+"baris": 11
+},
+{
+"kata": "mereka",
+"mulai": 509.63,
+"akhir": 509.83,
+"bagian": "bab 4",
+"baris": 11
+},
+{
+"kata": "masak",
+"mulai": 509.83,
+"akhir": 510.21,
+"bagian": "bab 4",
+"baris": 11
+},
+{
+"kata": "apa.",
+"mulai": 510.21,
+"akhir": 510.45,
+"bagian": "bab 4",
+"baris": 11
+},
+{
+"kata": "Dan",
+"mulai": 512.09,
+"akhir": 512.81,
+"bagian": "bab 4",
+"baris": 12
+},
+{
+"kata": "kalau",
+"mulai": 513.29,
+"akhir": 513.67,
+"bagian": "bab 4",
+"baris": 12
+},
+{
+"kata": "di",
+"mulai": 513.67,
+"akhir": 513.83,
+"bagian": "bab 4",
+"baris": 12
+},
+{
+"kata": "video",
+"mulai": 513.83,
+"akhir": 514.11,
+"bagian": "bab 4",
+"baris": 12
+},
+{
+"kata": "itu",
+"mulai": 514.11,
+"akhir": 514.43,
+"bagian": "bab 4",
+"baris": 12
+},
+{
+"kata": "ada",
+"mulai": 514.43,
+"akhir": 514.71,
+"bagian": "bab 4",
+"baris": 12
+},
+{
+"kata": "suara",
+"mulai": 514.71,
+"akhir": 515.11,
+"bagian": "bab 4",
+"baris": 12
+},
+{
+"kata": "yang",
+"mulai": 515.11,
+"akhir": 515.31,
+"bagian": "bab 4",
+"baris": 12
+},
+{
+"kata": "sekarang",
+"mulai": 515.31,
+"akhir": 515.73,
+"bagian": "bab 4",
+"baris": 12
+},
+{
+"kata": "sudah",
+"mulai": 515.95,
+"akhir": 516.21,
+"bagian": "bab 4",
+"baris": 12
+},
+{
+"kata": "nggak",
+"mulai": 516.21,
+"akhir": 516.41,
+"bagian": "bab 4",
+"baris": 12
+},
+{
+"kata": "bisa",
+"mulai": 516.41,
+"akhir": 516.71,
+"bagian": "bab 4",
+"baris": 12
+},
+{
+"kata": "kamu",
+"mulai": 516.71,
+"akhir": 516.93,
+"bagian": "bab 4",
+"baris": 12
+},
+{
+"kata": "dengar",
+"mulai": 516.93,
+"akhir": 517.25,
+"bagian": "bab 4",
+"baris": 12
+},
+{
+"kata": "di",
+"mulai": 517.25,
+"akhir": 517.35,
+"bagian": "bab 4",
+"baris": 12
+},
+{
+"kata": "mana",
+"mulai": 517.25,
+"akhir": 517.81,
+"bagian": "bab 4",
+"baris": 12
+},
+{
+"kata": "pun",
+"mulai": 517.81,
+"akhir": 517.91,
+"bagian": "bab 4",
+"baris": 12
+},
+{
+"kata": "lagi...",
+"mulai": 517.81,
+"akhir": 518.13,
+"bagian": "bab 4",
+"baris": 12
+},
+{
+"kata": "dan",
+"mulai": 519.01,
+"akhir": 519.73,
+"bagian": "bab 4",
+"baris": 12
+},
+{
+"kata": "kamu",
+"mulai": 519.73,
+"akhir": 520.07,
+"bagian": "bab 4",
+"baris": 12
+},
+{
+"kata": "memutarnya",
+"mulai": 520.07,
+"akhir": 520.59,
+"bagian": "bab 4",
+"baris": 12
+},
+{
+"kata": "cuma",
+"mulai": 520.93,
+"akhir": 521.31,
+"bagian": "bab 4",
+"baris": 12
+},
+{
+"kata": "supaya",
+"mulai": 521.31,
+"akhir": 521.67,
+"bagian": "bab 4",
+"baris": 12
+},
+{
+"kata": "dia",
+"mulai": 521.67,
+"akhir": 521.91,
+"bagian": "bab 4",
+"baris": 12
+},
+{
+"kata": "manggil",
+"mulai": 521.91,
+"akhir": 522.29,
+"bagian": "bab 4",
+"baris": 12
+},
+{
+"kata": "namamu",
+"mulai": 522.29,
+"akhir": 522.71,
+"bagian": "bab 4",
+"baris": 12
+},
+{
+"kata": "sekali",
+"mulai": 522.71,
+"akhir": 522.89,
+"bagian": "bab 4",
+"baris": 12
+},
+{
+"kata": "lagi...",
+"mulai": 522.89,
+"akhir": 523.31,
+"bagian": "bab 4",
+"baris": 12
+},
+{
+"kata": "Putar",
+"mulai": 524.79,
+"akhir": 525.51,
+"bagian": "bab 4",
+"baris": 13
+},
+{
+"kata": "aja.",
+"mulai": 525.51,
+"akhir": 525.77,
+"bagian": "bab 4",
+"baris": 13
+},
+{
+"kata": "Sebanyak",
+"mulai": 526.73,
+"akhir": 527.19,
+"bagian": "bab 4",
+"baris": 13
+},
+{
+"kata": "yang",
+"mulai": 527.19,
+"akhir": 527.37,
+"bagian": "bab 4",
+"baris": 13
+},
+{
+"kata": "kamu",
+"mulai": 527.37,
+"akhir": 527.61,
+"bagian": "bab 4",
+"baris": 13
+},
+{
+"kata": "mau.",
+"mulai": 527.61,
+"akhir": 527.89,
+"bagian": "bab 4",
+"baris": 13
+},
+{
+"kata": "Akhirnya",
+"mulai": 529.95,
+"akhir": 530.67,
+"bagian": "bab 4",
+"baris": 14
+},
+{
+"kata": "matamu",
+"mulai": 531.15,
+"akhir": 531.71,
+"bagian": "bab 4",
+"baris": 14
+},
+{
+"kata": "terpejam",
+"mulai": 531.71,
+"akhir": 532.11,
+"bagian": "bab 4",
+"baris": 14
+},
+{
+"kata": "juga.",
+"mulai": 532.11,
+"akhir": 532.47,
+"bagian": "bab 4",
+"baris": 14
+},
+{
+"kata": "Dan",
+"mulai": 533.45,
+"akhir": 533.81,
+"bagian": "bab 4",
+"baris": 15
+},
+{
+"kata": "kamu",
+"mulai": 533.81,
+"akhir": 534.11,
+"bagian": "bab 4",
+"baris": 15
+},
+{
+"kata": "nggak",
+"mulai": 534.11,
+"akhir": 534.27,
+"bagian": "bab 4",
+"baris": 15
+},
+{
+"kata": "tahu,",
+"mulai": 534.27,
+"akhir": 534.57,
+"bagian": "bab 4",
+"baris": 15
+},
+{
+"kata": "malam",
+"mulai": 535.31,
+"akhir": 535.65,
+"bagian": "bab 4",
+"baris": 15
+},
+{
+"kata": "itu,",
+"mulai": 535.65,
+"akhir": 536.01,
+"bagian": "bab 4",
+"baris": 15
+},
+{
+"kata": "jauh",
+"mulai": 536.39,
+"akhir": 536.95,
+"bagian": "bab 4",
+"baris": 15
+},
+{
+"kata": "di",
+"mulai": 536.95,
+"akhir": 537.07,
+"bagian": "bab 4",
+"baris": 15
+},
+{
+"kata": "rumah...",
+"mulai": 537.07,
+"akhir": 537.33,
+"bagian": "bab 4",
+"baris": 15
+},
+{
+"kata": "ada",
+"mulai": 538.15,
+"akhir": 538.51,
+"bagian": "bab 4",
+"baris": 15
+},
+{
+"kata": "satu",
+"mulai": 538.51,
+"akhir": 538.85,
+"bagian": "bab 4",
+"baris": 15
+},
+{
+"kata": "pintu",
+"mulai": 538.85,
+"akhir": 539.23,
+"bagian": "bab 4",
+"baris": 15
+},
+{
+"kata": "yang",
+"mulai": 539.23,
+"akhir": 539.35,
+"bagian": "bab 4",
+"baris": 15
+},
+{
+"kata": "dibuka",
+"mulai": 539.35,
+"akhir": 539.71,
+"bagian": "bab 4",
+"baris": 15
+},
+{
+"kata": "pelan-pelan.",
+"mulai": 540.01,
+"akhir": 540.83,
+"bagian": "bab 4",
+"baris": 15
+},
+{
+"kata": "Pintu",
+"mulai": 541.57,
+"akhir": 542.29,
+"bagian": "bab 4",
+"baris": 16
+},
+{
+"kata": "kamarmu.",
+"mulai": 542.29,
+"akhir": 542.75,
+"bagian": "bab 4",
+"baris": 16
+},
+{
+"kata": "Jam",
+"mulai": 550.0,
+"akhir": 550.36,
+"bagian": "bab 5",
+"baris": 0
+},
+{
+"kata": "tiga",
+"mulai": 550.36,
+"akhir": 550.64,
+"bagian": "bab 5",
+"baris": 0
+},
+{
+"kata": "pagi.",
+"mulai": 550.64,
+"akhir": 551.3,
+"bagian": "bab 5",
+"baris": 0
+},
+{
+"kata": "Di",
+"mulai": 552.04,
+"akhir": 553.2,
+"bagian": "bab 5",
+"baris": 0
+},
+{
+"kata": "rumahmu.",
+"mulai": 553.2,
+"akhir": 553.68,
+"bagian": "bab 5",
+"baris": 0
+},
+{
+"kata": "Ada",
+"mulai": 555.06,
+"akhir": 555.8,
+"bagian": "bab 5",
+"baris": 1
+},
+{
+"kata": "yang",
+"mulai": 555.8,
+"akhir": 556.02,
+"bagian": "bab 5",
+"baris": 1
+},
+{
+"kata": "masuk",
+"mulai": 556.02,
+"akhir": 556.36,
+"bagian": "bab 5",
+"baris": 1
+},
+{
+"kata": "ke",
+"mulai": 556.36,
+"akhir": 556.54,
+"bagian": "bab 5",
+"baris": 1
+},
+{
+"kata": "kamarmu.",
+"mulai": 556.54,
+"akhir": 557.08,
+"bagian": "bab 5",
+"baris": 1
+},
+{
+"kata": "Pelan-pelan,",
+"mulai": 559.1,
+"akhir": 559.56,
+"bagian": "bab 5",
+"baris": 1
+},
+{
+"kata": "seperti",
+"mulai": 560.96,
+"akhir": 561.32,
+"bagian": "bab 5",
+"baris": 1
+},
+{
+"kata": "takut",
+"mulai": 561.32,
+"akhir": 561.88,
+"bagian": "bab 5",
+"baris": 1
+},
+{
+"kata": "membangunkan",
+"mulai": 561.88,
+"akhir": 562.64,
+"bagian": "bab 5",
+"baris": 1
+},
+{
+"kata": "kamu.",
+"mulai": 562.64,
+"akhir": 562.96,
+"bagian": "bab 5",
+"baris": 1
+},
+{
+"kata": "Padahal",
+"mulai": 564.42,
+"akhir": 564.92,
+"bagian": "bab 5",
+"baris": 1
+},
+{
+"kata": "kasurnya",
+"mulai": 564.92,
+"akhir": 565.3,
+"bagian": "bab 5",
+"baris": 1
+},
+{
+"kata": "kosong.",
+"mulai": 565.3,
+"akhir": 565.8,
+"bagian": "bab 5",
+"baris": 1
+},
+{
+"kata": "Dia",
+"mulai": 567.5,
+"akhir": 567.98,
+"bagian": "bab 5",
+"baris": 2
+},
+{
+"kata": "rapikan",
+"mulai": 567.98,
+"akhir": 568.3,
+"bagian": "bab 5",
+"baris": 2
+},
+{
+"kata": "sprei",
+"mulai": 568.3,
+"akhir": 568.82,
+"bagian": "bab 5",
+"baris": 2
+},
+{
+"kata": "yang",
+"mulai": 568.82,
+"akhir": 569.12,
+"bagian": "bab 5",
+"baris": 2
+},
+{
+"kata": "nggak",
+"mulai": 569.12,
+"akhir": 569.26,
+"bagian": "bab 5",
+"baris": 2
+},
+{
+"kata": "pernah",
+"mulai": 569.26,
+"akhir": 569.46,
+"bagian": "bab 5",
+"baris": 2
+},
+{
+"kata": "kusut.",
+"mulai": 569.46,
+"akhir": 569.96,
+"bagian": "bab 5",
+"baris": 2
+},
+{
+"kata": "Dia",
+"mulai": 571.24,
+"akhir": 571.82,
+"bagian": "bab 5",
+"baris": 2
+},
+{
+"kata": "ambil",
+"mulai": 571.82,
+"akhir": 572.12,
+"bagian": "bab 5",
+"baris": 2
+},
+{
+"kata": "satu",
+"mulai": 572.12,
+"akhir": 572.36,
+"bagian": "bab 5",
+"baris": 2
+},
+{
+"kata": "bajumu",
+"mulai": 572.36,
+"akhir": 572.72,
+"bagian": "bab 5",
+"baris": 2
+},
+{
+"kata": "yang",
+"mulai": 572.84,
+"akhir": 573.0,
+"bagian": "bab 5",
+"baris": 2
+},
+{
+"kata": "tertinggal.",
+"mulai": 573.0,
+"akhir": 573.6,
+"bagian": "bab 5",
+"baris": 2
+},
+{
+"kata": "Lalu",
+"mulai": 575.02,
+"akhir": 575.38,
+"bagian": "bab 5",
+"baris": 2
+},
+{
+"kata": "dia",
+"mulai": 575.38,
+"akhir": 575.56,
+"bagian": "bab 5",
+"baris": 2
+},
+{
+"kata": "lipat",
+"mulai": 575.56,
+"akhir": 575.84,
+"bagian": "bab 5",
+"baris": 2
+},
+{
+"kata": "lagi,",
+"mulai": 575.84,
+"akhir": 576.26,
+"bagian": "bab 5",
+"baris": 2
+},
+{
+"kata": "baju",
+"mulai": 577.26,
+"akhir": 577.68,
+"bagian": "bab 5",
+"baris": 2
+},
+{
+"kata": "yang",
+"mulai": 577.68,
+"akhir": 577.78,
+"bagian": "bab 5",
+"baris": 2
+},
+{
+"kata": "sudah",
+"mulai": 577.78,
+"akhir": 577.96,
+"bagian": "bab 5",
+"baris": 2
+},
+{
+"kata": "terlipat.",
+"mulai": 577.96,
+"akhir": 578.52,
+"bagian": "bab 5",
+"baris": 2
+},
+{
+"kata": "Dia",
+"mulai": 580.0,
+"akhir": 580.46,
+"bagian": "bab 5",
+"baris": 3
+},
+{
+"kata": "duduk",
+"mulai": 580.46,
+"akhir": 580.72,
+"bagian": "bab 5",
+"baris": 3
+},
+{
+"kata": "di",
+"mulai": 580.72,
+"akhir": 580.84,
+"bagian": "bab 5",
+"baris": 3
+},
+{
+"kata": "pinggir",
+"mulai": 580.84,
+"akhir": 581.08,
+"bagian": "bab 5",
+"baris": 3
+},
+{
+"kata": "kasurmu.",
+"mulai": 581.08,
+"akhir": 581.6,
+"bagian": "bab 5",
+"baris": 3
+},
+{
+"kata": "HP-nya",
+"mulai": 582.42,
+"akhir": 583.66,
+"bagian": "bab 5",
+"baris": 3
+},
+{
+"kata": "masih",
+"mulai": 583.66,
+"akhir": 583.9,
+"bagian": "bab 5",
+"baris": 3
+},
+{
+"kata": "terbuka",
+"mulai": 583.9,
+"akhir": 584.3,
+"bagian": "bab 5",
+"baris": 3
+},
+{
+"kata": "di",
+"mulai": 584.3,
+"akhir": 584.44,
+"bagian": "bab 5",
+"baris": 3
+},
+{
+"kata": "pesanmu.",
+"mulai": 584.44,
+"akhir": 584.94,
+"bagian": "bab 5",
+"baris": 3
+},
+{
+"kata": "\"Lagi",
+"mulai": 585.94,
+"akhir": 586.74,
+"bagian": "bab 5",
+"baris": 3
+},
+{
+"kata": "apa?\"",
+"mulai": 586.74,
+"akhir": 587.1,
+"bagian": "bab 5",
+"baris": 3
+},
+{
+"kata": "Dia",
+"mulai": 588.54,
+"akhir": 588.98,
+"bagian": "bab 5",
+"baris": 4
+},
+{
+"kata": "tahu.",
+"mulai": 588.98,
+"akhir": 589.4,
+"bagian": "bab 5",
+"baris": 4
+},
+{
+"kata": "Kamu",
+"mulai": 590.62,
+"akhir": 590.82,
+"bagian": "bab 5",
+"baris": 4
+},
+{
+"kata": "nggak",
+"mulai": 590.82,
+"akhir": 590.98,
+"bagian": "bab 5",
+"baris": 4
+},
+{
+"kata": "pernah",
+"mulai": 590.98,
+"akhir": 591.2,
+"bagian": "bab 5",
+"baris": 4
+},
+{
+"kata": "tanya",
+"mulai": 591.2,
+"akhir": 591.44,
+"bagian": "bab 5",
+"baris": 4
+},
+{
+"kata": "begitu,",
+"mulai": 591.44,
+"akhir": 591.84,
+"bagian": "bab 5",
+"baris": 4
+},
+{
+"kata": "kalau",
+"mulai": 592.84,
+"akhir": 593.12,
+"bagian": "bab 5",
+"baris": 4
+},
+{
+"kata": "nggak",
+"mulai": 593.12,
+"akhir": 593.3,
+"bagian": "bab 5",
+"baris": 4
+},
+{
+"kata": "ada",
+"mulai": 593.3,
+"akhir": 593.44,
+"bagian": "bab 5",
+"baris": 4
+},
+{
+"kata": "apa-apa.",
+"mulai": 593.62,
+"akhir": 593.96,
+"bagian": "bab 5",
+"baris": 4
+},
+{
+"kata": "Dia",
+"mulai": 595.0,
+"akhir": 595.5,
+"bagian": "bab 5",
+"baris": 5
+},
+{
+"kata": "ketik,",
+"mulai": 595.5,
+"akhir": 595.94,
+"bagian": "bab 5",
+"baris": 5
+},
+{
+"kata": "\"Kamu",
+"mulai": 597.22,
+"akhir": 597.56,
+"bagian": "bab 5",
+"baris": 5
+},
+{
+"kata": "sakit,",
+"mulai": 597.56,
+"akhir": 597.94,
+"bagian": "bab 5",
+"baris": 5
+},
+{
+"kata": "ya?\"",
+"mulai": 597.94,
+"akhir": 598.12,
+"bagian": "bab 5",
+"baris": 5
+},
+{
+"kata": "Dia",
+"mulai": 599.26,
+"akhir": 600.02,
+"bagian": "bab 5",
+"baris": 6
+},
+{
+"kata": "lihat",
+"mulai": 600.02,
+"akhir": 600.32,
+"bagian": "bab 5",
+"baris": 6
+},
+{
+"kata": "lama",
+"mulai": 600.32,
+"akhir": 600.76,
+"bagian": "bab 5",
+"baris": 6
+},
+{
+"kata": "sekali.",
+"mulai": 600.76,
+"akhir": 601.18,
+"bagian": "bab 5",
+"baris": 6
+},
+{
+"kata": "Lalu",
+"mulai": 601.58,
+"akhir": 603.86,
+"bagian": "bab 5",
+"baris": 6
+},
+{
+"kata": "dia",
+"mulai": 603.86,
+"akhir": 604.0,
+"bagian": "bab 5",
+"baris": 6
+},
+{
+"kata": "hapus",
+"mulai": 604.0,
+"akhir": 604.2,
+"bagian": "bab 5",
+"baris": 6
+},
+{
+"kata": "lagi,",
+"mulai": 604.2,
+"akhir": 604.52,
+"bagian": "bab 5",
+"baris": 6
+},
+{
+"kata": "pelan-pelan.",
+"mulai": 605.98,
+"akhir": 606.34,
+"bagian": "bab 5",
+"baris": 6
+},
+{
+"kata": "Takut",
+"mulai": 607.78,
+"akhir": 608.1,
+"bagian": "bab 5",
+"baris": 6
+},
+{
+"kata": "kamu",
+"mulai": 608.1,
+"akhir": 608.32,
+"bagian": "bab 5",
+"baris": 6
+},
+{
+"kata": "jadi",
+"mulai": 608.32,
+"akhir": 608.52,
+"bagian": "bab 5",
+"baris": 6
+},
+{
+"kata": "kepikiran.",
+"mulai": 608.52,
+"akhir": 609.06,
+"bagian": "bab 5",
+"baris": 6
+},
+{
+"kata": "Dia",
+"mulai": 610.04,
+"akhir": 610.48,
+"bagian": "bab 5",
+"baris": 7
+},
+{
+"kata": "juga",
+"mulai": 610.48,
+"akhir": 610.68,
+"bagian": "bab 5",
+"baris": 7
+},
+{
+"kata": "tahu,",
+"mulai": 610.68,
+"akhir": 611.12,
+"bagian": "bab 5",
+"baris": 7
+},
+{
+"kata": "tadi",
+"mulai": 612.16,
+"akhir": 612.46,
+"bagian": "bab 5",
+"baris": 7
+},
+{
+"kata": "malam",
+"mulai": 612.46,
+"akhir": 612.76,
+"bagian": "bab 5",
+"baris": 7
+},
+{
+"kata": "kamu",
+"mulai": 612.76,
+"akhir": 612.92,
+"bagian": "bab 5",
+"baris": 7
+},
+{
+"kata": "belum",
+"mulai": 612.92,
+"akhir": 613.1,
+"bagian": "bab 5",
+"baris": 7
+},
+{
+"kata": "makan.",
+"mulai": 613.1,
+"akhir": 613.4,
+"bagian": "bab 5",
+"baris": 7
+},
+{
+"kata": "Dia",
+"mulai": 614.74,
+"akhir": 615.16,
+"bagian": "bab 5",
+"baris": 7
+},
+{
+"kata": "hafal",
+"mulai": 615.16,
+"akhir": 615.5,
+"bagian": "bab 5",
+"baris": 7
+},
+{
+"kata": "suaramu",
+"mulai": 615.5,
+"akhir": 615.98,
+"bagian": "bab 5",
+"baris": 7
+},
+{
+"kata": "waktu",
+"mulai": 615.98,
+"akhir": 616.18,
+"bagian": "bab 5",
+"baris": 7
+},
+{
+"kata": "bohong.",
+"mulai": 616.18,
+"akhir": 616.56,
+"bagian": "bab 5",
+"baris": 7
+},
+{
+"kata": "Dia",
+"mulai": 618.14,
+"akhir": 618.76,
+"bagian": "bab 5",
+"baris": 7
+},
+{
+"kata": "sudah",
+"mulai": 618.76,
+"akhir": 618.94,
+"bagian": "bab 5",
+"baris": 7
+},
+{
+"kata": "mendengar",
+"mulai": 618.94,
+"akhir": 619.4,
+"bagian": "bab 5",
+"baris": 7
+},
+{
+"kata": "suara",
+"mulai": 619.4,
+"akhir": 619.66,
+"bagian": "bab 5",
+"baris": 7
+},
+{
+"kata": "itu",
+"mulai": 619.66,
+"akhir": 620.02,
+"bagian": "bab 5",
+"baris": 7
+},
+{
+"kata": "sejak",
+"mulai": 620.02,
+"akhir": 621.42,
+"bagian": "bab 5",
+"baris": 7
+},
+{
+"kata": "kamu",
+"mulai": 621.42,
+"akhir": 621.72,
+"bagian": "bab 5",
+"baris": 7
+},
+{
+"kata": "baru",
+"mulai": 621.72,
+"akhir": 622.24,
+"bagian": "bab 5",
+"baris": 7
+},
+{
+"kata": "belajar",
+"mulai": 622.24,
+"akhir": 622.58,
+"bagian": "bab 5",
+"baris": 7
+},
+{
+"kata": "bicara.",
+"mulai": 622.58,
+"akhir": 622.96,
+"bagian": "bab 5",
+"baris": 7
+},
+{
+"kata": "Dan",
+"mulai": 623.96,
+"akhir": 624.78,
+"bagian": "bab 5",
+"baris": 8
+},
+{
+"kata": "masakan",
+"mulai": 624.78,
+"akhir": 625.2,
+"bagian": "bab 5",
+"baris": 8
+},
+{
+"kata": "yang",
+"mulai": 625.2,
+"akhir": 625.4,
+"bagian": "bab 5",
+"baris": 8
+},
+{
+"kata": "kebanyakan",
+"mulai": 625.4,
+"akhir": 625.84,
+"bagian": "bab 5",
+"baris": 8
+},
+{
+"kata": "itu...",
+"mulai": 625.84,
+"akhir": 626.2,
+"bagian": "bab 5",
+"baris": 8
+},
+{
+"kata": "mereka",
+"mulai": 627.28,
+"akhir": 627.86,
+"bagian": "bab 5",
+"baris": 8
+},
+{
+"kata": "nggak",
+"mulai": 627.86,
+"akhir": 628.1,
+"bagian": "bab 5",
+"baris": 8
+},
+{
+"kata": "lupa",
+"mulai": 628.1,
+"akhir": 628.5,
+"bagian": "bab 5",
+"baris": 8
+},
+{
+"kata": "kamu",
+"mulai": 628.5,
+"akhir": 628.82,
+"bagian": "bab 5",
+"baris": 8
+},
+{
+"kata": "nggak",
+"mulai": 628.82,
+"akhir": 629.0,
+"bagian": "bab 5",
+"baris": 8
+},
+{
+"kata": "di",
+"mulai": 629.0,
+"akhir": 629.08,
+"bagian": "bab 5",
+"baris": 8
+},
+{
+"kata": "rumah.",
+"mulai": 629.08,
+"akhir": 629.36,
+"bagian": "bab 5",
+"baris": 8
+},
+{
+"kata": "Mereka",
+"mulai": 630.48,
+"akhir": 631.4,
+"bagian": "bab 5",
+"baris": 9
+},
+{
+"kata": "cuma",
+"mulai": 631.4,
+"akhir": 632.04,
+"bagian": "bab 5",
+"baris": 9
+},
+{
+"kata": "belum",
+"mulai": 632.04,
+"akhir": 632.96,
+"bagian": "bab 5",
+"baris": 9
+},
+{
+"kata": "bisa",
+"mulai": 632.96,
+"akhir": 633.28,
+"bagian": "bab 5",
+"baris": 9
+},
+{
+"kata": "masak,",
+"mulai": 633.28,
+"akhir": 633.8,
+"bagian": "bab 5",
+"baris": 9
+},
+{
+"kata": "tanpa",
+"mulai": 633.8,
+"akhir": 635.12,
+"bagian": "bab 5",
+"baris": 9
+},
+{
+"kata": "menghitung",
+"mulai": 635.12,
+"akhir": 635.44,
+"bagian": "bab 5",
+"baris": 9
+},
+{
+"kata": "kamu.",
+"mulai": 635.44,
+"akhir": 635.78,
+"bagian": "bab 5",
+"baris": 9
+},
+{
+"kata": "Sebelum",
+"mulai": 636.88,
+"akhir": 637.64,
+"bagian": "bab 5",
+"baris": 10
+},
+{
+"kata": "tidur,",
+"mulai": 637.64,
+"akhir": 638.2,
+"bagian": "bab 5",
+"baris": 10
+},
+{
+"kata": "dia",
+"mulai": 639.18,
+"akhir": 639.48,
+"bagian": "bab 5",
+"baris": 10
+},
+{
+"kata": "ke",
+"mulai": 639.48,
+"akhir": 639.64,
+"bagian": "bab 5",
+"baris": 10
+},
+{
+"kata": "depan",
+"mulai": 639.64,
+"akhir": 639.92,
+"bagian": "bab 5",
+"baris": 10
+},
+{
+"kata": "sebentar.",
+"mulai": 639.92,
+"akhir": 640.32,
+"bagian": "bab 5",
+"baris": 10
+},
+{
+"kata": "Lampu",
+"mulai": 641.78,
+"akhir": 642.14,
+"bagian": "bab 5",
+"baris": 10
+},
+{
+"kata": "teras",
+"mulai": 642.14,
+"akhir": 642.64,
+"bagian": "bab 5",
+"baris": 10
+},
+{
+"kata": "masih",
+"mulai": 642.64,
+"akhir": 642.96,
+"bagian": "bab 5",
+"baris": 10
+},
+{
+"kata": "menyala.",
+"mulai": 642.96,
+"akhir": 643.34,
+"bagian": "bab 5",
+"baris": 10
+},
+{
+"kata": "Pernah",
+"mulai": 644.4,
+"akhir": 645.12,
+"bagian": "bab 5",
+"baris": 11
+},
+{
+"kata": "ada",
+"mulai": 645.12,
+"akhir": 645.32,
+"bagian": "bab 5",
+"baris": 11
+},
+{
+"kata": "tetangga",
+"mulai": 645.32,
+"akhir": 645.68,
+"bagian": "bab 5",
+"baris": 11
+},
+{
+"kata": "yang",
+"mulai": 645.68,
+"akhir": 645.78,
+"bagian": "bab 5",
+"baris": 11
+},
+{
+"kata": "tanya.",
+"mulai": 645.78,
+"akhir": 646.12,
+"bagian": "bab 5",
+"baris": 11
+},
+{
+"kata": "\"Kenapa",
+"mulai": 647.0,
+"akhir": 647.5,
+"bagian": "bab 5",
+"baris": 11
+},
+{
+"kata": "nggak",
+"mulai": 647.5,
+"akhir": 647.64,
+"bagian": "bab 5",
+"baris": 11
+},
+{
+"kata": "dimatikan?",
+"mulai": 647.64,
+"akhir": 648.14,
+"bagian": "bab 5",
+"baris": 11
+},
+{
+"kata": "Kan",
+"mulai": 648.78,
+"akhir": 649.2,
+"bagian": "bab 5",
+"baris": 11
+},
+{
+"kata": "semua",
+"mulai": 649.2,
+"akhir": 649.56,
+"bagian": "bab 5",
+"baris": 11
+},
+{
+"kata": "sudah",
+"mulai": 649.56,
+"akhir": 649.78,
+"bagian": "bab 5",
+"baris": 11
+},
+{
+"kata": "di",
+"mulai": 649.78,
+"akhir": 649.9,
+"bagian": "bab 5",
+"baris": 11
+},
+{
+"kata": "dalam.\"",
+"mulai": 649.9,
+"akhir": 650.22,
+"bagian": "bab 5",
+"baris": 11
+},
+{
+"kata": "Dia",
+"mulai": 651.44,
+"akhir": 651.88,
+"bagian": "bab 5",
+"baris": 12
+},
+{
+"kata": "cuma",
+"mulai": 651.88,
+"akhir": 652.12,
+"bagian": "bab 5",
+"baris": 12
+},
+{
+"kata": "senyum.",
+"mulai": 652.12,
+"akhir": 652.58,
+"bagian": "bab 5",
+"baris": 12
+},
+{
+"kata": "\"Belum",
+"mulai": 653.7,
+"akhir": 654.34,
+"bagian": "bab 5",
+"baris": 13
+},
+{
+"kata": "semua.\"",
+"mulai": 654.34,
+"akhir": 654.88,
+"bagian": "bab 5",
+"baris": 13
+},
+{
+"kata": "Dan",
+"mulai": 656.32,
+"akhir": 656.7,
+"bagian": "bab 5",
+"baris": 14
+},
+{
+"kata": "kalau",
+"mulai": 656.7,
+"akhir": 657.0,
+"bagian": "bab 5",
+"baris": 14
+},
+{
+"kata": "di",
+"mulai": 657.0,
+"akhir": 657.12,
+"bagian": "bab 5",
+"baris": 14
+},
+{
+"kata": "rumahmu,",
+"mulai": 657.12,
+"akhir": 657.72,
+"bagian": "bab 5",
+"baris": 14
+},
+{
+"kata": "sudah",
+"mulai": 658.58,
+"akhir": 659.0,
+"bagian": "bab 5",
+"baris": 14
+},
+{
+"kata": "nggak",
+"mulai": 659.0,
+"akhir": 659.2,
+"bagian": "bab 5",
+"baris": 14
+},
+{
+"kata": "ada",
+"mulai": 659.2,
+"akhir": 659.34,
+"bagian": "bab 5",
+"baris": 14
+},
+{
+"kata": "lagi",
+"mulai": 659.34,
+"akhir": 659.66,
+"bagian": "bab 5",
+"baris": 14
+},
+{
+"kata": "yang",
+"mulai": 659.66,
+"akhir": 659.76,
+"bagian": "bab 5",
+"baris": 14
+},
+{
+"kata": "menyalakan",
+"mulai": 659.76,
+"akhir": 660.16,
+"bagian": "bab 5",
+"baris": 14
+},
+{
+"kata": "lampu",
+"mulai": 660.16,
+"akhir": 660.5,
+"bagian": "bab 5",
+"baris": 14
+},
+{
+"kata": "itu...",
+"mulai": 660.5,
+"akhir": 660.78,
+"bagian": "bab 5",
+"baris": 14
+},
+{
+"kata": "tunggu",
+"mulai": 662.26,
+"akhir": 662.98,
+"bagian": "bab 5",
+"baris": 14
+},
+{
+"kata": "sebentar,",
+"mulai": 662.98,
+"akhir": 663.32,
+"bagian": "bab 5",
+"baris": 14
+},
+{
+"kata": "ya.",
+"mulai": 663.32,
+"akhir": 663.56,
+"bagian": "bab 5",
+"baris": 14
+},
+{
+"kata": "Kita",
+"mulai": 664.8,
+"akhir": 665.0,
+"bagian": "bab 5",
+"baris": 14
+},
+{
+"kata": "belum",
+"mulai": 665.0,
+"akhir": 665.24,
+"bagian": "bab 5",
+"baris": 14
+},
+{
+"kata": "sampai",
+"mulai": 665.24,
+"akhir": 665.52,
+"bagian": "bab 5",
+"baris": 14
+},
+{
+"kata": "pagi.",
+"mulai": 665.52,
+"akhir": 666.02,
+"bagian": "bab 5",
+"baris": 14
+},
+{
+"kata": "Jam",
+"mulai": 670.0,
+"akhir": 670.18,
+"bagian": "bab 6",
+"baris": 0
+},
+{
+"kata": "lima",
+"mulai": 670.18,
+"akhir": 670.42,
+"bagian": "bab 6",
+"baris": 0
+},
+{
+"kata": "pagi.",
+"mulai": 670.42,
+"akhir": 670.9,
+"bagian": "bab 6",
+"baris": 0
+},
+{
+"kata": "Langit",
+"mulai": 671.8,
+"akhir": 672.58,
+"bagian": "bab 6",
+"baris": 1
+},
+{
+"kata": "mulai",
+"mulai": 672.58,
+"akhir": 673.02,
+"bagian": "bab 6",
+"baris": 1
+},
+{
+"kata": "biru.",
+"mulai": 673.02,
+"akhir": 673.46,
+"bagian": "bab 6",
+"baris": 1
+},
+{
+"kata": "Panasmu",
+"mulai": 674.36,
+"akhir": 675.3,
+"bagian": "bab 6",
+"baris": 1
+},
+{
+"kata": "sudah",
+"mulai": 675.3,
+"akhir": 675.5,
+"bagian": "bab 6",
+"baris": 1
+},
+{
+"kata": "turun.",
+"mulai": 675.5,
+"akhir": 675.92,
+"bagian": "bab 6",
+"baris": 1
+},
+{
+"kata": "Kamu",
+"mulai": 676.82,
+"akhir": 677.62,
+"bagian": "bab 6",
+"baris": 2
+},
+{
+"kata": "ambil",
+"mulai": 677.62,
+"akhir": 677.88,
+"bagian": "bab 6",
+"baris": 2
+},
+{
+"kata": "HP.",
+"mulai": 677.88,
+"akhir": 678.2,
+"bagian": "bab 6",
+"baris": 2
+},
+{
+"kata": "Dan",
+"mulai": 679.1,
+"akhir": 679.48,
+"bagian": "bab 6",
+"baris": 2
+},
+{
+"kata": "kali",
+"mulai": 679.48,
+"akhir": 679.88,
+"bagian": "bab 6",
+"baris": 2
+},
+{
+"kata": "ini,",
+"mulai": 679.88,
+"akhir": 680.2,
+"bagian": "bab 6",
+"baris": 2
+},
+{
+"kata": "kamu",
+"mulai": 680.2,
+"akhir": 681.2,
+"bagian": "bab 6",
+"baris": 2
+},
+{
+"kata": "nggak",
+"mulai": 681.2,
+"akhir": 681.38,
+"bagian": "bab 6",
+"baris": 2
+},
+{
+"kata": "hapus",
+"mulai": 681.38,
+"akhir": 681.58,
+"bagian": "bab 6",
+"baris": 2
+},
+{
+"kata": "apa-apa.",
+"mulai": 681.76,
+"akhir": 682.12,
+"bagian": "bab 6",
+"baris": 2
+},
+{
+"kata": "\"Aku",
+"mulai": 683.1,
+"akhir": 683.64,
+"bagian": "bab 6",
+"baris": 3
+},
+{
+"kata": "semalam",
+"mulai": 683.64,
+"akhir": 683.98,
+"bagian": "bab 6",
+"baris": 3
+},
+{
+"kata": "belum",
+"mulai": 683.98,
+"akhir": 684.18,
+"bagian": "bab 6",
+"baris": 3
+},
+{
+"kata": "makan.",
+"mulai": 684.18,
+"akhir": 684.56,
+"bagian": "bab 6",
+"baris": 3
+},
+{
+"kata": "Aku",
+"mulai": 685.84,
+"akhir": 686.2,
+"bagian": "bab 6",
+"baris": 3
+},
+{
+"kata": "sakit.",
+"mulai": 686.2,
+"akhir": 686.74,
+"bagian": "bab 6",
+"baris": 3
+},
+{
+"kata": "Aku",
+"mulai": 687.74,
+"akhir": 688.22,
+"bagian": "bab 6",
+"baris": 3
+},
+{
+"kata": "bohong.\"",
+"mulai": 688.22,
+"akhir": 688.76,
+"bagian": "bab 6",
+"baris": 3
+},
+{
+"kata": "\"Aku",
+"mulai": 690.38,
+"akhir": 690.84,
+"bagian": "bab 6",
+"baris": 3
+},
+{
+"kata": "kangen.\"",
+"mulai": 690.84,
+"akhir": 691.14,
+"bagian": "bab 6",
+"baris": 3
+},
+{
+"kata": "Langsung",
+"mulai": 692.34,
+"akhir": 693.66,
+"bagian": "bab 6",
+"baris": 4
+},
+{
+"kata": "dibalas.",
+"mulai": 693.66,
+"akhir": 694.24,
+"bagian": "bab 6",
+"baris": 4
+},
+{
+"kata": "\"Iya.",
+"mulai": 695.16,
+"akhir": 695.88,
+"bagian": "bab 6",
+"baris": 5
+},
+{
+"kata": "Kami",
+"mulai": 696.8,
+"akhir": 697.12,
+"bagian": "bab 6",
+"baris": 5
+},
+{
+"kata": "tahu.\"",
+"mulai": 697.12,
+"akhir": 697.46,
+"bagian": "bab 6",
+"baris": 5
+},
+{
+"kata": "\"Kalau",
+"mulai": 698.18,
+"akhir": 699.04,
+"bagian": "bab 6",
+"baris": 6
+},
+{
+"kata": "capek,",
+"mulai": 699.04,
+"akhir": 700.3,
+"bagian": "bab 6",
+"baris": 6
+},
+{
+"kata": "pulang",
+"mulai": 700.3,
+"akhir": 700.66,
+"bagian": "bab 6",
+"baris": 6
+},
+{
+"kata": "aja.",
+"mulai": 700.66,
+"akhir": 700.96,
+"bagian": "bab 6",
+"baris": 6
+},
+{
+"kata": "Lampunya",
+"mulai": 701.96,
+"akhir": 702.72,
+"bagian": "bab 6",
+"baris": 6
+},
+{
+"kata": "masih",
+"mulai": 702.72,
+"akhir": 702.94,
+"bagian": "bab 6",
+"baris": 6
+},
+{
+"kata": "nyala.\"",
+"mulai": 702.94,
+"akhir": 703.28,
+"bagian": "bab 6",
+"baris": 6
+},
+{
+"kata": "Dan",
+"mulai": 705.32,
+"akhir": 706.04,
+"bagian": "bab 6",
+"baris": 7
+},
+{
+"kata": "akhirnya,",
+"mulai": 706.04,
+"akhir": 706.66,
+"bagian": "bab 6",
+"baris": 7
+},
+{
+"kata": "kamu",
+"mulai": 707.44,
+"akhir": 707.74,
+"bagian": "bab 6",
+"baris": 7
+},
+{
+"kata": "menangis",
+"mulai": 707.74,
+"akhir": 708.1,
+"bagian": "bab 6",
+"baris": 7
+},
+{
+"kata": "juga.",
+"mulai": 708.1,
+"akhir": 708.42,
+"bagian": "bab 6",
+"baris": 7
+},
+{
+"kata": "Nggak",
+"mulai": 709.36,
+"akhir": 709.72,
+"bagian": "bab 6",
+"baris": 7
+},
+{
+"kata": "apa-apa.",
+"mulai": 709.98,
+"akhir": 710.34,
+"bagian": "bab 6",
+"baris": 7
+},
+{
+"kata": "Sudah",
+"mulai": 710.74,
+"akhir": 711.14,
+"bagian": "bab 6",
+"baris": 7
+},
+{
+"kata": "terlalu",
+"mulai": 711.14,
+"akhir": 711.48,
+"bagian": "bab 6",
+"baris": 7
+},
+{
+"kata": "lama",
+"mulai": 711.48,
+"akhir": 711.66,
+"bagian": "bab 6",
+"baris": 7
+},
+{
+"kata": "kamu",
+"mulai": 711.66,
+"akhir": 711.92,
+"bagian": "bab 6",
+"baris": 7
+},
+{
+"kata": "tahan.",
+"mulai": 711.92,
+"akhir": 712.24,
+"bagian": "bab 6",
+"baris": 7
+},
+{
+"kata": "Lalu",
+"mulai": 714.14,
+"akhir": 714.62,
+"bagian": "bab 6",
+"baris": 8
+},
+{
+"kata": "buat",
+"mulai": 714.62,
+"akhir": 714.8,
+"bagian": "bab 6",
+"baris": 8
+},
+{
+"kata": "kamu,",
+"mulai": 714.8,
+"akhir": 715.2,
+"bagian": "bab 6",
+"baris": 8
+},
+{
+"kata": "yang",
+"mulai": 715.2,
+"akhir": 716.42,
+"bagian": "bab 6",
+"baris": 8
+},
+{
+"kata": "pesannya",
+"mulai": 716.42,
+"akhir": 716.72,
+"bagian": "bab 6",
+"baris": 8
+},
+{
+"kata": "nggak",
+"mulai": 716.84,
+"akhir": 717.02,
+"bagian": "bab 6",
+"baris": 8
+},
+{
+"kata": "akan",
+"mulai": 717.02,
+"akhir": 717.2,
+"bagian": "bab 6",
+"baris": 8
+},
+{
+"kata": "pernah",
+"mulai": 717.2,
+"akhir": 717.42,
+"bagian": "bab 6",
+"baris": 8
+},
+{
+"kata": "dibalas",
+"mulai": 717.42,
+"akhir": 717.78,
+"bagian": "bab 6",
+"baris": 8
+},
+{
+"kata": "lagi.",
+"mulai": 717.78,
+"akhir": 718.14,
+"bagian": "bab 6",
+"baris": 8
+},
+{
+"kata": "Tulis",
+"mulai": 719.14,
+"akhir": 719.7,
+"bagian": "bab 6",
+"baris": 9
+},
+{
+"kata": "aja.",
+"mulai": 719.7,
+"akhir": 719.92,
+"bagian": "bab 6",
+"baris": 9
+},
+{
+"kata": "Semuanya.",
+"mulai": 720.92,
+"akhir": 721.4,
+"bagian": "bab 6",
+"baris": 9
+},
+{
+"kata": "Yang",
+"mulai": 721.4,
+"akhir": 722.7,
+"bagian": "bab 6",
+"baris": 9
+},
+{
+"kata": "belum",
+"mulai": 722.7,
+"akhir": 722.9,
+"bagian": "bab 6",
+"baris": 9
+},
+{
+"kata": "sempat,",
+"mulai": 722.9,
+"akhir": 723.52,
+"bagian": "bab 6",
+"baris": 9
+},
+{
+"kata": "yang",
+"mulai": 724.26,
+"akhir": 724.3,
+"bagian": "bab 6",
+"baris": 9
+},
+{
+"kata": "kamu",
+"mulai": 724.3,
+"akhir": 724.52,
+"bagian": "bab 6",
+"baris": 9
+},
+{
+"kata": "sesali,",
+"mulai": 724.52,
+"akhir": 725.04,
+"bagian": "bab 6",
+"baris": 9
+},
+{
+"kata": "yang",
+"mulai": 725.58,
+"akhir": 726.3,
+"bagian": "bab 6",
+"baris": 9
+},
+{
+"kata": "kamu",
+"mulai": 726.3,
+"akhir": 726.5,
+"bagian": "bab 6",
+"baris": 9
+},
+{
+"kata": "rindukan.",
+"mulai": 726.5,
+"akhir": 727.0,
+"bagian": "bab 6",
+"baris": 9
+},
+{
+"kata": "Nggak",
+"mulai": 728.92,
+"akhir": 729.38,
+"bagian": "bab 6",
+"baris": 9
+},
+{
+"kata": "semua",
+"mulai": 729.38,
+"akhir": 729.56,
+"bagian": "bab 6",
+"baris": 9
+},
+{
+"kata": "pesan",
+"mulai": 729.56,
+"akhir": 729.92,
+"bagian": "bab 6",
+"baris": 9
+},
+{
+"kata": "butuh",
+"mulai": 729.92,
+"akhir": 730.18,
+"bagian": "bab 6",
+"baris": 9
+},
+{
+"kata": "balasan",
+"mulai": 730.18,
+"akhir": 730.6,
+"bagian": "bab 6",
+"baris": 9
+},
+{
+"kata": "supaya",
+"mulai": 730.6,
+"akhir": 730.98,
+"bagian": "bab 6",
+"baris": 9
+},
+{
+"kata": "sampai.",
+"mulai": 730.98,
+"akhir": 731.32,
+"bagian": "bab 6",
+"baris": 9
+},
+{
+"kata": "Setelah",
+"mulai": 732.72,
+"akhir": 733.64,
+"bagian": "bab 6",
+"baris": 10
+},
+{
+"kata": "itu,",
+"mulai": 733.64,
+"akhir": 733.94,
+"bagian": "bab 6",
+"baris": 10
+},
+{
+"kata": "berdiri",
+"mulai": 734.86,
+"akhir": 735.32,
+"bagian": "bab 6",
+"baris": 10
+},
+{
+"kata": "sebentar.",
+"mulai": 735.32,
+"akhir": 735.78,
+"bagian": "bab 6",
+"baris": 10
+},
+{
+"kata": "Nyalakan",
+"mulai": 736.98,
+"akhir": 737.34,
+"bagian": "bab 6",
+"baris": 10
+},
+{
+"kata": "lampu",
+"mulai": 737.34,
+"akhir": 737.76,
+"bagian": "bab 6",
+"baris": 10
+},
+{
+"kata": "di",
+"mulai": 737.76,
+"akhir": 737.9,
+"bagian": "bab 6",
+"baris": 10
+},
+{
+"kata": "kamarmu.",
+"mulai": 737.9,
+"akhir": 738.32,
+"bagian": "bab 6",
+"baris": 10
+},
+{
+"kata": "Dulu,",
+"mulai": 739.28,
+"akhir": 739.92,
+"bagian": "bab 6",
+"baris": 11
+},
+{
+"kata": "ada",
+"mulai": 739.92,
+"akhir": 741.08,
+"bagian": "bab 6",
+"baris": 11
+},
+{
+"kata": "seseorang",
+"mulai": 741.08,
+"akhir": 741.56,
+"bagian": "bab 6",
+"baris": 11
+},
+{
+"kata": "yang",
+"mulai": 741.56,
+"akhir": 741.76,
+"bagian": "bab 6",
+"baris": 11
+},
+{
+"kata": "menyalakan",
+"mulai": 741.76,
+"akhir": 742.18,
+"bagian": "bab 6",
+"baris": 11
+},
+{
+"kata": "lampu",
+"mulai": 742.18,
+"akhir": 742.8,
+"bagian": "bab 6",
+"baris": 11
+},
+{
+"kata": "supaya",
+"mulai": 742.8,
+"akhir": 743.36,
+"bagian": "bab 6",
+"baris": 11
+},
+{
+"kata": "kamu",
+"mulai": 743.36,
+"akhir": 743.7,
+"bagian": "bab 6",
+"baris": 11
+},
+{
+"kata": "tahu",
+"mulai": 743.7,
+"akhir": 744.08,
+"bagian": "bab 6",
+"baris": 11
+},
+{
+"kata": "jalan",
+"mulai": 744.08,
+"akhir": 744.34,
+"bagian": "bab 6",
+"baris": 11
+},
+{
+"kata": "pulang.",
+"mulai": 744.34,
+"akhir": 744.76,
+"bagian": "bab 6",
+"baris": 11
+},
+{
+"kata": "Sekarang,",
+"mulai": 746.14,
+"akhir": 746.7,
+"bagian": "bab 6",
+"baris": 12
+},
+{
+"kata": "dia",
+"mulai": 747.3,
+"akhir": 747.72,
+"bagian": "bab 6",
+"baris": 12
+},
+{
+"kata": "titipkan",
+"mulai": 747.72,
+"akhir": 748.12,
+"bagian": "bab 6",
+"baris": 12
+},
+{
+"kata": "lampu",
+"mulai": 748.12,
+"akhir": 748.4,
+"bagian": "bab 6",
+"baris": 12
+},
+{
+"kata": "itu",
+"mulai": 748.4,
+"akhir": 748.54,
+"bagian": "bab 6",
+"baris": 12
+},
+{
+"kata": "ke",
+"mulai": 748.54,
+"akhir": 748.66,
+"bagian": "bab 6",
+"baris": 12
+},
+{
+"kata": "kamu.",
+"mulai": 748.66,
+"akhir": 748.9,
+"bagian": "bab 6",
+"baris": 12
+},
+{
+"kata": "Tadi",
+"mulai": 753.33,
+"akhir": 753.51,
+"bagian": "penutup",
+"baris": 0
+},
+{
+"kata": "aku",
+"mulai": 753.51,
+"akhir": 753.73,
+"bagian": "penutup",
+"baris": 0
+},
+{
+"kata": "tanya.",
+"mulai": 753.73,
+"akhir": 754.13,
+"bagian": "penutup",
+"baris": 0
+},
+{
+"kata": "Kapan",
+"mulai": 754.89,
+"akhir": 755.51,
+"bagian": "penutup",
+"baris": 0
+},
+{
+"kata": "terakhir",
+"mulai": 755.51,
+"akhir": 755.85,
+"bagian": "penutup",
+"baris": 0
+},
+{
+"kata": "kali,",
+"mulai": 755.85,
+"akhir": 756.23,
+"bagian": "penutup",
+"baris": 0
+},
+{
+"kata": "ada",
+"mulai": 756.23,
+"akhir": 757.23,
+"bagian": "penutup",
+"baris": 0
+},
+{
+"kata": "yang",
+"mulai": 757.23,
+"akhir": 757.39,
+"bagian": "penutup",
+"baris": 0
+},
+{
+"kata": "manggil",
+"mulai": 757.39,
+"akhir": 757.71,
+"bagian": "penutup",
+"baris": 0
+},
+{
+"kata": "kamu",
+"mulai": 757.71,
+"akhir": 757.91,
+"bagian": "penutup",
+"baris": 0
+},
+{
+"kata": "pulang?",
+"mulai": 757.91,
+"akhir": 758.33,
+"bagian": "penutup",
+"baris": 0
+},
+{
+"kata": "Aku",
+"mulai": 759.57,
+"akhir": 760.23,
+"bagian": "penutup",
+"baris": 1
+},
+{
+"kata": "rasa,",
+"mulai": 760.23,
+"akhir": 760.65,
+"bagian": "penutup",
+"baris": 1
+},
+{
+"kata": "mereka",
+"mulai": 760.65,
+"akhir": 761.79,
+"bagian": "penutup",
+"baris": 1
+},
+{
+"kata": "nggak",
+"mulai": 761.79,
+"akhir": 762.07,
+"bagian": "penutup",
+"baris": 1
+},
+{
+"kata": "pernah",
+"mulai": 762.07,
+"akhir": 762.31,
+"bagian": "penutup",
+"baris": 1
+},
+{
+"kata": "berhenti",
+"mulai": 762.31,
+"akhir": 762.61,
+"bagian": "penutup",
+"baris": 1
+},
+{
+"kata": "manggil.",
+"mulai": 762.61,
+"akhir": 763.31,
+"bagian": "penutup",
+"baris": 1
+},
+{
+"kata": "Cuma",
+"mulai": 763.71,
+"akhir": 764.35,
+"bagian": "penutup",
+"baris": 1
+},
+{
+"kata": "kalimatnya",
+"mulai": 764.35,
+"akhir": 764.89,
+"bagian": "penutup",
+"baris": 1
+},
+{
+"kata": "yang",
+"mulai": 764.89,
+"akhir": 764.95,
+"bagian": "penutup",
+"baris": 1
+},
+{
+"kata": "berubah.",
+"mulai": 764.95,
+"akhir": 765.47,
+"bagian": "penutup",
+"baris": 1
+},
+{
+"kata": "\"Sudah",
+"mulai": 766.25,
+"akhir": 766.85,
+"bagian": "penutup",
+"baris": 2
+},
+{
+"kata": "makan?\"",
+"mulai": 766.85,
+"akhir": 767.09,
+"bagian": "penutup",
+"baris": 2
+},
+{
+"kata": "\"Jangan",
+"mulai": 768.17,
+"akhir": 768.47,
+"bagian": "penutup",
+"baris": 3
+},
+{
+"kata": "tidur",
+"mulai": 768.47,
+"akhir": 768.75,
+"bagian": "penutup",
+"baris": 3
+},
+{
+"kata": "malam-malam.\"",
+"mulai": 768.99,
+"akhir": 769.41,
+"bagian": "penutup",
+"baris": 3
+},
+{
+"kata": "\"Kalau",
+"mulai": 770.43,
+"akhir": 770.81,
+"bagian": "penutup",
+"baris": 4
+},
+{
+"kata": "sakit,",
+"mulai": 770.81,
+"akhir": 771.13,
+"bagian": "penutup",
+"baris": 4
+},
+{
+"kata": "bilang,",
+"mulai": 771.13,
+"akhir": 771.43,
+"bagian": "penutup",
+"baris": 4
+},
+{
+"kata": "ya.\"",
+"mulai": 771.43,
+"akhir": 771.71,
+"bagian": "penutup",
+"baris": 4
+},
+{
+"kata": "Artinya",
+"mulai": 772.85,
+"akhir": 773.37,
+"bagian": "penutup",
+"baris": 5
+},
+{
+"kata": "masih",
+"mulai": 773.37,
+"akhir": 773.63,
+"bagian": "penutup",
+"baris": 5
+},
+{
+"kata": "sama.",
+"mulai": 773.63,
+"akhir": 773.99,
+"bagian": "penutup",
+"baris": 5
+},
+{
+"kata": "Pulang.",
+"mulai": 775.03,
+"akhir": 775.57,
+"bagian": "penutup",
+"baris": 5
+},
+{
+"kata": "Sudah",
+"mulai": 776.57,
+"akhir": 776.95,
+"bagian": "penutup",
+"baris": 5
+},
+{
+"kata": "malam.",
+"mulai": 776.95,
+"akhir": 777.31,
+"bagian": "penutup",
+"baris": 5
+},
+{
+"kata": "Kamu",
+"mulai": 778.37,
+"akhir": 778.73,
+"bagian": "penutup",
+"baris": 6
+},
+{
+"kata": "nggak",
+"mulai": 778.73,
+"akhir": 778.85,
+"bagian": "penutup",
+"baris": 6
+},
+{
+"kata": "harus",
+"mulai": 778.85,
+"akhir": 779.09,
+"bagian": "penutup",
+"baris": 6
+},
+{
+"kata": "pulang",
+"mulai": 779.09,
+"akhir": 779.39,
+"bagian": "penutup",
+"baris": 6
+},
+{
+"kata": "hari",
+"mulai": 779.39,
+"akhir": 779.61,
+"bagian": "penutup",
+"baris": 6
+},
+{
+"kata": "ini.",
+"mulai": 779.61,
+"akhir": 779.93,
+"bagian": "penutup",
+"baris": 6
+},
+{
+"kata": "Aku",
+"mulai": 780.65,
+"akhir": 780.95,
+"bagian": "penutup",
+"baris": 6
+},
+{
+"kata": "tahu,",
+"mulai": 780.95,
+"akhir": 781.35,
+"bagian": "penutup",
+"baris": 6
+},
+{
+"kata": "ada",
+"mulai": 781.35,
+"akhir": 782.19,
+"bagian": "penutup",
+"baris": 6
+},
+{
+"kata": "yang",
+"mulai": 782.19,
+"akhir": 782.33,
+"bagian": "penutup",
+"baris": 6
+},
+{
+"kata": "masih",
+"mulai": 782.33,
+"akhir": 782.53,
+"bagian": "penutup",
+"baris": 6
+},
+{
+"kata": "kamu",
+"mulai": 782.53,
+"akhir": 782.77,
+"bagian": "penutup",
+"baris": 6
+},
+{
+"kata": "perjuangkan",
+"mulai": 782.77,
+"akhir": 783.31,
+"bagian": "penutup",
+"baris": 6
+},
+{
+"kata": "di",
+"mulai": 783.31,
+"akhir": 783.45,
+"bagian": "penutup",
+"baris": 6
+},
+{
+"kata": "sana.",
+"mulai": 783.45,
+"akhir": 783.71,
+"bagian": "penutup",
+"baris": 6
+},
+{
+"kata": "Tapi",
+"mulai": 784.37,
+"akhir": 784.97,
+"bagian": "penutup",
+"baris": 7
+},
+{
+"kata": "kalau",
+"mulai": 784.97,
+"akhir": 785.17,
+"bagian": "penutup",
+"baris": 7
+},
+{
+"kata": "masih",
+"mulai": 785.17,
+"akhir": 785.43,
+"bagian": "penutup",
+"baris": 7
+},
+{
+"kata": "ada",
+"mulai": 785.43,
+"akhir": 785.65,
+"bagian": "penutup",
+"baris": 7
+},
+{
+"kata": "yang",
+"mulai": 785.65,
+"akhir": 785.77,
+"bagian": "penutup",
+"baris": 7
+},
+{
+"kata": "bisa",
+"mulai": 785.77,
+"akhir": 785.95,
+"bagian": "penutup",
+"baris": 7
+},
+{
+"kata": "kamu",
+"mulai": 785.95,
+"akhir": 786.19,
+"bagian": "penutup",
+"baris": 7
+},
+{
+"kata": "telepon,",
+"mulai": 786.19,
+"akhir": 786.71,
+"bagian": "penutup",
+"baris": 7
+},
+{
+"kata": "telepon",
+"mulai": 787.31,
+"akhir": 787.93,
+"bagian": "penutup",
+"baris": 7
+},
+{
+"kata": "hari",
+"mulai": 787.93,
+"akhir": 788.13,
+"bagian": "penutup",
+"baris": 7
+},
+{
+"kata": "ini.",
+"mulai": 788.13,
+"akhir": 788.39,
+"bagian": "penutup",
+"baris": 7
+},
+{
+"kata": "Nggak",
+"mulai": 789.15,
+"akhir": 789.63,
+"bagian": "penutup",
+"baris": 7
+},
+{
+"kata": "usah",
+"mulai": 789.63,
+"akhir": 789.81,
+"bagian": "penutup",
+"baris": 7
+},
+{
+"kata": "tunggu",
+"mulai": 789.81,
+"akhir": 790.07,
+"bagian": "penutup",
+"baris": 7
+},
+{
+"kata": "ada",
+"mulai": 790.07,
+"akhir": 790.23,
+"bagian": "penutup",
+"baris": 7
+},
+{
+"kata": "kabar",
+"mulai": 790.23,
+"akhir": 790.45,
+"bagian": "penutup",
+"baris": 7
+},
+{
+"kata": "baik.",
+"mulai": 790.45,
+"akhir": 790.75,
+"bagian": "penutup",
+"baris": 7
+},
+{
+"kata": "Dan",
+"mulai": 791.55,
+"akhir": 791.95,
+"bagian": "penutup",
+"baris": 8
+},
+{
+"kata": "kalau",
+"mulai": 791.95,
+"akhir": 792.21,
+"bagian": "penutup",
+"baris": 8
+},
+{
+"kata": "sudah",
+"mulai": 792.21,
+"akhir": 792.39,
+"bagian": "penutup",
+"baris": 8
+},
+{
+"kata": "nggak",
+"mulai": 792.39,
+"akhir": 792.61,
+"bagian": "penutup",
+"baris": 8
+},
+{
+"kata": "ada...",
+"mulai": 792.61,
+"akhir": 792.93,
+"bagian": "penutup",
+"baris": 8
+},
+{
+"kata": "tulis",
+"mulai": 793.85,
+"akhir": 794.17,
+"bagian": "penutup",
+"baris": 8
+},
+{
+"kata": "di",
+"mulai": 794.17,
+"akhir": 794.31,
+"bagian": "penutup",
+"baris": 8
+},
+{
+"kata": "sini.",
+"mulai": 794.31,
+"akhir": 794.53,
+"bagian": "penutup",
+"baris": 8
+},
+{
+"kata": "Satu",
+"mulai": 795.63,
+"akhir": 796.07,
+"bagian": "penutup",
+"baris": 8
+},
+{
+"kata": "kalimat,",
+"mulai": 796.07,
+"akhir": 796.45,
+"bagian": "penutup",
+"baris": 8
+},
+{
+"kata": "yang",
+"mulai": 796.45,
+"akhir": 797.43,
+"bagian": "penutup",
+"baris": 8
+},
+{
+"kata": "belum",
+"mulai": 797.43,
+"akhir": 797.61,
+"bagian": "penutup",
+"baris": 8
+},
+{
+"kata": "sempat",
+"mulai": 797.61,
+"akhir": 797.95,
+"bagian": "penutup",
+"baris": 8
+},
+{
+"kata": "kamu",
+"mulai": 797.95,
+"akhir": 798.17,
+"bagian": "penutup",
+"baris": 8
+},
+{
+"kata": "bilang",
+"mulai": 798.17,
+"akhir": 798.35,
+"bagian": "penutup",
+"baris": 8
+},
+{
+"kata": "ke",
+"mulai": 798.35,
+"akhir": 798.51,
+"bagian": "penutup",
+"baris": 8
+},
+{
+"kata": "mereka.",
+"mulai": 798.51,
+"akhir": 798.77,
+"bagian": "penutup",
+"baris": 8
+},
+{
+"kata": "Biar",
+"mulai": 799.83,
+"akhir": 800.29,
+"bagian": "penutup",
+"baris": 8
+},
+{
+"kata": "kami",
+"mulai": 800.29,
+"akhir": 800.47,
+"bagian": "penutup",
+"baris": 8
+},
+{
+"kata": "yang",
+"mulai": 800.47,
+"akhir": 800.61,
+"bagian": "penutup",
+"baris": 8
+},
+{
+"kata": "baca.",
+"mulai": 800.61,
+"akhir": 800.87,
+"bagian": "penutup",
+"baris": 8
+},
+{
+"kata": "Sekarang,",
+"mulai": 803.23,
+"akhir": 803.83,
+"bagian": "penutup",
+"baris": 9
+},
+{
+"kata": "peluk",
+"mulai": 803.83,
+"akhir": 804.43,
+"bagian": "penutup",
+"baris": 9
+},
+{
+"kata": "dirimu.",
+"mulai": 804.43,
+"akhir": 804.99,
+"bagian": "penutup",
+"baris": 9
+},
+{
+"kata": "Pelan-pelan",
+"mulai": 806.25,
+"akhir": 806.45,
+"bagian": "penutup",
+"baris": 9
+},
+{
+"kata": "aja.",
+"mulai": 806.45,
+"akhir": 806.69,
+"bagian": "penutup",
+"baris": 9
+},
+{
+"kata": "Kamu",
+"mulai": 807.47,
+"akhir": 807.93,
+"bagian": "penutup",
+"baris": 10
+},
+{
+"kata": "sudah",
+"mulai": 807.93,
+"akhir": 808.11,
+"bagian": "penutup",
+"baris": 10
+},
+{
+"kata": "melewati",
+"mulai": 808.11,
+"akhir": 808.57,
+"bagian": "penutup",
+"baris": 10
+},
+{
+"kata": "satu",
+"mulai": 808.57,
+"akhir": 809.03,
+"bagian": "penutup",
+"baris": 10
+},
+{
+"kata": "malam",
+"mulai": 809.03,
+"akhir": 809.43,
+"bagian": "penutup",
+"baris": 10
+},
+{
+"kata": "lagi.",
+"mulai": 809.43,
+"akhir": 809.73,
+"bagian": "penutup",
+"baris": 10
+},
+{
+"kata": "Sendirian,",
+"mulai": 810.85,
+"akhir": 811.61,
+"bagian": "penutup",
+"baris": 10
+},
+{
+"kata": "tapi",
+"mulai": 812.13,
+"akhir": 812.83,
+"bagian": "penutup",
+"baris": 10
+},
+{
+"kata": "nggak",
+"mulai": 812.83,
+"akhir": 812.97,
+"bagian": "penutup",
+"baris": 10
+},
+{
+"kata": "pernah",
+"mulai": 812.97,
+"akhir": 813.23,
+"bagian": "penutup",
+"baris": 10
+},
+{
+"kata": "benar-benar",
+"mulai": 813.47,
+"akhir": 813.67,
+"bagian": "penutup",
+"baris": 10
+},
+{
+"kata": "sendiri.",
+"mulai": 813.67,
+"akhir": 814.03,
+"bagian": "penutup",
+"baris": 10
+},
+{
+"kata": "Dan",
+"mulai": 815.01,
+"akhir": 815.77,
+"bagian": "penutup",
+"baris": 11
+},
+{
+"kata": "nanti",
+"mulai": 815.77,
+"akhir": 815.99,
+"bagian": "penutup",
+"baris": 11
+},
+{
+"kata": "malam,",
+"mulai": 815.99,
+"akhir": 816.55,
+"bagian": "penutup",
+"baris": 11
+},
+{
+"kata": "sebelum",
+"mulai": 816.81,
+"akhir": 817.19,
+"bagian": "penutup",
+"baris": 11
+},
+{
+"kata": "tidur...",
+"mulai": 817.19,
+"akhir": 817.71,
+"bagian": "penutup",
+"baris": 11
+},
+{
+"kata": "nyalakan",
+"mulai": 818.77,
+"akhir": 819.19,
+"bagian": "penutup",
+"baris": 11
+},
+{
+"kata": "satu",
+"mulai": 819.19,
+"akhir": 819.47,
+"bagian": "penutup",
+"baris": 11
+},
+{
+"kata": "lampu.",
+"mulai": 819.47,
+"akhir": 819.89,
+"bagian": "penutup",
+"baris": 11
+},
+{
+"kata": "Buat",
+"mulai": 820.75,
+"akhir": 821.13,
+"bagian": "penutup",
+"baris": 12
+},
+{
+"kata": "kamu.",
+"mulai": 821.13,
+"akhir": 821.43,
+"bagian": "penutup",
+"baris": 12
+}
+]
+}

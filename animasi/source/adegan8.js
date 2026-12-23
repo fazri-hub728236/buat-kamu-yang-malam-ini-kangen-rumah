@@ -1,0 +1,29 @@
+// Scene 8 (98.9-117.1): laughing on the outside; the words that were not said; the family world folds back into the phone.
+const I=require('./inti.js'),R=require('./kos.js'),M=require('./makan.js'),A7=require('./adegan7.js'),{L,D,sj,ej,lin,ada,kf,jalur,lihat,goyang,tokoh,bokeh,sinar,bintang,kabur,akhiri,kanvas,amber,emas}=I,{lpP}=require('./adegan5.js');
+const {W,H,CX,CY,TAU,cl,lerp,sm,ease,mixc,rgb,pr,glow,at,st,disc,sR,rrct}=L,{TK}=R;
+const REL=[...A7.REL.slice(-3),[103.4,[-1.0,1.4,-1.3,-1.18,1.22,1.34,1190]],[105.6,[-1.18,1.37,-.4,-1.33,1.28,1.34,1280]],[107.8,[-1.32,1.36,.06,-1.35,1.3,1.34,1330]],[108.8,[-1.0,1.44,-1.75,-.8,1.34,1.3,1150]],[110.2,[-.5,1.48,-3.0,-.35,1.26,1.4,1100]],[111.8,[.7,1.5,-3.5,.8,1.2,1.5,1090]],[113.6,[.25,1.5,-3.4,.1,1.2,1.5,1090]],[115.2,[-.75,1.42,-2.1,-1.05,1.2,1.34,1170]],[117.1,[-1.2,1.36,-1.0,-1.35,1.2,1.34,1240]],[119,[-1.5,1.36,-.95,-1.35,1.2,1.34,1240]]];
+const kamera=t=>{const v=jalur(t,REL);return goyang(lihat(v.slice(0,3),v.slice(3,6),v[6]),t,.8)};
+const KATA='Sisakan buat aku',HR=[...KATA].map((c,i)=>({c,i})).filter(q=>q.c!==' ');
+let LB=null;const lebar=g=>{if(LB)return LB;g.save();g.font='100px QB';LB=[];let x=0;for(const c of KATA){const w=g.measureText(c).width*1.06;LB.push([x+w/2,w]);x+=w}LB.t=x;g.restore();return LB};
+// where letter i is at time t: behind the lips -> through the room -> a line in the air -> back into the heart
+function posHuruf(g,q,t,mt,hr){const B=lebar(g),i=q.i,a=ease(lin(t,108.02+.028*i,108.85+.028*i)),b=lin(t,109.42+.03*i,110.5+.03*i),e=b*b*(3-2*b),lx=CX+(B[i][0]-B.t/2)*1.02,f=(i/(KATA.length-1)-.5),ly=330+90*f*f*4*.5+12*Math.sin(t*2.6+i*.7);
+  const jx=mt.x+(i-7.5)*mt.s*.0075+1.6*Math.sin(t*43+i*2),jy=mt.y+mt.s*.012*Math.sin(i*2.4)+1.4*Math.sin(t*37+i),sw=Math.sin(Math.PI*a)*260,an=i*.8+a*5;let x=lerp(jx,lx,a)+sw*Math.cos(an),y=lerp(jy,ly,a)+sw*.6*Math.sin(an),s=lerp(.16*mt.s/1000,1,a),r=Math.sin(Math.PI*a)*2.4*(i%2?1:-1);
+  if(e>0){const R_=Math.sin(Math.PI*b)*230,q2=i*.55+b*7.5;x=lerp(x,hr.x,e)+R_*Math.cos(q2);y=lerp(y,hr.y,e)+R_*.55*Math.sin(q2);s=lerp(s,.13,e);r+=b*5}return {x,y,s,r,al:(1-sm((b-.93)/.07))*sm((t-107.86-.01*i)/.12),b}}
+function huruf(g,t,mt,hr){if(t<107.84||t>111.2)return;g.save();g.textAlign='center';g.textBaseline='middle';for(const q of HR){for(let k=6;k>=0;k--){const p=posHuruf(g,q,t-k*.034,mt,hr);if(p.al<=0)continue;const a=p.al*(k?.16*(1-k/7):1);if(!k){glow(g,p.x,p.y,95*p.s+12,[255,186,96],.62*a)}g.save();g.translate(p.x,p.y);g.rotate(p.r);g.scale(p.s,p.s);g.font='100px QB';g.fillStyle=k?rgb([255,196,110],a):rgb([255,246,220],a);if(!k){g.lineWidth=9;g.lineJoin='round';g.strokeStyle=rgb([214,112,52],.55*a);g.strokeText(q.c,0,0)}g.fillText(q.c,0,0);g.restore()}}g.restore()}
+function frame(t,o){const C=kamera(t),buka=1-lin(t,113.1,116.1),tawa=ada(t,99.1,102.9,.35,.9),bt=Math.abs(Math.sin((t-99)*8.2))*tawa;
+  const mt=pr(C,TK.x+.02,1.3,TK.z),hr=pr(C,TK.x,1.0,TK.z),tahan=ada(t,105.6,108.0,1.6,.3),balik=ada(t,110.0,111.0,.4,.9);
+  const talk=ada(t,102.12,102.98,.06,.1)*(.6+.4*Math.sin(t*19))+ada(t,114.98,115.55,.06,.12)*(.6+.4*Math.sin(t*16)),angguk=Math.sin(Math.PI*lin(t,115.0,115.5))+.6*Math.sin(Math.PI*lin(t,115.5,115.95));
+  const m={mouth:kf(t,[[98.9,.3],[99.3,.95],[102.8,.9],[103.8,.2],[104.7,-.5],[107.9,-.35],[108.3,-.1],[110.8,-.75],[112.5,-.3],[114.4,.2],[115.6,.35],[116.8,-.3]]),talk:Math.max(0,talk)+ada(t,108.02,108.5,.1,.15)*.0,sad:t>103.6,ny:-.014*bt,hx:.012*Math.sin(t*16.4)*tawa,ht:kf(t,[[98.9,0],[99.4,-.05],[102.5,-.04],[104,.06],[110,.04],[113,.1],[117,.1]])+.05*angguk,hy:.02*angguk,dim:kf(t,[[98.9,.4],[100,.72],[103,.6],[106,.35],[108,.2],[110,.3],[110.6,0],[112,.35],[117,.6]]),hati:.4*balik,tears:.55*ada(t,105.5,111.5,1.2,1.2),blink:tawa*.55,hangat:sm(buka*3)*.9+.1,gemetar:tahan,
+    lh:lpP([-.2,-.52],[-.02,-1.0],ada(t,105,111.6,.9,.9)),on:1};
+  M.dua(o,C,t,{buka,warm:.18+.5*sj(t,113.4,116.4),aktor:g=>A7.penelepon(g,C,t,m),lambai:ada(t,111.0,114.6,.5,.6)*(.75+.25*Math.sin(t*7)),pangg:{ht:-.06+.06*ada(t,110.4,112.6)}});
+  for(const[a,b,k]of[[102.1,103.1,-1],[110.36,114.9,1],[114.98,115.5,-1]])if(t>a&&t<b+1.1&&buka>.25)M.suara(o,C,t,a,b,k);
+  // light held behind the lips
+  if(tahan>0){glow(o,mt.x,mt.y,mt.s*.11,[255,186,96],.5*tahan*(.8+.2*Math.sin(t*9)));for(let i=0;i<12;i++){const u=(t*.9+i/12)%1,a=i*2.4;glow(o,mt.x+mt.s*.16*(1-u)*Math.cos(a),mt.y+mt.s*.1*(1-u)*Math.sin(a),6,[255,220,150],u*tahan*.8)}}
+  huruf(o,t,mt,hr);
+  if(balik>0){for(let k=0;k<3;k++){const u=lin(t,110.35+k*.16,111.5+k*.16);if(u>0&&u<1){o.save();o.globalCompositeOperation='lighter';o.strokeStyle=rgb([255,170,150],.6*(1-u));o.lineWidth=hr.s*.03*(1-u)+1;o.beginPath();o.arc(hr.x,hr.y,hr.s*(.1+1.0*u),0,TAU);o.stroke();o.restore()}}glow(o,hr.x,hr.y,hr.s*.6,[255,130,150],.35*balik)}
+  // the folded world shrinks into the phone at the ear
+  if(buka<.3){const e=lin(t,115.3,116.9),p=pr(C,M.XB,1.3,1.2),q=pr(C,TK.x+.2,1.4,TK.z);if(e<1){const n=56;for(let i=0;i<n;i++){const u=cl(e*1.6-.6*sR(i,1401));if(u<=0||u>=1)continue;const v=u*u*(3-2*u),y0=(sR(i,1402)-.5)*H*.9;glow(o,lerp(p.x,q.x,v),lerp(CY+y0,q.y,v)-90*Math.sin(Math.PI*v)*(sR(i,1403)-.3),12+20*sR(i,1404)*(1-v),i%4?[255,206,130]:[255,150,120],.85*Math.sin(Math.PI*Math.min(1,u*1.05)));if(i%7===0)D.kertas(o,lerp(p.x,q.x,v),lerp(CY+y0,q.y,v),60*(1-v)+6,i+t*3,Math.cos(t*5+i),i%6,Math.sin(Math.PI*u)*.95,.2)}}glow(o,q.x,q.y,q.s*.4,[255,196,120],.55*sj(t,115.4,116.2)*(1-.6*sj(t,116.6,117.1)))}
+  kabur(o,11,g=>{for(const[x,z,c,w]of[[1.35,-2.05,'#4a2438',.5],[-2.3,-1.35,'#232a6c',.42]]){if(x>0&&buka<.8)continue;const p=pr(C,x,0,z);if(p.D<.3||p.D>3)continue;at(g,C,x,0,z,g=>{rrct(g,c,-w/2,-1.08,w,.16,.05);for(const k of[-.38,0,.38])st(g,.05,c,[[k*w,-.95],[k*w,-.1]])})}},.9);
+  I.debu(o,t,46,mixc([170,190,255],[255,220,160],buka),.5);bokeh(o,t,9,[[255,190,120],[150,170,255]],.45,9,9,20,70);
+  akhiri(o,t,{b:.42,v:.55,vc:mixc([4,7,24],[14,8,34],buka)})}
+module.exports={frame,kamera,REL};

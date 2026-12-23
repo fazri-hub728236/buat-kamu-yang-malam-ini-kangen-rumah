@@ -1,0 +1,38 @@
+// Scene 10 (133-148.6): the house far away sleeps in the window; the reflection turns round with kindness; light spreads over the city.
+const I=require('./inti.js'),R=require('./kos.js'),S=require('./desa.js'),K=require('./kota.js'),A7=require('./adegan7.js'),A9=require('./adegan9.js'),{L,D,sj,ej,lin,ada,kf,jalur,lihat,goyang,pose,tokoh,kedip,bokeh,sinar,bintang,kabur,akhiri,kanvas,amber,emas}=I,{duduk_,lpP}=require('./adegan5.js');
+const {W,H,CX,CY,TAU,cl,lerp,sm,ease,mixc,rgb,pr,glow,at,st,disc,sR,rrct}=L,{TK,ZB,JX0,JX1,JY0,JY1}=R;
+const KX=-1.5,KZ=1.84,SENTUH=143.4,KELUAR=145.5,GX=-1.7,GY=1.13; // where the character kneels, the touched point of the glass
+const REL=[...A9.REL.slice(-3),[136.9,[-2.2,1.6,.45,-2.2,1.34,2.6,1230]],[139.4,[-2.3,1.5,-.1,-1.85,1.46,2.4,1230]],[141.6,[-2.52,1.48,-.1,-1.72,1.42,2.4,1260]],[143.4,[-2.42,1.46,.25,-1.7,1.4,2.4,1300]],[145.4,[-2.3,1.47,.55,-1.78,1.42,2.6,1300]],[146.6,[-2.2,1.55,1.05,-1.9,1.55,2.8,1250]]];
+const kamera=t=>{const v=jalur(t,REL);return goyang(lihat(v.slice(0,3),v.slice(3,6),v[6]),t,.7)};
+// village at night, far away, drawn as the view through the glass
+function rumahJauh(g,C,t,a){if(a<=0)return;const V=kanvas('jauh'),E=lihat([S.RX-1.5,3.6+.2*Math.sin(t*.3),-13+1.2*(t-134)*.5],[S.RX-.2,2.4,S.RZ],1750);S.desa(V.g,E,t,{mlm:1,gel:null,aktor:[],orang:0,lip:n=>n==='layang'?1:0});const q=[pr(C,JX0,JY1,ZB),pr(C,JX1,JY0,ZB)],w=q[1].x-q[0].x,h=q[1].y-q[0].y,s=Math.max(w/W,h/H)*1.04;g.save();g.globalAlpha=a;g.translate((q[0].x+q[1].x)/2,(q[0].y+q[1].y)/2);g.scale(s,s);g.drawImage(V.c,-W/2,-H/2);g.restore()}
+const lokal=(C,X,Y,Z,x,y,z,sc=1)=>{const p=pr(C,X,Y,Z),q=pr(C,x,y,z);return [(q.x-p.x)/(p.s*sc),(q.y-p.y)/(p.s*sc)]};
+const CK=[[133,[]],[146.4,[1.7,17.3,-70]]];
+function frame(t,o){const luar=ej(t,KELUAR,KELUAR+1.45);if(luar<1)dalam(t,o);if(luar>0){const V=kanvas('luarK');kotaTerang(V.g,t);
+    // the ripple from the two hands opens like an iris onto the whole city
+    const C=kamera(Math.min(t,146.6)),p=pr(C,GX,GY,ZB),r=luar*1500;o.save();o.beginPath();o.arc(lerp(p.x,CX,luar),lerp(p.y,CY,luar),r,0,TAU);o.clip();o.drawImage(V.c,0,0);o.restore();if(luar<1)for(const[w,a]of[[40,.16],[14,.4],[4,.9]]){o.save();o.globalCompositeOperation='lighter';o.strokeStyle=rgb(emas,a*(1-luar*.6));o.lineWidth=w;o.beginPath();o.arc(lerp(p.x,CX,luar),lerp(p.y,CY,luar),r,0,TAU);o.stroke();o.restore()}}
+  akhiri(o,t,{b:.48,v:.55})}
+const RK=[[145.45,[2.6,9.5,-34,0,7.5,10,1180]],[148.6,[.6,27,-66,0,9,10,1060]],[150,[-.5,33,-78,0,9,10,1040]]];
+function kotaTerang(g,t){const v=jalur(t,RK),C=goyang(lihat(v.slice(0,3),v.slice(3,6),v[6]),t,1.4),tt=t-145.4,f=b=>{const d=Math.hypot((b.cx??(b.x0+b.x1)/2),(b.cz??(b.z0+b.z1)/2)-2);const q=tt*80-d;return q<0?0:.6+.4*Math.exp(-q*.007)};K.kota(g,C,t,{amb:f,A:.55*sj(t,145.9,147),kereta:1,t0:145,cermin:.6});I.hujan(g,t,.6);
+  for(let k=0;k<7;k++){const R_=tt*62-k*30,pd=sm(R_/14)*(1-sm((R_-40)/75));if(R_<=0||pd<=.01)continue;const yk=6+2.2*(k%3);g.save();g.globalCompositeOperation='lighter';I.kabur(g,10,g=>{for(const[w,a]of[[110,.16],[54,.24],[20,.42]]){g.strokeStyle=rgb([255,206,128],a*pd*1.15);g.lineWidth=w;g.beginPath();let on=0;for(let i=0;i<=72;i++){const q=i/72*TAU,p=pr(C,R_*Math.cos(q),yk+2*Math.sin(q*3+t+k),2+R_*Math.sin(q));if(p.D<2){on=0;continue}g[on?'lineTo':'moveTo'](p.x,p.y);on=1}g.stroke()}},.62);for(let i=0;i<54;i++){const q=(i+sR(i,1611))/54*TAU+k,p=pr(C,R_*Math.cos(q),yk+5*(sR(i,1612)-.4)+2*Math.sin(q*3+t+k),2+R_*Math.sin(q));if(p.D<3)continue;glow(g,p.x,p.y,5+Math.min(26,p.s*.5),[255,226,160],(.5+.5*Math.sin(t*5+i))*pd)}g.restore()}
+  for(let i=0;i<80;i++){const u=(t*(.12+.1*sR(i,1601))+sR(i,1602))%1,p=pr(C,(sR(i,1603)-.5)*90,2+34*u,-30+80*sR(i,1604));if(p.D<3)continue;glow(g,p.x,p.y,5+p.s*.1,[255,216,140],Math.sin(Math.PI*u)*.9)}
+  I.debu(g,t,50,[255,220,150],.7)}
+function dalam(t,o){const C=kamera(t),tw=A9.jam9(t),jauh=ada(t,133.8,137.9,1.0,1.1),pindah=ej(t,133.4,135.2),blk=ej(t,137.6,138.6),X=lerp(TK.x,KX,pindah),Z=lerp(TK.z,KZ,pindah),toleh=ej(t,141.5,142.45),ulur=ej(t,142.6,SENTUH-.03),A=cl(ada(t,SENTUH+.1,150,1.3,1));
+  const hangat=sj(t,141.7,143.2),gz=ZB+(ZB-KZ)*.85,SR=1.42,riak=t-SENTUH;
+  const bayangan=(g,C)=>{const a=ej(t,137.8,139.6);if(a<=0)return;g.save();g.globalAlpha=a*.95;const sq=Math.cos(Math.PI*(1-toleh)),blkR=toleh<.5,h=lokal(C,KX-.02,-.42,gz,GX,GY,ZB,SR);const Q=duduk_(t,1,{rh:lpP([.2,-.52],[h[0]*(1),h[1]],ulur),lh:[-.2,-.52],rs:-1,ls:1,ex:.03*sj(t,142.3,142.9),ht:.05*sj(t,142.2,143)+.1*(1-toleh)});
+      const p=pr(C,KX-.02,1.1,gz);glow(g,p.x,p.y,p.s*1.2,[255,170,100],.22*hangat);
+      tokoh(g,C,KX-.02,-.42,gz,Q,t,{sc:SR,sx:(sq<0?-1:1)*Math.max(.12,Math.abs(sq))*(toleh<1?1:1),back:blkR,noheart:blkR,mouth:kf(t,[[142.2,.1],[143.2,.75]]),sad:0,blink:kedip(t,.7),dim:.1,aura:.25,auraC:mixc([170,190,255],[255,190,130],hangat),shade:[mixc([84,108,228],[255,160,100],hangat*.8),lerp(.3,.2,hangat)],rims:[[.8,-1.5,[255,190,120],.5*hangat,1.2],[-1,-1.8,[160,190,255],.3,1.2]]});g.restore();
+      // rings of light run through the glass from the touched point
+      if(riak>0){const q=pr(C,GX,GY,ZB);for(let k=0;k<5;k++){const r=q.s*(riak*.85-k*.2);if(r<=0)continue;g.save();g.globalCompositeOperation='lighter';g.strokeStyle=rgb(emas,.75*Math.exp(-riak*.5)*(1-k*.16));g.lineWidth=q.s*.013;g.beginPath();g.arc(q.x,q.y,r,0,TAU);g.stroke();g.restore()}}};
+  R.belakang(o,C,tw,{tt:tw,A,bayangan,warm:.1*hangat+.3*A,wp:[GX,1.4,2.2],luar:(g,C,tt,oo)=>{if(jauh<1)R.kotaLuar(g,C,tt,oo);rumahJauh(g,C,t,jauh)}});
+  // character: first on the bed edge, then kneeling at the window with the back to us
+  const sq=Math.cos(Math.PI*blk),bk=blk>.5,hp=lokal(C,X,-.42*pindah*0,Z,GX,GY,ZB),turun=ej(t,133,133.8),awal=sj(t,133,134);
+  const P=duduk_(t,1,{lh:bk?lpP([-.2,-.52],hp,ulur):lpP([-.2,-.52],[-.05,-.95],ada(t,133.4,137.3,.6,.4)),rh:lpP([.035,-.98],[.2,-.52],turun),rs:-1,ls:1,ht:lerp(lerp(.15,.12,awal),-.04,sj(t,141.8,142.8))*(bk?-1:1),ex:lerp(-.02,-.03,awal),hy:lerp(.03,.02,awal)*(1-toleh)});if(bk&&ulur>.3)P.la=[lpP(P.la[0],[hp[0]*.55-.05,hp[1]*.5-.52],sj(ulur,.3,1)),P.la[1]];
+  tokoh(o,C,X,0,Z,P,t,{sx:Math.sign(sq||1)*Math.max(.12,Math.abs(sq))*(bk?-1:1),back:bk,noheart:bk,mouth:lerp(-.85,-.75,awal),sad:1,blink:Math.max(kedip(t),ada(t,134.6,135.6,.3,.3)*.9),tears:.6*(1-sj(t,136,137.6)),dim:lerp(.7,.6,awal),aura:lerp(.3,.34,awal),auraC:mixc([176,190,255],[255,206,150],hangat),rims:[[-.9,-1.4,[255,190,120],.7*hangat,1.25],[1,-1.7,[140,168,255],.45,1.2]],shade:[[100,116,225],bk?.16:.1]});
+  if(turun<1)at(o,C,X,0,Z,h=>A7.naikHP(h,C,0,P.ra[1])); // the phone sinks into the lap
+  if(bk){const p=pr(C,X,0,Z);if(hangat>0)glow(o,p.x-p.s*.1,p.y-p.s*1.0,p.s*.6,[255,150,140],.13*hangat)}
+  if(ulur>.9){const q=pr(C,GX,GY,ZB);glow(o,q.x,q.y,q.s*.3,[255,180,104],.42*sj(t,SENTUH-.15,SENTUH+.3));bintang(o,q.x,q.y,q.s*.09*(1+.15*Math.sin(t*3)),emas,sj(t,SENTUH-.1,SENTUH+.2),t*.4);for(let i=0;i<30;i++){const u=((t-SENTUH)*(.35+.3*sR(i,1611))+sR(i,1612))%1;if(t<SENTUH)break;const a=i*2.4,r=q.s*.75*u;glow(o,q.x+r*Math.cos(a),q.y+r*.8*Math.sin(a)-30*u,9,[255,220,150],(1-u)*.9)}}
+  R.kipas(o,C,2,.6,tw);R.mejaKos(o,C,tw,{warm:.2*A,hp:1,hx:-1.5,hz:.55,kunci:0});
+  kabur(o,12,g=>{const p=pr(C,-3.0,1.4,.9);if(p.D>.4&&p.D<3)for(let i=0;i<4;i++){g.save();g.translate(p.x-p.s*.1+i*p.s*.07,p.y);g.fillStyle=i%2?'#4a3a86':'#5a4796';g.fillRect(-p.s*.04,-p.s*1.6,p.s*.075,p.s*2.6+20*Math.sin(t+i));g.restore()}},.9*sj(t,138,139.5));
+  if(awal<1)A9.bokeh9(o,t,.75*(1-awal));bokeh(o,t,14,[[255,110,180],[130,170,255],amber],.6*awal*(1-.4*jauh),11,18,24,90);I.debu(o,tw,46,mixc([170,190,255],[255,220,150],hangat),.5);I.rias(o,mixc([60,80,220],[255,160,96],hangat),.1)}
+module.exports={frame,kamera,kotaTerang,RK};

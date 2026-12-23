@@ -1,0 +1,164 @@
+WAKTU KEJADIAN - Bagian 1 (0.0-180.0 s)
+Detik tepat setiap aksi yang terlihat dan perlu bunyi, dihitung dari awal video.
+Format: mulai - selesai | suara | yang terlihat
+(*) = titik paling penting, taruh puncak suaranya tepat di situ.
+[ada] = bunyinya sudah ada di Audio Final.wav (menurut Daftar Efek Suara.txt),
+        gambarnya sudah disesuaikan. Jangan ditambah lagi supaya tidak dobel.
+
+--- 1. KOTA HUJAN (0.0-12.7) ---
+0.00 - 12.70 | hujan kota [ada] | hujan terus, makin dekat makin jelas
+0.00 - 2.60 | angin | kamera menembus awan di atas atap
+3.50 - 6.10 | kereta [ada] | kereta lewat di rel layang
+5.60 - 7.90 | whoosh panjang | kamera menukik di antara gedung
+7.75 - 8.60 | whoosh pendek | payung lewat dekat lensa
+9.85 - 10.95 | kilau lembut (*9.85) [ada] | semua jendela kota menyala kuning, lalu dingin lagi
+9.90 - 11.90 | motor | skuter lewat di depan tangga
+11.50 - 12.36 | tetes membesar | setetes air terkumpul di depan lensa
+12.36 | tetes lepas (*) [ada] | tetes jatuh, waktu berhenti
+
+--- 2. SENJA MASA KECIL (12.7-27.0) ---
+13.05 - 14.20 | kilau membuka (*13.40) | tetes terbuka jadi senja
+13.80 - 27.00 | suasana desa [ada] | jangkrik, ayam, angin di sawah
+14.70 - 17.40 | langkah lari, tawa anak | tiga anak lari dekat lensa
+13.80 - 27.00 | rantai sepeda pelan | sepeda di jalan depan rumah
+22.62 | gelang suara 1 (*) [ada] | "Pulang!" jadi gelang cahaya
+22.70 - 25.50 | rumput tersapu angin | rumput rebah mengikuti gelang
+23.00 - 26.00 | kepak burung, daun [ada] | burung dan daun terangkat
+24.05 | gelang suara 2 (*) | "Sudah malam!"
+24.95 - 25.60 | angin hangat | gelang melewati lensa
+26.45 - 27.60 | kilau hangat | cahaya memenuhi layar lalu turun
+
+--- 3. SEBENTAR LAGI (27.0-36.2) ---
+28.15 | hentakan kaki (*) | anak merajuk
+29.55 | hentakan kaki (*) | anak merajuk lagi
+31.53 | tendangan bola (*) [ada] | bola melesat ke langit
+31.60 - 33.20 | whoosh naik [ada] | bola naik ke arah bulan
+32.00 - 34.00 | waktu dipercepat [ada] | matahari tenggelam, bintang berputar
+33.90 - 34.45 | lipatan kertas [ada] | layangan terlipat
+34.20 - 35.20 | lipatan kertas (*34.35) [ada] | pagar dan pohon terlipat
+34.25 - 35.25 | putaran | anak berputar tiga kali dan jadi dewasa
+34.50 - 35.15 | lipatan kertas | rumah tetangga terlipat
+34.85 - 35.65 | lipatan kertas besar | sawah, jalan, bukit terlipat
+35.45 - 35.92 | lipatan kertas pelan | rumah keluarga terlipat paling akhir
+35.45 - 36.05 | gemuruh rendah | gedung kota naik
+35.70 - 36.17 | whoosh jatuh | bola jatuh melewati lensa
+
+--- 4. NGGAK ADA YANG MANGGIL (36.2-44.3) ---
+36.50 | bola jatuh, cipratan air (*) [ada] | bola masuk genangan
+36.50 - 38.50 | riak air | lingkaran riak melebar
+36.20 - 44.30 | hujan dan langkah ramai [ada] | orang-orang berpayung lewat
+38.05 | whoosh payung | payung lewat dekat lensa
+39.50 | whoosh payung | payung lewat dekat lensa
+40.35 - 42.20 | hening, ramai jadi teredam (*) | orang jadi kabur, gelang terakhir pudar
+41.20 | whoosh payung, teredam | payung lewat dekat lensa
+42.50 | whoosh payung, teredam | payung lewat dekat lensa
+
+--- 5. SINI, DUDUK DULU (44.3-60.0) ---
+45.50 - 48.40 | hujan melambat | tetes hujan makin pelan
+47.95 | kilau kecil hangat (*) [ada] | bara cahaya muncul di samping tokoh
+49.15 - 49.75 | kilau turun | bara turun ke tanah
+49.70 - 50.50 | garis cahaya | garis pintu tergambar
+50.60 - 51.35 | pintu terbuka (*50.60) [ada] | pintu cahaya membuka
+50.95 - 52.15 | langkah di jalan basah | tokoh berjalan ke pintu
+52.15 | masuk ruangan (*) | lewat pintu, suara hujan jadi teredam
+52.15 - 57.20 | langkah di lantai kayu | tokoh berjalan ke kasur
+52.20 | kilau besar | dinding dan lantai muncul
+53.30 | kilau | lampu gantung muncul
+53.50 | kilau (*) [ada] | kasur muncul
+54.00 | kilau | jendela muncul
+54.50 | kilau | meja muncul
+55.00 | kilau, kipas mulai berputar | kipas muncul
+55.40 | kilau, kain | jemuran muncul
+55.70 | kilau | rak muncul
+56.00 | kilau | pintu muncul
+56.30 | kilau | foto muncul
+56.50 | kilau | jam dinding muncul
+56.60 - 60.00 | jarum jam cepat [ada] | jarum berputar maju
+57.00 | kilau, dengkur kucing | kucing tidur muncul
+57.10 - 58.30 | kilau kecil-kecil | gelas, jam meja, piring muncul
+57.05 - 57.95 | kasur berderit | tokoh duduk
+60.00 | klik (*) [ada] | jam berhenti di 19.00
+
+--- 6. HP BERBUNYI (60.0-79.3) ---
+60.00 - 79.30 | kipas, hujan teredam [ada, hujannya] | suasana kamar
+61.40 | layar menyala (*) [ada] | HP menyala
+61.40 / 62.70 / 64.00 | getar HP, tiap getar 0.75 detik (*) [ada] | HP bergetar, air di gelas beriak
+64.80 - 78.70 | tanpa getar | layar tetap menyala, cahayanya berdenyut pelan
+65.55 - 66.75 | gesekan kecil | tangan maju ke HP lalu ragu
+67.55 - 68.55 | usapan [ada] | mengusap wajah
+69.55 - 70.55 | kasur berderit | geser ke jendela
+71.70 | napas di kaca | "Halo." pertama, kaca berembun
+73.22 | napas di kaca | "Halo." kedua
+74.75 - 75.75 | kasur berderit | kembali ke tempat semula
+76.75 | HP diambil dari meja (*) | tangan mengangkat HP
+77.90 - 78.60 | tarikan napas | bersiap
+78.42 - 78.70 | geser layar | jari menggeser
+78.70 | tersambung (*) [ada] | cahaya keluar dari HP
+
+--- 7. DUA DUNIA, SATU MEJA (79.3-98.9) ---
+79.30 - 80.40 | kilau mengalir | cahaya mengalir dari HP ke batas ruangan
+79.55 - 81.35 | lembar besar membuka (*79.60) [ada] | ruang makan terbuka
+81.00 - 98.90 | suasana makan malam [ada] | sendok, piring, tawa pelan
+87.50 | kilau (*) [ada] | sepiring ayam dari cahaya
+88.25 - 89.00 | kilau buyar | ayam jadi butiran cahaya
+94.50 - 97.90 | hening (*) | keluarga diam, tidak ada suara sendok
+94.60 - 96.00 | denting lembut | piring di kursi kosong berpendar
+
+--- 8. SISAKAN BUAT AKU (98.9-117.1) ---
+99.10 - 102.90 | tawa keluarga, jauh | keluarga tertawa, tokoh ikut tertawa
+105.60 - 107.80 | dengung menahan | cahaya terkumpul di bibir
+107.84 - 108.85 | huruf beterbangan (*108.15) [ada] | kalimat keluar sebagai huruf
+109.42 - 110.90 | tarikan balik | huruf tertarik ke hati
+110.35 | denyut hati (*) | huruf masuk, lingkaran menyebar
+111.00 - 114.60 | lambaian | keluarga melambai
+113.10 - 116.10 | lembar besar menutup [ada] | ruang makan terlipat
+115.30 - 116.90 | kilau tersedot | percikan masuk ke HP
+
+--- 9. TELEPONNYA MATI (117.1-133.0) ---
+117.12 | nada putus (*) [ada] | telepon mati
+117.12 - 119.50 | air surut | cahaya hangat surut dari kamar
+119.50 - 129.60 | hujan sepi, jam berdetak [ada] | kamar dingin, kamera mengitari
+129.60 - 130.30 | semua melambat | hujan dan jam hampir berhenti
+130.30 - 131.90 | hening total (*130.30) | tetes hujan menggantung di udara
+130.95 | satu tetes (*) | air mata mulai jatuh
+131.90 dan 132.15 | detak hati (*) [ada] | hati berdenyut dua kali
+131.90 - 133.00 | hujan kembali | waktu berjalan lagi
+132.20 - 133.80 | gerak kain | HP diturunkan dari telinga ke pangkuan
+
+--- 10. KAMU SENDIRI (133.0-148.6) ---
+133.40 - 135.20 | kasur berderit | tokoh pindah ke jendela
+133.80 - 137.90 | suasana desa malam, jauh | rumah keluarga terlihat di luar jendela
+137.60 - 138.60 | gerak kain | tokoh berbalik menghadap kaca
+141.50 - 142.45 | kilau pelan | pantulan menoleh
+143.40 | sentuhan kaca (*) [ada] | dua tangan bertemu
+143.40 - 145.50 | denting kaca bergema, riak [ada] | riak cahaya di jendela, jendela kota mulai kuning
+145.50 - 146.60 | whoosh lembut | kamera menembus kaca ke kota
+145.60 - 149.00 | gelombang hangat (*146.00) | cahaya menyalakan seluruh kota
+146.00 - 149.00 | riak lewat, tiap 0.5 detik | lingkaran cahaya menyapu jalan dan lewat dekat lensa
+
+--- 11. BUAT YANG SUDAH KEHILANGAN (148.6-161.9) ---
+148.60 - 149.90 | suara kota menjauh | kota tenggelam ke gelap
+148.70 - 161.00 | ruang angkasa lembut [ada] | foto dan pesan berputar pelan
+150.90 - 153.40 | butiran bintang (*152.40) | sosok dari bintang terbentuk
+155.60 - 157.70 | gemetar halus | jari gemetar di atas tombol hapus
+157.50 - 158.30 | embusan napas | jari menjauh
+159.20 - 161.05 | kilau tersedot [ada] | galaksi masuk ke HP
+159.75 - 160.58 | gerak kain | HP dipeluk ke dada
+160.60 dan 160.87 | detak hati (*) [ada] | hati berdenyut dua kali
+
+--- 12. LAMPU DEPAN (161.9-180.0) ---
+161.90 - 162.75 | lingkaran membuka | cahaya terbuka dari hati
+162.20 - 168.20 | suara mundur [ada] | hujan, air mata, dan cahaya berjalan mundur
+168.50 | mundur berhenti (*) | kembali ke detik terakhir telepon
+169.10 - 170.50 | kilau melesat (*169.20) | kalimat jadi komet cahaya
+170.30 - 170.75 | whoosh lewat kaca | keluar lewat jendela
+170.40 - 171.70 | angin, hujan kota [ada] | terbang di atas kota
+171.00 - 172.50 | awan, angin | menembus awan
+171.75 - 172.60 | kereta jauh, sungai | kereta di jembatan, sungai, sawah
+171.75 - 173.30 | kepak burung | burung terbang bersama kamera
+172.60 - 174.00 | awan, angin mereda | awan kedua
+174.30 | kilau lembut (*) | komet sampai di lampu teras
+173.50 - 180.00 | jangkrik malam | desa malam, rumah kecil
+174.30 - 180.00 | dengung lampu teras [ada, mulai 170.80] | lampu teras menyala
+174.50 - 179.00 | kepak ngengat halus | ngengat mengitari lampu
+176.60 - 180.00 | dengung hangat naik [ada] | cahaya lampu memenuhi layar, sambung ke Bab 2

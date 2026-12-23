@@ -1,0 +1,7 @@
+node_modules/
+referensi/
+*.wav
+Backsound*.mp3
+animasi/source/potongan/
+animasi/source/uji/
+*.mkv

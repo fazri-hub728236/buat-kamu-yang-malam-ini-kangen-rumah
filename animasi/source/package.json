@@ -1,0 +1,18 @@
+{
+  "name": "buat-kamu-yang-malam-ini-kangen-rumah",
+  "version": "1.0.0",
+  "description": "Animasi \"Buat Kamu yang Malam Ini Kangen Rumah\" untuk channel Peluk Pelan",
+  "main": "render.js",
+  "scripts": {
+    "render": "node potong.js 0 5400 7",
+    "gabung": "bash gabung.sh"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "UNLICENSED",
+  "type": "commonjs",
+  "dependencies": {
+    "@napi-rs/canvas": "^1.2.1"
+  },
+  "private": true
+}

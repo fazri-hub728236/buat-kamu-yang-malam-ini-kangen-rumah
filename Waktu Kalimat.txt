@@ -1,0 +1,130 @@
+    6.7 -   10.2 | pembuka | Kapan terakhir kali... ada yang manggil kamu pulang?
+   12.7 -   21.4 | pembuka | Waktu kecil, setiap menjelang magrib, selalu ada yang berdiri di depan rumah. Manggil namamu. Kencang sekali.
+   22.5 -   25.0 | pembuka | "Pulang! Sudah malam!"
+   27.0 -   33.2 | pembuka | Dan kamu kesal. Kamu masih mau main. Kamu jawab, "Sebentar lagi!"
+   36.7 -   40.0 | pembuka | Sekarang sudah malam. Kamu masih di luar.
+   40.4 -   42.0 | pembuka | Dan nggak ada yang manggil.
+   44.3 -   49.7 | pembuka | Kalau malam ini kamu kangen suara itu... sini. Duduk dulu.
+   50.4 -   53.3 | pembuka | Aku temani kamu, ya. Sampai pagi.
+   60.0 -   61.1 | bab 1 | Jam tujuh malam.
+   61.8 -   64.6 | bab 1 | HP-mu bunyi. Dari rumah.
+   65.3 -   78.0 | bab 1 | Kamu nggak langsung angkat. Kamu usap muka dulu. Kamu coba suaramu pelan-pelan. "Halo. Halo." Sampai kedengarannya seperti orang yang baik-baik aja.
+   79.3 -   80.2 | bab 1 | "Sudah makan?"
+   81.0 -   81.5 | bab 1 | "Sudah."
+   81.5 -   83.1 | bab 1 | "Makan apa?"
+   84.0 -   86.5 | bab 1 | Kamu lihat mejamu. Kosong.
+   87.5 -   88.0 | bab 1 | "Ayam."
+   89.2 -   96.9 | bab 1 | "Syukurlah. Tadi di sini masak kesukaanmu. Kebanyakan. Lupa... kamu nggak di rumah."
+   98.9 -  103.0 | bab 1 | Kamu ketawa. Kamu bilang, "Habiskan aja."
+  104.5 -  109.0 | bab 1 | Padahal kamu ingin sekali bilang, "Sisakan buat aku."
+  110.4 -  114.9 | bab 1 | "Ya sudah. Istirahat, ya. Jangan tidur malam-malam."
+  115.0 -  115.8 | bab 1 | "Iya."
+  117.1 -  118.0 | bab 1 | Teleponnya mati.
+  118.6 -  129.2 | bab 1 | Tapi HP itu masih kamu tempelkan di telinga. Lama sekali. Dan pelan-pelan, ke telepon yang sudah nggak ada siapa-siapa... kamu bilang,
+  130.2 -  131.8 | bab 1 | "Aku belum makan."
+  133.0 -  138.0 | bab 1 | Aku tahu kenapa kamu bohong. Kamu nggak mau mereka ikut susah tidur.
+  138.6 -  147.5 | bab 1 | Tapi malam ini, ada satu orang yang tahu kamu belum makan. Kamu sendiri. Jadi tolong, jangan ikut pura-pura nggak tahu.
+  148.6 -  157.4 | bab 1 | Dan kalau nomor dari rumah itu sekarang sudah nggak akan pernah menelepon lagi... tapi sampai hari ini belum berani kamu hapus...
+  158.3 -  160.9 | bab 1 | Nggak apa-apa. Simpan aja.
+  161.9 -  168.3 | bab 1 | Oh iya. Tadi, sebelum teleponnya ditutup, ada satu kalimat yang hampir nggak kamu dengar.
+  169.2 -  171.2 | bab 1 | "Lampu depan masih kita nyalakan, ya."
+  172.1 -  174.5 | bab 1 | Kamu nggak sempat tanya... buat siapa.
+  180.0 -  181.2 | bab 2 | Jam sembilan malam.
+  181.9 -  185.7 | bab 2 | Perutmu bunyi. Dari tadi kamu tahan.
+  186.4 -  197.8 | bab 2 | Kamu buka lemari. Ada sisa nasi, dan satu telur. Tiba-tiba kamu ingin sekali masak yang rasanya seperti di rumah.
+  198.8 -  205.1 | bab 2 | Kamu kirim pesan. "Telur yang biasa itu, bumbunya apa aja? Buat besok."
+  205.1 -  210.1 | bab 2 | "Bawang, cabai, sama kecap. Garamnya jangan lupa."
+  210.9 -  212.3 | bab 2 | "Garamnya seberapa?"
+  212.3 -  214.0 | bab 2 | "Secukupnya."
+  214.5 -  219.6 | bab 2 | Kamu masak. Kamu cicipi. Ada yang kurang.
+  220.4 -  225.6 | bab 2 | Kamu tambah garam. Kamu cicipi lagi. Masih kurang.
+  226.6 -  234.1 | bab 2 | Kamu tambah terus, sampai keasinan. Dan rasanya tetap bukan rumah.
+  236.6 -  240.6 | bab 2 | Akhirnya kamu makan juga. Sendirian.
+  241.3 -  249.9 | bab 2 | Lalu kamu ingat. Dulu, di meja makan, kalau lauknya tinggal satu... selalu ada yang memindahkannya ke piringmu.
+  250.8 -  253.3 | bab 2 | "Buat kamu aja. Aku sudah kenyang."
+  254.4 -  257.8 | bab 2 | Dan kamu percaya. Kamu habiskan semuanya.
+  258.6 -  263.6 | bab 2 | Malam ini, dengan satu telur di piringmu, kamu baru mengerti.
+  264.4 -  267.1 | bab 2 | Waktu itu... dia belum kenyang.
+  267.9 -  277.0 | bab 2 | Aku tahu, sekarang kamu ingin minta maaf. Nggak usah. Dia nggak pernah menyesal. Dia cuma senang lihat kamu makan.
+  277.7 -  281.6 | bab 2 | Jadi malam ini, habiskan, ya. Walaupun keasinan.
+  282.5 -  291.6 | bab 2 | Dan kalau orang yang hafal resep itu sekarang sudah nggak bisa kamu tanya lagi... tapi kamu masih terus coba masak, sampai rasanya mirip...
+  292.3 -  294.9 | bab 2 | Nggak apa-apa. Besok coba lagi.
+  296.3 -  297.3 | bab 2 | HP-mu bunyi.
+  298.0 -  299.8 | bab 2 | "Sudah dicoba? Enak?"
+  300.6 -  301.6 | bab 2 | Kamu lihat piringmu.
+  302.3 -  304.9 | bab 2 | "Enak. Persis seperti di rumah."
+  310.0 -  311.5 | bab 3 | Jam sebelas malam.
+  312.0 -  318.1 | bab 3 | Badanmu panas. Kamu tarik selimut sampai ke leher, tapi tetap menggigil.
+  319.3 -  333.1 | bab 3 | Waktu kecil, kalau kamu demam, ada tangan yang bolak-balik menempel di keningmu. Semalaman. Kamu kira semua orang sudah tidur. Padahal ada satu yang nggak tidur sama sekali.
+  334.1 -  337.6 | bab 3 | Malam ini, kamu taruh tanganmu sendiri di kening.
+  338.4 -  342.6 | bab 3 | Nggak terasa apa-apa. Tanganmu sama panasnya.
+  343.3 -  347.8 | bab 3 | Kamu ambil HP. Kamu ketik, "Aku sakit."
+  348.9 -  357.8 | bab 3 | Kamu lihat lama sekali. Lalu kamu hapus lagi, pelan-pelan. Kamu ganti jadi, "Lagi apa?"
+  358.8 -  359.9 | bab 3 | Langsung dibalas.
+  360.2 -  362.6 | bab 3 | "Belum tidur. Kamu kenapa?"
+  363.9 -  365.7 | bab 3 | "Nggak apa-apa. Iseng aja."
+  366.7 -  368.3 | bab 3 | "Kalau sakit, bilang, ya."
+  369.4 -  376.9 | bab 3 | Kamu baca kalimat itu berkali-kali, sampai hurufnya kabur. Lalu kamu balas... "Iya."
+  378.0 -  381.7 | bab 3 | Dengar aku, ya. Kamu nggak merepotkan siapa-siapa.
+  382.7 -  395.8 | bab 3 | Kalau malam ini kamu sakit, ketuk pintu sebelah. Atau kirim pesan ke satu teman. Bilang aja, "Aku sakit. Temani aku, ya." Kamu nggak harus sembuh sendirian.
+  397.0 -  407.0 | bab 3 | Sekarang, taruh lagi tanganmu di kening. Biarkan di situ sebentar. Supaya badanmu tahu, malam ini ada yang jaga.
+  407.8 -  411.6 | bab 3 | Oh iya. Ada satu hal yang tadi nggak kamu sadari.
+  412.3 -  418.2 | bab 3 | Itu sudah jam sebelas malam. Dan pesanmu dibalas... nggak sampai satu menit.
+  423.3 -  424.4 | bab 4 | Jam satu malam.
+  426.1 -  438.2 | bab 4 | Kamu nggak bisa tidur. Kamu buka galeri, dan kamu temukan satu video lama. Cuma dua belas detik. Meja makan di rumah, waktu kamu terakhir pulang.
+  439.2 -  442.3 | bab 4 | "Sudah, jangan direkam terus. Sini, makan."
+  443.5 -  447.0 | bab 4 | Kamu putar lagi. Lalu sekali lagi.
+  448.1 -  456.3 | bab 4 | Dan baru di putaran ketiga, kamu lihat sesuatu. Rambutnya. Sejak kapan jadi seputih itu?
+  457.9 -  470.1 | bab 4 | Kamu buka foto yang mereka kirim minggu lalu. Kamu besarkan. Pipinya lebih tirus. Punggungnya lebih bungkuk. Dan di sebelahnya, ada satu kursi yang kosong.
+  471.3 -  476.1 | bab 4 | Nggak ada yang cerita. Mereka cuma bilang, "Di sini baik-baik aja."
+  477.7 -  479.8 | bab 4 | Lalu kamu mulai menghitung.
+  480.7 -  487.4 | bab 4 | Kamu pulang setahun sekali. Lima hari. Kalau mereka masih ada sepuluh tahun lagi...
+  489.0 -  493.1 | bab 4 | Itu bukan sepuluh tahun. Itu lima puluh hari.
+  494.7 -  499.9 | bab 4 | Aku nggak bilang ini supaya kamu takut. Aku tahu kamu pergi bukan karena nggak sayang.
+  500.5 -  510.5 | bab 4 | Tapi besok, kalau mereka menelepon, jangan buru-buru ditutup, ya. Tambah lima menit aja. Tanya, hari ini mereka masak apa.
+  512.1 -  523.3 | bab 4 | Dan kalau di video itu ada suara yang sekarang sudah nggak bisa kamu dengar di mana pun lagi... dan kamu memutarnya cuma supaya dia manggil namamu sekali lagi...
+  524.8 -  527.9 | bab 4 | Putar aja. Sebanyak yang kamu mau.
+  530.0 -  532.5 | bab 4 | Akhirnya matamu terpejam juga.
+  533.5 -  540.8 | bab 4 | Dan kamu nggak tahu, malam itu, jauh di rumah... ada satu pintu yang dibuka pelan-pelan.
+  541.6 -  542.8 | bab 4 | Pintu kamarmu.
+  550.0 -  553.7 | bab 5 | Jam tiga pagi. Di rumahmu.
+  555.1 -  565.8 | bab 5 | Ada yang masuk ke kamarmu. Pelan-pelan, seperti takut membangunkan kamu. Padahal kasurnya kosong.
+  567.5 -  578.5 | bab 5 | Dia rapikan sprei yang nggak pernah kusut. Dia ambil satu bajumu yang tertinggal. Lalu dia lipat lagi, baju yang sudah terlipat.
+  580.0 -  587.1 | bab 5 | Dia duduk di pinggir kasurmu. HP-nya masih terbuka di pesanmu. "Lagi apa?"
+  588.5 -  594.0 | bab 5 | Dia tahu. Kamu nggak pernah tanya begitu, kalau nggak ada apa-apa.
+  595.0 -  598.1 | bab 5 | Dia ketik, "Kamu sakit, ya?"
+  599.3 -  609.1 | bab 5 | Dia lihat lama sekali. Lalu dia hapus lagi, pelan-pelan. Takut kamu jadi kepikiran.
+  610.0 -  623.0 | bab 5 | Dia juga tahu, tadi malam kamu belum makan. Dia hafal suaramu waktu bohong. Dia sudah mendengar suara itu sejak kamu baru belajar bicara.
+  624.0 -  629.4 | bab 5 | Dan masakan yang kebanyakan itu... mereka nggak lupa kamu nggak di rumah.
+  630.5 -  635.8 | bab 5 | Mereka cuma belum bisa masak, tanpa menghitung kamu.
+  636.9 -  643.3 | bab 5 | Sebelum tidur, dia ke depan sebentar. Lampu teras masih menyala.
+  644.4 -  650.2 | bab 5 | Pernah ada tetangga yang tanya. "Kenapa nggak dimatikan? Kan semua sudah di dalam."
+  651.4 -  652.6 | bab 5 | Dia cuma senyum.
+  653.7 -  654.9 | bab 5 | "Belum semua."
+  656.3 -  666.0 | bab 5 | Dan kalau di rumahmu, sudah nggak ada lagi yang menyalakan lampu itu... tunggu sebentar, ya. Kita belum sampai pagi.
+  670.0 -  670.9 | bab 6 | Jam lima pagi.
+  671.8 -  675.9 | bab 6 | Langit mulai biru. Panasmu sudah turun.
+  676.8 -  682.1 | bab 6 | Kamu ambil HP. Dan kali ini, kamu nggak hapus apa-apa.
+  683.1 -  691.1 | bab 6 | "Aku semalam belum makan. Aku sakit. Aku bohong." "Aku kangen."
+  692.3 -  694.2 | bab 6 | Langsung dibalas.
+  695.2 -  697.5 | bab 6 | "Iya. Kami tahu."
+  698.2 -  703.3 | bab 6 | "Kalau capek, pulang aja. Lampunya masih nyala."
+  705.3 -  712.2 | bab 6 | Dan akhirnya, kamu menangis juga. Nggak apa-apa. Sudah terlalu lama kamu tahan.
+  714.1 -  718.1 | bab 6 | Lalu buat kamu, yang pesannya nggak akan pernah dibalas lagi.
+  719.1 -  731.3 | bab 6 | Tulis aja. Semuanya. Yang belum sempat, yang kamu sesali, yang kamu rindukan. Nggak semua pesan butuh balasan supaya sampai.
+  732.7 -  738.3 | bab 6 | Setelah itu, berdiri sebentar. Nyalakan lampu di kamarmu.
+  739.3 -  744.8 | bab 6 | Dulu, ada seseorang yang menyalakan lampu supaya kamu tahu jalan pulang.
+  746.1 -  748.9 | bab 6 | Sekarang, dia titipkan lampu itu ke kamu.
+  753.3 -  758.3 | penutup | Tadi aku tanya. Kapan terakhir kali, ada yang manggil kamu pulang?
+  759.6 -  765.5 | penutup | Aku rasa, mereka nggak pernah berhenti manggil. Cuma kalimatnya yang berubah.
+  766.3 -  767.1 | penutup | "Sudah makan?"
+  768.2 -  769.4 | penutup | "Jangan tidur malam-malam."
+  770.4 -  771.7 | penutup | "Kalau sakit, bilang, ya."
+  772.9 -  777.3 | penutup | Artinya masih sama. Pulang. Sudah malam.
+  778.4 -  783.7 | penutup | Kamu nggak harus pulang hari ini. Aku tahu, ada yang masih kamu perjuangkan di sana.
+  784.4 -  790.8 | penutup | Tapi kalau masih ada yang bisa kamu telepon, telepon hari ini. Nggak usah tunggu ada kabar baik.
+  791.6 -  800.9 | penutup | Dan kalau sudah nggak ada... tulis di sini. Satu kalimat, yang belum sempat kamu bilang ke mereka. Biar kami yang baca.
+  803.2 -  806.7 | penutup | Sekarang, peluk dirimu. Pelan-pelan aja.
+  807.5 -  814.0 | penutup | Kamu sudah melewati satu malam lagi. Sendirian, tapi nggak pernah benar-benar sendiri.
+  815.0 -  819.9 | penutup | Dan nanti malam, sebelum tidur... nyalakan satu lampu.
+  820.8 -  821.4 | penutup | Buat kamu.

@@ -60,4 +60,4 @@ const depanK=(C,x,y)=>({x:CX+x,y:CY+y});
 function kotaT(o,t){const C=kamK(t);o.save();I.gulir(o,C.roll);K.kota(o,C,t+10,{cermin:.6,kereta:1,t0:168,amb:()=>.12});o.restore();I.hujan(o,t,.7,{k:1.5});awanLewat(o,t,171.0,172.5,1871);komet(o,t,u=>({x:CX+210*Math.sin(u*9+1),y:CY+40+90*Math.cos(u*7)}),1.2+(t-170.4),sj(t,170.4,170.8));akhiri(o,t,{b:.5,v:.55})}
 function bentangT(o,t){const v=jalur(t,BT),C=goyang(lihat(v.slice(0,3),v.slice(3,6),v[6]),t,1.5);o.save();I.gulir(o,.06*Math.sin((t-171)*2));bentang(o,C,t);o.restore();awanLewat(o,t,171.0,172.5,1871);awanLewat(o,t,172.6,174.0,1881,[130,100,180]);komet(o,t,u=>({x:CX+210*Math.sin(u*9+1),y:CY+40+90*Math.cos(u*7)}),1.2+(t-170.4),1);akhiri(o,t,{b:.5,v:.5})}
 function rumahT(o,t){rumahAkhir(o,t);awanLewat(o,t,172.6,174.0,1881,[130,100,180]);bokeh(o,t,10,[[255,190,120],[150,150,255]],.5*(1-sj(t,176,178)),15,12);I.debu(o,t,40,[255,226,170],.5);akhiri(o,t,{b:.46,v:.52*(1-sj(t,176.5,179.6))})}
-module.exports={frame,mdr};
+module.exports={frame,mdr,komet,bentang,awanLewat,garis,lampuDekat,sungai,LX,LY,LZ};

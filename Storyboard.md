@@ -1,6 +1,6 @@
 # Storyboard: Buat Kamu yang Malam Ini Kangen Rumah
 
-Bagian 1: **0.0-180.0 s** (Pembuka + Bab 1). 1920x1080, 30 fps, 5400 frame.
+Bagian 1: **0.0-180.0 s** (Pembuka + Bab 1), 5400 frame. Bagian 2: **180.0-423.33 s** (Bab 2 + Bab 3), 7300 frame. 1920x1080, 30 fps.
 Semua waktu dalam detik dan mengikuti `Audio Final.wav`.
 
 ## Aturan dunia
@@ -92,12 +92,96 @@ Semua waktu dalam detik dan mengikuti `Audio Final.wav`.
 - **Tahan**: "buat siapa" (174). Kamera mendekat pelan ke lampu teras.
 - **Transisi ke Bab 2**: cahaya lampu memenuhi layar pelan-pelan (176.6-180).
 
+# Bagian 2: Bab 2 "21.00" dan Bab 3 "23.00" (180.0-423.33 s)
+
+Frame 5400-12699. Semua set, tokoh, jam, kucing, HP, keluarga, dan lampu teras sama dengan Bagian 1.
+Set baru: dapur kos bersama, dunia di dalam wajan, ranjang sakit dari atas, kos-kosan terbelah, rumah keluarga terbelah.
+
+**Aturan tambahan**
+- Yang merawat selalu siluet hangat, dari belakang, atau hanya tangan dan bayangan. Saat semua orang tidur, tiga anggota keluarga terlihat tidur, jadi yang terjaga bisa siapa saja.
+- Tulisan di HP persis kata-kata di `Naskah.txt`. Nama kontak hanya "Rumah".
+- Efek suara menentukan waktunya. Aksi jatuh paling jauh 2 frame dari `Daftar Efek Suara.txt`.
+
+## BAB 2: 21.00
+
+### 13. Dapur kecil, 21.00 (180.0-198.8)
+- **Lapisan**: hujan dan kota di jendela; rak cangkir tetangga; panci bergoyang; tokoh; kucing; meja, uap, dan bawang gantung dekat lensa; debu di cahaya bohlam.
+- **Kamera**: mundur dari bohlam dan jam, turun ke perut, lalu dari dalam lemari gelap memandang keluar.
+- **Aksi**: perut berbunyi 182.9 (gelombang lucu di badan, kucing menoleh); lemari terbuka 186.98; nasi dan telur diterangi seperti harta.
+- **Efek besar**: kulit telur memantulkan ruang makan keluarga (196-198.8).
+- **Transisi**: cahaya lampu teras mengecil menjadi bohlam (awal); bentuk telur menjadi gelembung pesan (akhir).
+
+### 14. Tanya bumbu (198.8-214.2)
+- **Aksi**: mengetik 200.0-204.8, balasan 205.0, mengetik 210.6, "Secukupnya." 212.2.
+- **Efek besar**: huruf terbang menembus hujan dan kota ke HP di rumah; bawang, cabai, kecap, garam menjadi gambar cahaya yang mengitari tokoh; satu kata menerangi seluruh dapur.
+- **Transisi**: tangan di rumah menutup menjadi gelembung balasan di dapur (205.0); percikan kata "Secukupnya" jatuh ke kompor dan membuka api pertama (214.2).
+
+### 15. Memasak (214.2-235.5)
+- **Aksi**: kompor 214.2, telur 214.9, aduk 216.1, garam 220.9 / 227.0 / 227.7 / 228.4, desis berhenti 233.5.
+- **Kamera**: mengorbit wajan dari dekat, masuk ke dalam wajan.
+- **Efek besar**: telur pecah gerak lambat; garam menjadi salju di atas rumah keluarga kecil di dalam wajan; rumah dari uap runtuh dan warna mendingin.
+- **Transisi**: uap dingin menjadi piring putih yang turun ke meja.
+
+### 16. Makan sendirian (235.5-240.4)
+- **Aksi**: piring 235.9, sendok 237.4 / 238.6 / 239.9.
+- **Efek besar**: kamera mundur keluar jendela; ratusan jendela lain berisi keluarga yang makan bersama.
+- **Transisi**: kamera kembali masuk ke sendok, pantulannya sudah meja makan lama.
+
+### 17. Lauk terakhir (240.4-257.2)
+- **Lapisan**: lampu teras di jendela; keluarga; uap; meja penuh; siluet dari belakang; kursi dekat lensa; debu emas.
+- **Aksi**: lauk terakhir mendarat di piring anak tepat 249.38, meninggalkan jejak emas.
+- **Transisi**: gerakan sendok yang sama membawa kita kembali ke kamar.
+
+### 18. Dia belum kenyang (257.2-277.0)
+- **Aksi**: sudut dan gerak yang sama, tapi sendirian; detak jantung 264.16; semua diam.
+- **Kamera**: kenangan diputar dari sisi meja yang lain: piring siluet itu kosong.
+- **Efek besar**: dada siluet menyala saat melihat anak itu makan (275-277), cahayanya menyeberang waktu ke dada tokoh.
+
+### 19. Resep yang tidak bisa ditanya lagi (277.0-296.0)
+- **Aksi**: makan sambil menangis dan tersenyum; resep tulisan tangan; memasak di banyak malam pada satu korsel yang berputar.
+- **Efek besar**: uap membentuk orang tersayang dari cahaya (292.0), mencicipi, mengangguk, memudar.
+
+### 20. "Enak." (296.0-310.0)
+- **Aksi**: HP bergetar 296.0 (butiran garam menari), pesan 297.8, balasan 301.8-304.6.
+- **Kamera**: mengikuti pesan pulang ke tangan yang memegang HP, lampu teras di belakangnya.
+- **Transisi**: lampu teras pecah menjadi angka merah 23.00 (307.6-310.0).
+
+## BAB 3: 23.00
+
+### 21. Demam (310.0-318.2)
+- **Lapisan**: kota berhujan; tirai; bayangan hujan merayap seperti air; ranjang dari atas; kucing; napas; benda melayang pelan.
+- **Aksi**: selimut ditarik 314.44, menggigil. Kamar melengkung dan bernapas pelan.
+
+### 22. Ada yang tidak tidur (318.2-333.1)
+- **Aksi**: langkah 321.5-326.5 (satu per detik), tangan di kening 323.72.
+- **Efek besar**: selimut menjadi bukit, lalu kamar masa kecil; semalam penuh dalam satu tarikan: bulan menyeberang, lilin habis, siluet datang lagi dan lagi sebagai jejak cahaya; rumah terbelah, semua tidur, satu lampu menyala.
+
+### 23. Tangan sendiri (333.1-343.3)
+- **Aksi**: tangan di kening 337.42; tangan emas muncul sebentar di atasnya, lalu hilang; keduanya sama-sama merah demam.
+
+### 24. "Aku sakit." (343.3-358.4)
+- **Aksi**: mengetik 346.12, dihapus 352.26-354.42 (10 ketukan, 10 huruf), mengetik "Lagi apa?" 356.2.
+- **Efek besar**: huruf berdiri seperti rumah kecil berjendela, padam dan jatuh satu per satu.
+
+### 25. "Iya." (358.4-377.8)
+- **Aksi**: dibalas 358.4, pesan 360.0, mengetik 363.4, pesan 366.3, "Iya." 375.6.
+- **Efek besar**: gelembung "Kalau sakit, bilang, ya." menjadi selimut cahaya; huruf, air mata, dan hujan menjadi tetes yang sama.
+
+### 26. Pintu sebelah (377.8-397.0)
+- **Aksi**: tiga ketukan 384.90 / 385.17 / 385.46, pintu terbuka 386.5, pesan ke teman 389.0.
+- **Efek besar**: kos-kosan terbelah seperti rumah boneka, tiap kamar punya cerita; benang cahaya menyambung kamar-kamar.
+
+### 27. Ada yang jaga (397.0-407.4)
+- **Aksi**: tangan di kening 398.32, penjaga cahaya 404.6, detak jantung 405.6. Kamar berhenti melengkung.
+
+### 28. Nggak sampai satu menit (407.4-423.33)
+- **Aksi**: pesan diputar ulang di udara 407.4; jam membesar 412.3; kamera menyusuri benang cahaya balasan ke rumah yang gelap; satu tangan masih memegang HP, menunggu.
+- **Transisi**: cahaya HP memenuhi layar (420.93-423.33), bingkai bersih untuk 01.00.
+
 ## Garis besar bagian berikutnya
 
 | Bagian | Waktu | Jam | Isi | Yang harus tetap nyambung |
 |---|---|---|---|---|
-| Bab 2 | 180-305 | 21.00 | Lapar. Nasi sisa dan satu telur, tanya resep lewat pesan, keasinan. Ingat lauk terakhir yang selalu dipindah ke piringnya. | Piring kosong di meja kamar, meja makan dan kursi kosong di rumah |
-| Bab 3 | 310-418 | 23.00 | Demam. Tangan sendiri di dahi. Mengetik "Aku sakit", dihapus, jadi "Lagi apa?". Dibalas dalam semenit. | HP yang sama, siluet pemanggil masih terjaga |
 | Bab 4 | 423-543 | 01.00 | Video lama 12 detik dari meja makan. Rambut yang memutih, kursi kosong, hitungan hari. Tertidur. Sebuah pintu terbuka di rumah. | Keluarga yang sama seperti adegan 7 |
 | Bab 5 | 550-666 | 03.00 | Di rumah. Seseorang merapikan kasur kosong dan melipat baju. Dia tahu kamu bohong. Rahasia lampu teras dibuka di sini. | Lampu, pagar, dan pintu yang sama seperti adegan 2 dan 12 |
 | Bab 6 | 670-749 | 05.00 | Langit mulai biru, demam turun. Jujur lewat pesan. Menangis. Buat yang pesannya tidak akan dibalas: nyalakan lampu di kamar sendiri. | Kontak bernama hati dari adegan 11 |

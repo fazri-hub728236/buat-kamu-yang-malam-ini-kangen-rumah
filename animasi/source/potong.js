@@ -5,7 +5,7 @@ const dep=(f,S=new Set())=>{if(S.has(f))return S;S.add(f);for(const m of fs.read
 const sidik={};const hash=n=>sidik[n]||(sidik[n]=(()=>{const h=crypto.createHash('sha1');for(const f of [...dep(`adegan${n}.js`)].sort())h.update(f+fs.readFileSync(path.join(__dirname,f)));return h.digest('hex').slice(0,12)})());
 const adeganDi=(f0,f1)=>SC.filter((s,i)=>{const s0=i?Math.round(SC[i-1][1]*30):0,s1=Math.round(s[1]*30);return s0<f1&&s1>f0}).map(s=>s[0]);
 const MF=path.join(D,'daftar.json'),M=fs.existsSync(MF)?JSON.parse(fs.readFileSync(MF)):{},Q=[];
-for(let f=Math.floor(+a/N)*N;f<+b;f+=N){const e=Math.min(5400,f+N),k=String(f).padStart(5,'0'),h=adeganDi(f,e).map(hash).join('-'),o=path.join(D,k+'.mp4');if(M[k]===h&&fs.existsSync(o))continue;Q.push({f,e,k,h,o})}
+for(let f=Math.floor(+a/N)*N;f<+b;f+=N){const e=Math.min(Math.round(SC[SC.length-1][1]*30),+b,f+N),k=String(f).padStart(5,'0'),h=adeganDi(f,e).map(hash).join('-'),o=path.join(D,k+'.mp4');if(M[k]===h&&fs.existsSync(o))continue;Q.push({f,e,k,h,o})}
 // code changed: compare pixel fingerprints first, so a segment whose picture is the same is never rendered again
 const SF=path.join(D,'sidik.txt'),P={};if(fs.existsSync(SF))for(const l of fs.readFileSync(SF,'utf8').split('\n'))if(l.trim()){const[k,v]=JSON.parse(l);P[k]=v}
 const simpan=()=>{fs.writeFileSync(MF,JSON.stringify(M));fs.writeFileSync(SF,Object.keys(P).sort().map(k=>JSON.stringify([k,P[k]])).join('\n')+'\n')};

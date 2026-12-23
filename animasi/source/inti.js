@@ -32,7 +32,7 @@ const pose=o=>{const P={hip:o.hip||[0,-.8],neck:o.neck||[0,-1.455],head:o.head||
   P.rl=o.rl||lutut(P.hip,o.rf||[.05,-.02],o.rk??-1);P.ll=o.ll||lutut(P.hip,o.lf_||[-.05,-.02],o.lk??1);return P};
 const hc=kan();
 // posed main character with light from any side. rims: [dx,dy,colour,amount,radius] in metres from the feet
-function tokoh(g,C,X,Y,Z,P,t,o={}){const p=pr(C,X,Y,Z);if(p.D<.35)return p;const S=p.s*(o.sc||1),bx=Math.max(0,Math.floor(p.x-1.15*S)),by=Math.max(0,Math.floor(p.y-2.25*S)),ex=Math.min(W,Math.ceil(p.x+1.15*S)),ey=Math.min(H,Math.ceil(p.y+.35*S)),w=ex-bx,h_=ey-by;if(w<2||h_<2)return p;
+function tokoh(g,C,X,Y,Z,P,t,o={}){const p=pr(C,X,Y,Z);if(p.D<.35)return p;const S=p.s*(o.sc||1),K_=o.kotak||[1.15,2.25,1.15,.35],bx=Math.max(0,Math.floor(p.x-K_[0]*S)),by=Math.max(0,Math.floor(p.y-K_[1]*S)),ex=Math.min(W,Math.ceil(p.x+K_[2]*S)),ey=Math.min(H,Math.ceil(p.y+K_[3]*S)),w=ex-bx,h_=ey-by;if(w<2||h_<2)return p;
   const h=hc.g;h.setTransform(1,0,0,1,0,0);h.globalCompositeOperation='source-over';h.globalAlpha=1;h.clearRect(bx,by,w,h_);h.save();h.beginPath();h.rect(bx,by,w,h_);h.clip();h.save();h.translate(p.x,p.y);h.scale(S*(o.sx||1),S*(o.sy||1));if(o.rot)h.rotate(o.rot);me6(h,P,t,{dim:0,...o});if(o.lagi)o.lagi(h);h.restore();
   h.globalCompositeOperation='source-atop';if(o.shade){h.fillStyle=rgb(o.shade[0],o.shade[1]);h.fillRect(bx,by,w,h_)}
   for(const r of o.rims||[]){if(r[3]<=0)continue;const x=p.x+r[0]*S,y=p.y+r[1]*S,q=h.createRadialGradient(x,y,0,x,y,r[4]*S);q.addColorStop(0,rgb(r[2],r[3]));q.addColorStop(.45,rgb(r[2],r[3]*.45));q.addColorStop(1,rgb(r[2],0));h.fillStyle=q;h.fillRect(bx,by,w,h_)}h.restore();

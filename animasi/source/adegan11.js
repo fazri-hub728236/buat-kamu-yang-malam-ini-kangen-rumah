@@ -53,4 +53,4 @@ function frame(t,o){const C=kamera(t),masuk=sj(t,148.7,149.9),pul=lin(t,TUTUP,HA
   bokeh(o,t,12,[[255,190,130],[150,150,255],[255,140,180]],.6*masuk,13,12,24,86);I.debu(o,t,40,[255,226,180],.5);
   // the heart opens the way back into the past
   akhiri(o,t,{b:.5,v:.55,vc:[6,5,30]})}
-module.exports={frame,kamera};
+module.exports={frame,kamera,langit11};

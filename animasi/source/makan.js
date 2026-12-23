@@ -70,4 +70,4 @@ function dua(o,C,t,q={}){const bk=q.buka??1,wm=q.warm??.12,tw=q.tw??t;
 }}
 // a voice travelling as light between the two phones; arah 1 = home to room
 function suara(g,C,t,a,b,arah=1,A=[2.77,1.6,-.72],B=[-1.18,1.4,1.3]){for(let i=0;i<26;i++){const t0=a+(b-a)*i/26,u=(t-t0)/1.05;if(u<=0||u>=1)continue;const k=arah>0?u:1-u,e=sm(k),x=lerp(A[0],B[0],e),y=lerp(A[1],B[1],e)+.55*Math.sin(Math.PI*e)+.06*Math.sin(i*2.1+t*5),z=lerp(A[2],B[2],e),p=pr(C,x,y,z);if(p.D<.4)continue;const q=Math.sin(Math.PI*u);glow(g,p.x,p.y,p.s*.11,arah>0?[255,206,130]:[190,205,255],.6*q);disc(g,rgb([255,250,230],q),p.x,p.y,p.s*.012)}}
-module.exports={ruangMakan,keluarga,hidangan,mejaPanjang,pemanggil,dua,suara,batas,XB,ZB,CE,KURSI,Y,LAUK,DUDUKI};
+module.exports={lauk,piringKosong,ruangMakan,keluarga,hidangan,mejaPanjang,pemanggil,dua,suara,batas,XB,ZB,CE,KURSI,Y,LAUK,DUDUKI};

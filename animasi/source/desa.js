@@ -43,7 +43,7 @@ function desa(g,C,t,o={}){const mlm=o.mlm||0,h=mlm>0?mixHari(HARI.senja,HARI.mal
   for(const[x,z,k,n]of[[-7,24,5.6,'p1'],[-16.5,21,6.4,'p2'],[10.8,17,6.2,'p3'],[23,24,6.8,'p1'],[13.4,26,5.4,'p2'],[-30,30,6.6,'p3'],[-2.6,30,5.2,'p1']])add(z,()=>lipatK(g,C,x,z,lip(n),g=>kelapa(g,C,x,z,k,t,rgb(D.mh('#6a4048','#2c2a60',mlm)),h.lf),x>0?1:-1));
   for(const[x,z,k,n]of[[-5.6,14.5,4.6,'q1'],[13.2,13.4,5.0,'q2']])add(z,()=>lipatK(g,C,x,z,lip(n),g=>pohon(g,C,x,z,k,t,rgb(D.mh('#9c7440','#34386e',mlm)),rgb(D.mh('#d09a4e','#454a8a',mlm)),rgb(D.mh('#5d3a44','#25244e',mlm))),1));
   // family house
-  add(RZ,()=>lipatK(g,C,RX,RZ-1.2,lip('rumah'),g=>{asap(g,C,RX+1.7,4.4,RZ+1.6,t,11,.32*(1-mlm*.5));rumah(g,C,RX,RZ,t,{pal,lit:.8,door:o.pintu??1,isi:g=>{const a=pr(C,RX,1.05,RZ+1);glow(g,a.x,a.y,a.s*2.2,[255,206,130],.5)}});lampuTeras(g,C,t,o.nyala??1)},1));
+  add(RZ,()=>lipatK(g,C,RX,RZ-1.2,lip('rumah'),g=>{asap(g,C,RX+1.7,4.4,RZ+1.6,t,11,.32*(1-mlm*.5));rumah(g,C,RX,RZ,t,{pal,lit:o.lit??.8,door:o.pintu??1,isi:g=>{if(o.lit<.3)return;const a=pr(C,RX,1.05,RZ+1);glow(g,a.x,a.y,a.s*2.2,[255,206,130],.5)}});lampuTeras(g,C,t,o.nyala??1)},1));
   add(RZ-.55,()=>{if(lip('rumah')<.05&&o.orang!==0)pemanggil(g,C,t,o)});
   add(9.6,()=>lipatK(g,C,RX,9.2,lip('pagar'),g=>{pagar(g,C,-1.2,10.6,9.2,rgb(D.mh('#e8c49a','#5a5aa6',mlm)),.72,[RX-1.0,RX+1.0]);L.jemuran(g,C,8.2,12.4,2.0,10.4,t,1)}));
   add(9.0,()=>{for(const[x,z,k]of[[2.2,8.6,0],[2.9,8.2,1],[7.4,8.5,2]]){if(lip('ayam')>.6)continue;const w=ombak(gel,x,z),hop=w>.1?Math.abs(Math.sin(t*13+k))*.4*w:0;at(g,C,x+(w>.1?.7*w:0),hop,z,g=>ayam(g,t+k*1.7,k===1?'#c97a4a':'#fff0dc'))}});

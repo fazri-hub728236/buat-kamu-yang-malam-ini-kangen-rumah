@@ -4,8 +4,8 @@
   "description": "Animasi \"Buat Kamu yang Malam Ini Kangen Rumah\" untuk channel Peluk Pelan",
   "main": "render.js",
   "scripts": {
-    "render": "node potong.js 0 5400 7",
-    "gabung": "bash gabung.sh"
+    "render": "node potong.js 5400 12700 7",
+    "gabung": "bash gabung.sh 2"
   },
   "keywords": [],
   "author": "",

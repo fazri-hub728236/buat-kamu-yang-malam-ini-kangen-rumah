@@ -61,5 +61,5 @@ function frame(t,o){const lap=(f,a,b,path,c)=>{const u=lin(t,a,b);if(u>0&&u<1){c
     const v=ej(t,210.35,210.62);if(v>0){const V=kanvas('lp14');hpE(V.g,t);const x=W*(1-v);o.drawImage(V.c,x,0);const G=o.createLinearGradient(x-90,0,x+30,0);G.addColorStop(0,'rgba(255,214,150,0)');G.addColorStop(1,'rgba(255,240,210,.8)');o.fillStyle=G;o.fillRect(x-90,0,120,H)}}
   else if(t<212.42){hpE(o,t)}
   else{kataF(o,t);const u=lin(t,212.42,212.8);if(u<1){const V=kanvas('lp14');hpE(V.g,t);o.save();o.globalAlpha=1-sm(u);const s=1+1.6*u*u;o.translate(CX-70,560);o.scale(s,s);o.translate(-CX+70,-560);o.drawImage(V.c,0,0);o.restore();glow(o,CX-70,560,1500,[255,206,130],.6*Math.sin(Math.PI*u))}}
-  I.debu(o,t,34,[255,214,160],.45);akhiri(o,t,{b:.46,v:.55,vc:[10,7,30]})}
+  I.debu(o,t,34,[255,214,160],.45);akhiri(o,t,{b:.18,v:.55,vc:[7,5,24]});I.kontras(o,.3)}
 module.exports={frame,huruf,bacaHP,kamera,S1,S2,S3,S4,latar};

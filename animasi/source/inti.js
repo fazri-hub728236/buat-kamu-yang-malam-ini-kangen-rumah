@@ -36,8 +36,8 @@ function tokoh(g,C,X,Y,Z,P,t,o={}){const p=pr(C,X,Y,Z);if(p.D<.35)return p;const
   const h=hc.g;h.setTransform(1,0,0,1,0,0);h.globalCompositeOperation='source-over';h.globalAlpha=1;h.clearRect(bx,by,w,h_);h.save();h.beginPath();h.rect(bx,by,w,h_);h.clip();h.save();h.translate(p.x,p.y);h.scale(S*(o.sx||1),S*(o.sy||1));if(o.rot)h.rotate(o.rot);me6(h,P,t,{dim:0,...o});if(o.lagi)o.lagi(h);h.restore();
   h.globalCompositeOperation='source-atop';if(o.shade){h.fillStyle=rgb(o.shade[0],o.shade[1]);h.fillRect(bx,by,w,h_)}
   for(const r of o.rims||[]){if(r[3]<=0)continue;const x=p.x+r[0]*S,y=p.y+r[1]*S,q=h.createRadialGradient(x,y,0,x,y,r[4]*S);q.addColorStop(0,rgb(r[2],r[3]));q.addColorStop(.45,rgb(r[2],r[3]*.45));q.addColorStop(1,rgb(r[2],0));h.fillStyle=q;h.fillRect(bx,by,w,h_)}h.restore();
-  const a=g.globalAlpha,hx=p.x+P.neck[0]*S,hy=p.y+(P.neck[1]+.15)*S;if(o.bay!==0)glow(g,p.x+(P.hip[0]||0)*S,p.y,S*.5,[4,6,24],0);glow(g,hx,hy,S*1.05,o.auraC||[176,190,255],(o.aura??.3)*a);g.drawImage(hc.c,bx,by,w,h_,bx,by,w,h_);
-  const d=o.dim??0;if(!o.noheart)glow(g,hx,hy+.04*S,S*(.3+.05*Math.sin(t*2.4)),ROSE,(.42*(1-d)+(o.hati||0))*a);p.S=S;return p}
+  const a=g.globalAlpha,hx=p.x+P.neck[0]*S,hy=p.y+(P.neck[1]+.15)*S;if(o.bay!==0)glow(g,p.x+(P.hip[0]||0)*S,p.y,S*.5,[4,6,24],0);glow(g,hx,hy,S*1.05,o.auraC||[176,190,255],(o.aura??.3)*a);if(o.tepi){g.save();g.shadowColor=`rgba(8,5,26,${o.tepi})`;g.shadowBlur=Math.min(60,S*.075);g.drawImage(hc.c,bx,by,w,h_,bx,by,w,h_);g.restore()}g.drawImage(hc.c,bx,by,w,h_,bx,by,w,h_);
+  const d=o.dim??0;if(!o.noheart)glow(g,hx,hy+.04*S,S*(.3+.05*Math.sin(t*2.4)),ROSE,(.42*(1-d)+(o.hati||0))*a*(o.hk??1));p.S=S;return p}
 const bayang=(g,C,X,Z,r=.34,a=.45,Y=0)=>{const p=pr(C,X,Y,Z);if(p.D<.4)return;g.fillStyle=`rgba(4,6,24,${a})`;g.beginPath();g.ellipse(p.x,p.y,r*p.s,r*p.s*Math.max(.1,Math.abs((C.y-Y)/p.D)),0,0,TAU);g.fill()};
 const kedip=(t,s=0)=>L.blinkK(t,s);
 // a loved one as a warm silhouette (never a face): one shape that can be anybody
@@ -74,6 +74,8 @@ const b1=kan(W/4,H/4),b2=kan(W/4,H/4),b3=kan(W/4,H/4);
 function mekar(g,k=.5,r=6){const a=b1.g,b=b2.g,c=b3.g;a.globalCompositeOperation='copy';a.imageSmoothingQuality='medium';a.drawImage(g.canvas,0,0,W/4,H/4);b.globalCompositeOperation='copy';b.drawImage(b1.c,0,0);b.globalCompositeOperation='multiply';b.drawImage(b1.c,0,0);c.globalCompositeOperation='copy';c.filter=`blur(${r}px)`;c.drawImage(b2.c,0,0);c.filter=`blur(${r*3.2}px)`;c.globalCompositeOperation='lighter';c.globalAlpha=.45;c.drawImage(b2.c,0,0);c.globalAlpha=1;c.filter='none';g.save();g.globalCompositeOperation='screen';g.globalAlpha=k;g.imageSmoothingQuality='high';g.drawImage(b3.c,0,0,W,H);g.restore()}
 const VC0=[4,7,24],vk={};function vinyet(g,k=.5,c=VC0){const n=c.join();if(!vk[n]){const q=kan(W/4,H/4),V=q.g.createRadialGradient(CX/4,CY/4,120,CX/4,CY/4,292);V.addColorStop(0,rgb(c,0));V.addColorStop(.6,rgb(c,.38));V.addColorStop(1,rgb(c,1));q.g.fillStyle=V;q.g.fillRect(0,0,W/4,H/4);vk[n]=q}g.save();g.globalAlpha=k;g.imageSmoothingQuality='high';g.drawImage(vk[n].c,0,0,W,H);g.restore()}
 const rias=(g,c,a,op='soft-light')=>{if(a<=0)return;g.save();g.globalCompositeOperation=op;g.fillStyle=rgb(c,a);g.fillRect(0,0,W,H);g.restore()};
+// true darks and full contrast: the picture laid over itself
+const kontras=(g,k=.4)=>{if(k<=0)return;g.save();g.setTransform(1,0,0,1,0,0);g.globalCompositeOperation='overlay';g.globalAlpha=k;g.drawImage(g.canvas,0,0);g.restore()};
 const akhiri=(g,t,o={})=>{mekar(g,o.b??.5,o.r??6);vinyet(g,o.v??.5,o.vc)};
 // ---------- small things ----------
 // path of a 3D polygon clipped at the near plane; false when nothing is in front of the camera
@@ -90,4 +92,4 @@ function tetes(g,x,y,r,o={}){const a=o.a??1;if(a<=0)return;g.save();g.globalAlph
   g.save();path();g.clip();if(o.isi)o.isi(g,r);else{const q=g.createLinearGradient(0,-r*1.4,0,r);q.addColorStop(0,rgb(o.c1||[90,112,210],.35));q.addColorStop(.5,rgb(o.c2||[70,96,215],.55));q.addColorStop(1,rgb(o.c3||[206,224,255],.85));g.fillStyle=q;g.fillRect(-r*2,-r*3,r*4,r*5)}
   for(const[w,al]of[[.5,.1],[.28,.16],[.12,.34],[.04,.7]]){path();g.strokeStyle=rgb(o.tepi||[225,236,255],al);g.lineWidth=r*w;g.stroke()}g.restore();
   const kl=o.kilap??1;g.fillStyle=`rgba(255,255,255,${.9*kl})`;g.beginPath();g.ellipse(-r*.42,-r*.12,r*.13,r*.28,.35,0,TAU);g.fill();g.fillStyle=`rgba(255,255,255,${.55*kl})`;g.beginPath();g.arc(r*.4,r*.55,r*.09,0,TAU);g.fill();g.restore()}
-module.exports={VC0,waktu,susur,panjang,langkah,jalur3,L,D,kan,kanvas,bersih,sj,lin,ej,ada,kf,lpv,jalur,lihat,goyang,gulir,siku,lutut,pose,tokoh,bayang,kedip,siluet,sosok,hujan,riakHujan,debu,bokeh,sinar,bintang,kabur,kaburKan,cahaya4,mekar,vinyet,rias,akhiri,quad,jalurQ,amber,emas,dingin,gelas,tetes};
+module.exports={VC0,waktu,susur,panjang,langkah,jalur3,L,D,kan,kanvas,bersih,sj,lin,ej,ada,kf,lpv,jalur,lihat,goyang,gulir,siku,lutut,pose,tokoh,bayang,kedip,siluet,sosok,hujan,riakHujan,debu,bokeh,sinar,bintang,kabur,kaburKan,cahaya4,mekar,vinyet,rias,kontras,akhiri,quad,jalurQ,amber,emas,dingin,gelas,tetes};

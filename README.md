@@ -20,6 +20,7 @@ Seluruh gambar dibuat dengan kode JavaScript (`@napi-rs/canvas`), tanpa aset gam
 | `Bagian 1 - Pembuka dan Bab 1.mp4` | Hasil akhir 1080p, detik 0-180 |
 | `Bagian 2 - Bab 2 dan 3.mp4` | Hasil akhir 1080p, detik 180-423,33 |
 | `Bagian 1 - Pratinjau 720p.mp4`, `Bagian 2 - Pratinjau 720p.mp4` | Pratinjau ringan |
+| `Cek Perbaikan.jpg` | Empat gambar cek perbaikan Bagian 2: laba-laba, semut, dapur, wajan |
 | `Storyboard.md` | Lapisan, kamera, efek, dan transisi tiap adegan |
 | `Waktu Kejadian.txt` | Detik setiap aksi Bagian 1 yang perlu efek suara |
 | `Daftar Efek Suara.txt` | Efek suara yang sudah ada di audio, dan sumber rekamannya |
@@ -34,7 +35,8 @@ Seluruh gambar dibuat dengan kode JavaScript (`@napi-rs/canvas`), tanpa aset gam
 | `inti.js` | Alat bersama: waktu, jalur kamera, pose, hujan, bokeh, cahaya mekar |
 | `kota.js`, `desa.js`, `kos.js`, `makan.js`, `orang.js` | Dunia: kota, desa, kamar kos, ruang makan, orang |
 | `alat2.js` | HP, gelembung pesan, tangan, dan alat lain untuk Bagian 2 |
-| `dapur.js`, `wajan.js`, `makanmalam.js` | Dapur kecil bersama, wajan dari dekat, makan sendirian |
+| `dapur.js`, `wajan.js`, `telur.js`, `makanmalam.js` | Dapur kecil bersama, wajan dari dekat, satu telur dari pecah sampai matang, makan sendirian |
+| `serangga.js` | Laba-laba, jaring, semut, ngengat, dan kunang-kunang dengan anatomi yang benar |
 | `kenangan.js` | Meja makan lama, dari dua sisi |
 | `ranjang.js`, `hurufrumah.js`, `tetangga.js` | Ranjang sakit dan kamar kecil, huruf yang jadi rumah, rumah kos terbuka dan tetangga |
 | `adegan1.js` sampai `adegan28.js` | Satu berkas untuk tiap adegan |

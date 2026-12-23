@@ -78,5 +78,5 @@ function frame(t,o){const lap=(f,a,b,path,c=emas)=>{const u=lin(t,a,b);if(u>0&&u
   if(t>=304.9&&t<305.1)lap(sungaiE,304.86,305.1,u=>A.bulat(620,330,1900*u*u),[255,214,150]);
   if(t>=306.3&&t<306.55){const V=kanvas('lp20');rumahF(V.g,t);o.save();o.globalAlpha=sj(t,306.3,306.55);o.drawImage(V.c,0,0);o.restore()}
   if(t>=309.75){const V=kanvas('lp20'),A21=require('./adegan21.js');A21.gambar(V.g,t);const J=A21.posJam(t);A.lubang(o,V.c,A.bulat(J.x,J.y,lerp(J.h*1.2,2200,ease(lin(t,309.75,310))**2)),0)}
-  const dg=t<304.9;bokeh(o,t,9,t>308.4?[[255,90,120],[110,120,220]]:dg?[[150,170,255],[255,190,120],[180,150,255]]:[[255,190,110],[255,160,120],[170,160,255]],.45,71,12,22,80);akhiri(o,t,{b:.46,v:dg?.56:.52,vc:dg||t>308.4?[4,7,24]:[24,10,34]})}
+  const dg=t<304.9;bokeh(o,t,9,t>308.4?[[255,90,120],[110,120,220]]:dg?[[150,170,255],[255,190,120],[180,150,255]]:[[255,190,110],[255,160,120],[170,160,255]],.45,71,12,22,80);const jr=1-sj(t,296,297.4);akhiri(o,t,{b:lerp(.46,.18,jr),v:dg?.56:.52,vc:dg||t>308.4?[4,7,24]:[lerp(24,14,jr),lerp(10,6,jr),lerp(34,24,jr)]});I.kontras(o,.3*jr)}
 module.exports={frame,gambar,S5,S6,kertasTerbang,mejaAtas};

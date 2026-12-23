@@ -107,7 +107,7 @@ Set baru: dapur kos bersama, dunia di dalam wajan, ranjang sakit dari atas, kos-
 ### 13. Dapur kecil, 21.00 (180.0-198.8)
 - **Lapisan**: hujan dan kota di jendela; rak cangkir tetangga; panci bergoyang; tokoh; kucing; meja, uap, dan bawang gantung dekat lensa; debu di cahaya bohlam.
 - **Kamera**: mundur dari bohlam dan jam, turun ke perut, lalu dari dalam lemari gelap memandang keluar.
-- **Aksi**: perut berbunyi 182.9 (gelombang lucu di badan, kucing menoleh); lemari terbuka 186.98; nasi dan telur diterangi seperti harta.
+- **Aksi**: perut berbunyi 182.9 (gelombang lucu di badan, kucing menoleh); lemari terbuka 186.98; nasi dan telur diterangi seperti harta. Laba-laba kecil memanjat benangnya di pojok, tiga semut berbaris, yang depan membawa sebutir nasi.
 - **Efek besar**: kulit telur memantulkan ruang makan keluarga (196-198.8).
 - **Transisi**: cahaya lampu teras mengecil menjadi bohlam (awal); bentuk telur menjadi gelembung pesan (akhir).
 
@@ -117,7 +117,7 @@ Set baru: dapur kos bersama, dunia di dalam wajan, ranjang sakit dari atas, kos-
 - **Transisi**: tangan di rumah menutup menjadi gelembung balasan di dapur (205.0); percikan kata "Secukupnya" jatuh ke kompor dan membuka api pertama (214.2).
 
 ### 15. Memasak (214.2-235.5)
-- **Aksi**: kompor 214.2, telur 214.9, aduk 216.1, garam 220.9 / 227.0 / 227.7 / 228.4, desis berhenti 233.5.
+- **Aksi**: kompor 214.2, satu butir telur 214.9 (putihnya melebar dan berbuih di tepi), aduk 216.1 bersama sedikit bawang, cabai, dan kecap, garam 220.9 / 227.0 / 227.7 / 228.4, desis berhenti 233.5.
 - **Kamera**: mengorbit wajan dari dekat, masuk ke dalam wajan.
 - **Efek besar**: telur pecah gerak lambat; garam menjadi salju di atas rumah keluarga kecil di dalam wajan; rumah dari uap runtuh dan warna mendingin.
 - **Transisi**: uap dingin menjadi piring putih yang turun ke meja.

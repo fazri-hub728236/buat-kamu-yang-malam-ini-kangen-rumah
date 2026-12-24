@@ -194,7 +194,7 @@ Puncak perasaan seluruh video. Aturan tambahan: tidak ada bingkai yang sama dua 
 ### 30. Dua belas detik (438.7-453.0)
 - **Lapisan**: ruang makan; keluarga; uap; hujan di jendela dan lampu teras; bintik film; cahaya proyektor; tokoh tembus pandang; debu.
 - **Aksi**: diputar 438.70, "Sini, makan." siluet melambai ke kamera; diputar ulang 443.60 dan 445.90, tiap kali lebih lambat dan lebih dekat.
-- **Kamera**: genggam tangan dari sisi HP; lalu rendah di permukaan meja; lalu sangat dekat pada teh yang dituang dan sendok yang terlepas.
+- **Kamera**: genggam tangan dari sisi HP; lalu rendah di permukaan meja; lalu sangat dekat pada teh yang dituang dan sendok yang terlepas. Teko dipegang setinggi dada di samping, di depan gelas, tidak pernah di depan wajah.
 - **Efek besar**: seluruh ruangan mundur menjadi garis cahaya lalu maju lagi.
 
 ### 31. Sejak kapan (453.0-457.9)
@@ -297,7 +297,7 @@ Warnanya bergerak satu arah: biru tua, ungu, merah muda, emas, lalu malam yang h
 - **Efek besar**: 728.05 semuanya mengalir keluar jendela, jadi perahu kertas, burung, dan lentera, lalu masing-masing menyalakan satu bintang. Sosok dari cahaya bintang membuka tangannya. Tidak ada balasan, cuma cahaya.
 
 ### 52. Dititipkan (732.7-753.3)
-- **Aksi**: berdiri dan berjalan 733.2, sakelar 737.3, kamar menyala.
+- **Aksi**: duduk di tepi kasur, condong ke depan, tangan menekan lutut, lalu berdiri dan melangkah (732.7-735.0); sakelar 737.3, kamar menyala.
 - **Efek besar 1**: "Dulu, ada seseorang" (739.75): satu tangan menyalakan lampu teras di banyak malam yang berbeda, dan anak di jalan tumbuh besar dalam cahayanya.
 - **Efek besar 2**: "Sekarang, dia titipkan lampu itu ke kamu" (747.7): dua pasang tangan bertemu melewati waktu dan menyerahkan satu nyala kecil. Detak jantung 748.80.
 
@@ -324,8 +324,8 @@ Warnanya bergerak satu arah: biru tua, ungu, merah muda, emas, lalu malam yang h
 - **Efek besar**: surat-surat itu berkumpul di sekeliling tokoh seperti orang banyak yang hangat; orang-orang duduk dan membaca bersama. Tulisannya sengaja tidak bisa dibaca.
 
 ### 57. Peluk dirimu (803.0-815.0)
-- **Aksi**: memeluk diri sendiri 804.30; detak jantung 805.60 sebagai gelang berbentuk hati.
-- **Efek besar 1**: di dalam hati, anak yang dulu balas memeluk (806.45).
+- **Aksi**: memeluk diri sendiri 804.30: kedua lengan melingkar, tiap tangan memegang lengan seberang, kepala miring, napas pelan; detak jantung 805.60 sebagai gelang berbentuk hati.
+- **Efek besar 1**: di dalam hati, anak yang dulu dipeluk dari belakang oleh lengan yang sama, dan menyandarkan kepalanya (806.45).
 - **Efek besar 2**: 50 lentera, bintang, surat, dan burung dari seluruh film berputar pelan (810.15); semua orang berdiri di belakangnya sebagai cahaya lembut.
 
 ### 58. Satu lampu, buat kamu (815.0-843.33)
@@ -333,3 +333,10 @@ Warnanya bergerak satu arah: biru tua, ungu, merah muda, emas, lalu malam yang h
 - **Aksi**: tangan menarik tali lampu kecil 819.2, bentuknya sama persis dengan lampu teras; kunang-kunang memenuhi kamar 821.6.
 - **Kamera**: keluar dari jendela (823.75), mundur sampai seluruh kota kelihatan, dan jendela demi jendela menyalakan lampu kecilnya.
 - **Kartu akhir**: 829.0 "Peluk Pelan", hati merah muda, "@pelukpelan" di tengah; kiri dan kanan kosong untuk elemen layar akhir YouTube. Memudar ke hitam di 2,5 detik terakhir.
+
+## Teks dan tanda air
+
+- **Teks**: 253 teks, kata persis `Naskah.txt`, waktu dari `Transkrip.json`. Quicksand Bold 60 px, putih, satu atau dua kata kunci merah muda, bayangan lembut dan awan gelap tipis di belakangnya. Garis dasar sekitar y=950, paling banyak dua baris.
+- **Muncul sendiri dan sedikit lebih besar**: "Aku belum makan." "Waktu itu... dia belum kenyang." "Itu lima puluh hari." "Belum semua." "Aku kangen." "Buat kamu."
+- **Digeser sedikit ke bawah** supaya jempol dan tombol HP tetap terlihat: 154.0, 389.2, 714.1.
+- **Tanda air**: "@pelukpelan" dengan hati kecil di kanan atas, 40%. Hilang sebentar saat video lama menampilkan jam pemutarnya (438-444), dan hilang sepenuhnya di 826.9, sebelum kartu akhir.

@@ -2,13 +2,16 @@
 const I=require('./inti.js'),A=require('./alat2.js'),AN=require('./anatomi.js'),R=require('./kos.js'),P=require('./pagi.js'),T=require('./tiga.js'),S_=require('./desa.js'),A5=require('./adegan5.js'),A12=require('./adegan12.js'),A46=require('./adegan46.js'),A47=require('./adegan47.js'),A49=require('./adegan49.js'),A51=require('./adegan51.js'),{L,D,sj,ej,lin,ada,kf,lihat,goyang,pose,tokoh,kedip,kanvas,bokeh,sinar,bintang}=I;
 const {W,H,CX,CY,TAU,cl,lerp,sm,ease,mixc,rgb,pr,poly,wall,floorY,glow,at,st,disc,sR,rrct,HEART}=L;
 const NYALA=737.28,PINDAH=747.72,DETAK=748.8,U0=.40,SX=1.985,SY=1.22,ZK=2.02,F=.15;
-// footfalls: [time, x, foot]; the two loud steps in the sound are 733.34 and 735.40
-const ST=[[731,-.10,0],[731,-.19,1],[733.34,-.02,1],[734.36,.40,0],[734.88,.82,1],[735.40,1.24,0],[735.92,1.58,1],[736.34,1.60,0]];
-const kaki=(t,n)=>AN.jejakT(t,ST,n,{ayun:.36,bangun:.14,angkat:.07}),rata=t=>{let a=0;for(let i=-3;i<=3;i++)a+=kaki(t+i*.07,0).x+kaki(t+i*.07,1).x;return a/14+.02};
-// side view: sitting on the end of the bed, rising, walking
-function berdiriP(t,o={}){const nk=ej(t,733.12,734.16),bx=lerp(-.60,rata(t),sm(cl((t-733.12)/.95))),J=[0,1].map(n=>{const j=kaki(t,n);return{...j,x:j.x-bx}}),hs=AN.pinggul(J,F),hp=lerp(.555,hs,nk),mj=Math.sin(Math.PI*cl((t-732.95)/1.15)),lean=.05+.30*mj*(1-nk*.4),hip=[0,-hp],nkx=lean*1.0,neck=[nkx,-hp-.645*Math.cos(lean*1.25)],head=[nkx*1.22+.03,neck[1]-.232+.03*mj],k=j=>{const a=AN.pergelangan(j,F);return[AN.lututT(hip,a,.381),a]};
-  const sw=cl((J[1].x-J[0].x)/.80,-1,1)*sj(t,733.9,734.6)*(1-sj(t,735.9,736.4)),A_=(d)=>{const jalan=[neck[0]+.02+.20*d,-hp+.03-.05*Math.abs(d)],lutut=[.30,-.545],h=lerp2(lutut,jalan,sm(cl((nk-.15)/.7)));return[AN.sendi(neck,h,.335,.300,1),h]};let ra=A_(sw),la=A_(-sw);if(o.rh)ra=[AN.sendi(neck,o.rh,.335,.300,1),o.rh];
-  return{x:bx,P:pose({hip,neck,head,ht:.05*mj+(o.ht||0),ex:.05,fd:1,lf:true,rl:k(J[0]),ll:k(J[1]),fr:J[0],fl:J[1],ra,la}),J}}
+// footfalls: [time, x, foot]; the two loud steps in the sound are 733.34 (the feet press into the floor to stand up) and 735.40
+const ST=[[731,-.20,0],[731,-.265,1],[734.52,.30,0],[734.96,.78,1],[735.40,1.24,0],[735.92,1.58,1],[736.34,1.60,0]],TL=.3925; // TL = thigh = shin, always
+// before standing up the heels are lifted a little; at 733.34 both soles are flat on the floor and stay there until the first step
+const kaki=(t,n)=>{const j=AN.jejakT(t,ST,n,{ayun:.36,bangun:.14,angkat:.07}),tp=.20*sj(t,732.92,733.14)*(1-sm(cl((t-733.24-.03*n)/.10)));return tp>0?{...j,th:tp,datar:0}:j},rata=t=>{let a=0;for(let i=-3;i<=3;i++)a+=kaki(t+i*.07,0).x+kaki(t+i*.07,1).x;return a/14+.02};
+// side view: sitting on the end of the bed, leaning forward, pushing up with the hands on the knees, straightening, walking
+function berdiriP(t,o={}){const naik=sm(cl((t-733.30)/.86)),mj_=sm(cl((t-733.14)/.70)),bx=lerp(-.60,rata(t),mj_),J=[0,1].map(n=>{const j=kaki(t,n);return{...j,x:j.x-bx}}),hs=AN.pinggul(J,F,2*TL-.004),hp=lerp(.535,hs,naik);
+  const lean=.07+.61*sm(cl((t-732.80)/.60))-.64*sm(cl((t-733.44)/.76)),hip=[0,-hp],neck=[.645*Math.sin(lean),-hp-.645*Math.cos(lean)],kd=.42*lean,head=[neck[0]+.03+.232*Math.sin(kd),neck[1]-.232*Math.cos(kd)],k=j=>{const a=AN.pergelangan(j,F);return[AN.sendi(hip,a,TL,TL,-1),a]},kr=k(J[0]),kl_=k(J[1]);
+  // hands: on the thighs, close to the knees, as far as the arms reach; they push and let go when the legs are almost straight
+  const sw=cl((J[1].x-J[0].x)/.80,-1,1)*sj(t,734.05,734.6)*(1-sj(t,735.9,736.4)),lepas=ej(t,733.70,734.20),A_=(d,K)=>{const jalan=[neck[0]+.02+.20*d,-hp+.03-.05*Math.abs(d)];let f=.93;const di=f=>[lerp(hip[0],K[0],f)+.008,lerp(hip[1],K[1],f)-.040];for(let i=0;i<30&&Math.hypot(di(f)[0]-neck[0],di(f)[1]-neck[1])>.622;i++)f-=.02;const h=lerp2(di(f),jalan,lepas);return[AN.sendi(neck,h,.335,.300,1),h]};let ra=A_(sw,kr[0]),la=A_(-sw,kl_[0]);if(o.rh)ra=[AN.sendi(neck,o.rh,.335,.300,1),o.rh];
+  const P=pose({hip,neck,head,ht:.30*lean+(o.ht||0),ex:.05,fd:1,lf:true,rl:kr,ll:kl_,fr:J[0],fl:J[1],ra,la});P.gempal=1-sj(t,733.75,734.35);if(lepas<.5){P.tr={pose:'usap',ang:Math.atan2(kr[0][1]-hip[1],kr[0][0]-hip[0])+.12,yaw:.9};P.tl={pose:'usap',ang:Math.atan2(kl_[0][1]-hip[1],kl_[0][0]-hip[0])+.12,yaw:.9}}return{x:bx,P,J,hp}}
 const lerp2=(a,b,k)=>a.map((v,i)=>lerp(v,b[i],k));
 const KB=[[732.1,[1.05,.40,.10,.04,.40,1.95,1010]],[733.4,[1.0,.50,-.30,.02,.56,1.95,1000]],[734.5,[1.15,.95,-1.35,.42,.92,1.95,1010]],[735.6,[1.75,1.15,-1.45,1.12,.95,1.95,1040]],[736.8,[2.15,1.25,-.95,1.72,1.08,1.98,1080]]];
 // the wall lamp switch in the room
@@ -20,7 +23,7 @@ function berdiri(o,t){const v=I.jalur(t,KB),C=goyang(lihat(v.slice(0,3),v.slice(
   const Q=berdiriP(t);for(const j of Q.J){const p=pr(C,Q.x+j.x,0,ZK);AN.bayangKaki(o,p.x,p.y,p.s*F,0,j.y,.45,[30,8,60])}
   tokoh(o,C,Q.x,0,ZK,Q.P,t,{...T.TK,mouth:kf(t,[[732.7,.1],[734.4,.25],[736,.45]]),aura:.16,auraC:[255,214,180],dim:.10,rims:[[-.75,-1.2,[255,206,150],.55,1.0],[.4,-1.4,[170,180,255],.35,.8]],shade:[[150,110,180],.12]});A47.meja(o,C,t,U0,{hp:0,piring:0});
   // dust that the first step wakes up
-  for(const[a,x]of[[733.34,-.02],[734.36,.4],[734.88,.82],[735.4,1.24],[735.92,1.58]])for(let i=0;i<9;i++){const w=lin(t,a,a+.9);if(w<=0||w>=1)continue;const p=pr(C,x+.05+(sR(i+a,7401)-.5)*.5*w,.03+.14*w*sR(i,7402),ZK-.05);P.titik(o,p.x,p.y,1.8,[255,220,180],.6*(1-w))}
+  for(const[a,x]of[[733.34,-.20],[734.52,.30],[734.96,.78],[735.4,1.24],[735.92,1.58]])for(let i=0;i<9;i++){const w=lin(t,a,a+.9);if(w<=0||w>=1)continue;const p=pr(C,x+.05+(sR(i+a,7401)-.5)*.5*w,.03+.14*w*sR(i,7402),ZK-.05);P.titik(o,p.x,p.y,1.8,[255,220,180],.6*(1-w))}
   I.debu(o,t,60,[255,226,190],.75);bokeh(o,t,7,[[255,196,160],[190,180,255]],.4,171,12,20,70);const e=pr(C,SX,SY,R.ZB);return{x:e.x,y:e.y}}
 // ---------- the switch ----------
 function sakelar(o,t){const k=sj(t,NYALA,NYALA+.34),u=lin(t,735.9,738),z=1.0+.06*ease(u),ty=ej(t,736.0,736.95),tek=sj(t,NYALA-.10,NYALA)-.55*sj(t,NYALA+.18,NYALA+.5);o.save();o.translate(CX,CY);o.scale(z,z);o.translate(-CX-10*u,-CY);

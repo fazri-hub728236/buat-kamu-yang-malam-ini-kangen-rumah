@@ -2,20 +2,32 @@
 // People at the table, one warm silhouette who waves "Sini, makan.", tea being poured, a spoon that slips from the table.
 const I=require('./inti.js'),A=require('./alat2.js'),M=require('./makan.js'),N=require('./kenangan.js'),F=require('./wajah.js'),{L,D,sj,ej,lin,ada,kf,siluet,sosok,tetes,sinar,kanvas}=I;
 const {W,H,CX,CY,TAU,cl,lerp,sm,ease,mixc,rgb,pr,glow,at,st,disc,sR,rrct,BAPAK,IBU,ADIK,fig}=L;
-const AN=require('./anatomi.js'),IBUS={...IBU,st:'selendang'},Y=M.Y,GL=[3.0,.6],HB=[2.5,1.15,1.42],HI=[3.45,1.0965,1.42],JATUH=2.95; // glass, heads, spoon slips
-// tea: spout, stream, splashes. All of it is a function of tv only
-const SP=[2.92,1.2,.62],G9=9.8;
-function teko3(g,C,tv){const k=ada(tv,.7,5.6,.7,.6),p=pr(C,SP[0]-.17,SP[1]+.05+.25*(1-k),SP[2]);if(p.D<.3)return;
-  // arm of the older man: shoulder, elbow and wrist are joints; the forearm passes behind the pot, the fist closes around the handle
-  const th=.62*k,cx=SP[0]-.17-.86*(.20*Math.cos(th)-.02*Math.sin(th)),cy=SP[1]+.05+.25*(1-k)+.86*(.20*Math.sin(th)+.02*Math.cos(th)),Z=SP[2],w3=[cx+.04,cy-.085,Z+.07],S3=[2.745,.87,1.33],dl=[0,1,2].map(i=>w3[i]-S3[i]),n=Math.hypot(...dl),l=Math.max(.46,n/2*1.14),h=Math.sqrt(l*l-n*n/4),ax=dl.map(v=>v/n),pl=[1.5,-.62,.10],q=pl[0]*ax[0]+pl[1]*ax[1]+pl[2]*ax[2],pp=pl.map((v,i)=>v-q*ax[i]),m=Math.hypot(...pp),E3=[0,1,2].map(i=>(S3[i]+w3[i])/2+pp[i]/m*h),a=pr(C,...S3),b=pr(C,...E3),c=pr(C,...w3),f=pr(C,cx,cy,Z),ok=b.D>.12&&c.D>.12;
-  const u=.098*f.s,an=Math.atan2(f.y-c.y,f.x-c.x)+Math.PI/2,M0=AN.letak({x:f.x,y:f.y,u,rot:an,m:-1},'sutil',2,f.x,f.y),MX=(M0.x+f.x)/2,MY=(M0.y+f.y)/2,tanganT=l_=>ok&&AN.tangan(g,MX,MY,u,an,'sutil',{cermin:1,warna:AN.kulit('#c98f6c'),lengan:l_?{ke:[b.x,b.y],w1:.31,baju:{c:[[104,152,146],[70,113,110]],u:.62}}:0,bay:l_?0:{a:.28,r:.05,x:.02,y:.05}});
-  if(ok){tanganT(1);const G=g.createLinearGradient(a.x,a.y,b.x,b.y);G.addColorStop(0,'#5f8f8a');G.addColorStop(1,'#5a8782');const G2=g.createLinearGradient(a.x,a.y,b.x,b.y);G2.addColorStop(.12,'rgba(61,99,95,0)');G2.addColorStop(.5,'rgba(61,99,95,1)');g.fillStyle=G2;g.beginPath();AN.kapsul(g,[a.x,a.y,0,a.s*.064],[b.x,b.y,0,b.s*.052]);g.fill();g.fillStyle=G;g.beginPath();AN.kapsul(g,[a.x,a.y,0,a.s*.057],[b.x,b.y,0,b.s*.046]);g.fill()}
-  g.save();g.translate(p.x,p.y);g.scale(p.s*.86,p.s*.86);g.rotate(.62*k);g.lineCap=g.lineJoin='round';
-  const Q=g.createRadialGradient(-.05,-.05,.01,0,0,.17);Q.addColorStop(0,'#ffe0b8');Q.addColorStop(.3,'#e08a62');Q.addColorStop(.8,'#a84a4c');Q.addColorStop(1,'#6a2c40');g.strokeStyle='#a84a4c';g.lineWidth=.04;g.beginPath();g.moveTo(.1,.0);g.quadraticCurveTo(.16,-.01,.19,-.1);g.stroke();g.strokeStyle='#c9685a';g.lineWidth=.018;g.beginPath();g.arc(-.14,-.02,.075,1.0,5.3);g.stroke();g.fillStyle=Q;g.beginPath();g.ellipse(0,0,.135,.115,0,0,TAU);g.fill();g.fillStyle='#c9685a';g.beginPath();g.ellipse(0,-.1,.075,.03,0,0,TAU);g.fill();disc(g,'#ffd9a0',0,-.135,.02);disc(g,'rgba(255,246,226,.85)',-.055,-.05,.026,.016,-.6);for(let i=0;i<5;i++){const a=i*TAU/5;disc(g,'rgba(255,226,170,.75)',.035*Math.cos(a)+.01,.03+.035*Math.sin(a),.014)}disc(g,'#ffcf7a',.01,.03,.014);g.restore();
+const AN=require('./anatomi.js'),IBUS={...IBU,st:'selendang'},Y=M.Y,GL=[3.092,.885],HB=[2.5,1.15,1.42],HI=[3.45,1.0965,1.42],JATUH=2.95; // glass, heads, spoon slips
+// tea: pot, arm, stream, splashes. All of it is a function of tv only
+const BJ=require('./baju.js'),G9=9.8,KT=.80,TG=.105,P0=[2.715,.905,.96],P1=[2.875,.905,.90],MIR=.36;
+// a point of the pot (own units, y down) in the room; k 0 held upright in front of the chest, 1 pouring
+const teko=(k,x,y)=>{const a=MIR*k,c=Math.cos(a),s=Math.sin(a),P=P0.map((v,i)=>lerp(v,P1[i],k));return[P[0]+KT*(x*c-y*s),P[1]-KT*(x*s+y*c),P[2]]};
+const SP=teko(1,.212,-.088),PEG=[-.236,-.008]; // tip of the spout, middle of the handle
+function teko3(g,C,tv,kp=0){const k=ada(tv,.98,5.6,.72,.6),c0=teko(k,0,0),p=pr(C,...c0);if(p.D<.16)return;const s=p.s*KT;
+  // the older man pours with his right arm: shoulder, elbow and wrist are joints in the room, both bones are equally long
+  const Gp=teko(k,...PEG),f=pr(C,...Gp),w3=[Gp[0]-.090,Gp[1]-.022,Gp[2]+.035],S3=kp?[2.242,.822,1.35]:[2.355,.885,1.38],E3=BJ.siku(S3,w3,kp?.335:.310,[-.75,-.95,-.10]),c=pr(C,...w3);
+  const mu=BJ.lengan(g,C,S3,E3,w3,kp?[.074,.060,.048]:[.046,.047,.042],[[112,160,154],[66,108,105]]),u=.098*f.s,an=Math.atan2(f.y-c.y,f.x-c.x)+Math.PI/2,M0=AN.letak({x:f.x,y:f.y,u,rot:an,m:-1},GP,1,f.x+u*.16,f.y),tanganT=l=>f.D>.14&&AN.tangan(g,M0.x,M0.y,u,an,GP,{cermin:1,warna:AN.kulit('#c98f6c'),lengan:l&&mu?{ke:[mu.x-Math.cos(mu.a)*mu.r*1.2,mu.y-Math.sin(mu.a)*mu.r*1.2],w0:.27,w1:.29}:0,bay:l?0:{a:.28,r:.05,x:.02,y:.05}});
+  g.save();if(mu)BJ.klipManset(g,mu);tanganT(1);g.restore();
+  g.save();g.translate(p.x,p.y);g.scale(s,s);g.rotate(MIR*k);g.lineCap=g.lineJoin='round';
+  const Q=g.createRadialGradient(-.05,-.05,.01,0,0,.17);Q.addColorStop(0,'#ffe0b8');Q.addColorStop(.3,'#e08a62');Q.addColorStop(.8,'#a84a4c');Q.addColorStop(1,'#6a2c40');
+  // handle: a tall loop, the fist closes around its straight side
+  for(const[w,c]of[[.034,'#7c3444'],[.024,'#c9685a'],[.008,'#f0a884']]){g.strokeStyle=c;g.lineWidth=w;g.beginPath();g.moveTo(-.095,-.072);g.bezierCurveTo(-.165,-.125,-.236,-.110,-.236,-.055);g.lineTo(-.236,.035);g.bezierCurveTo(-.236,.085,-.165,.085,-.105,.060);g.stroke()}
+  // spout
+  g.fillStyle='#a84a4c';g.beginPath();g.moveTo(.085,.065);g.bezierCurveTo(.165,.055,.150,-.045,.196,-.098);g.lineTo(.226,-.080);g.bezierCurveTo(.205,-.020,.190,.030,.115,-.040);g.lineTo(.085,-.050);g.closePath();g.fill();g.strokeStyle='#e08a62';g.lineWidth=.012;g.beginPath();g.moveTo(.194,-.099);g.lineTo(.228,-.079);g.stroke();
+  g.fillStyle='#7c3444';g.beginPath();g.ellipse(0,.104,.070,.020,0,0,TAU);g.fill();g.fillStyle=Q;g.beginPath();g.ellipse(0,0,.135,.115,0,0,TAU);g.fill();g.fillStyle='#c9685a';g.beginPath();g.ellipse(0,-.1,.075,.03,0,0,TAU);g.fill();disc(g,'#ffd9a0',0,-.135,.02);disc(g,'rgba(255,246,226,.85)',-.055,-.05,.026,.016,-.6);for(let i=0;i<5;i++){const a=i*TAU/5;disc(g,'rgba(255,226,170,.75)',.035*Math.cos(a)+.01,.03+.035*Math.sin(a),.014)}disc(g,'#ffcf7a',.01,.03,.014);g.restore();
   tanganT(0)}
-const isiGelas=tv=>.18+.62*sj(tv,1.5,5.4);
-function teh(g,C,tv,o={}){const on=ada(tv,1.35,5.5,.18,.15),lv=isiGelas(tv),q=pr(C,GL[0],Y,GL[1]);if(q.D<.25)return;const w=q.s*.105,h=q.s*.165;A.kepul(g,C,GL[0],Y+.17,GL[1],tv*1.2,6,.1,[255,236,214],.3,.5);I.gelas(g,q.x,q.y,w,h,lv,tv,.55*on,1);
-  const top=Y+.165*(.06+.78*lv);if(on>.02){const P=[];for(let i=0;i<=16;i++){const u=i/16,ty=lerp(SP[1]+.022,top,Math.pow(u,1.25));P.push([lerp(SP[0]+.014,GL[0],1-Math.pow(1-u,2.1)),ty,lerp(SP[2],GL[1],u),lerp(.015,.0075,u)*(1+.18*Math.sin(u*17-tv*26))])}for(const[k,c]of[[2.0,'rgba(120,40,30,.35)'],[1.25,'#b8582e'],[.75,'#f0a04a'],[.28,'rgba(255,244,206,.95)']]){g.strokeStyle=c;g.lineCap=g.lineJoin='round';for(let i=0;i<16;i++){const a=pr(C,...P[i].slice(0,3)),b=pr(C,...P[i+1].slice(0,3));if(a.D<.2||b.D<.2)continue;g.lineWidth=Math.max(.6,a.s*P[i][3]*k);g.beginPath();g.moveTo(a.x-(k<.5?a.s*.003:0),a.y);g.lineTo(b.x-(k<.5?b.s*.003:0),b.y);g.stroke()}}}
+// four fingers around the handle, the thumb closes over them from above
+const GP={j:[[1.02,1.18,.60],[1.08,1.26,.64],[1.14,1.30,.66],[1.20,1.30,.66]],s:.12,t:[.50,.80,.42,.40,.5]};
+// the other glasses stand clear of the pouring arm
+const GELAS=[[M.KURSI+.34,.6],[1.85,.8],[2.06,.84],[3.75,.62]];
+const isiGelas=tv=>.18+.62*sj(tv,1.7,5.4);
+function teh(g,C,tv,o={}){const on=ada(tv,1.62,5.5,.18,.15),lv=isiGelas(tv),q=pr(C,GL[0],Y,GL[1]);if(q.D<.25)return;const w=q.s*.098,h=q.s*TG;A.kepul(g,C,GL[0],Y+.17,GL[1],tv*1.2,6,.1,[255,236,214],.3,.5);I.gelas(g,q.x,q.y,w,h,lv,tv,.55*on,1);
+  const top=Y+TG*(.06+.78*lv);if(on>.02){const P=[];for(let i=0;i<=16;i++){const u=i/16,ty=lerp(SP[1]+.006,top,Math.pow(u,1.35));P.push([lerp(SP[0]+.004,GL[0],1-Math.pow(1-u,2.1)),ty,lerp(SP[2],GL[1],u),lerp(.015,.0075,u)*(1+.18*Math.sin(u*17-tv*26))])}for(const[k,c]of[[2.0,'rgba(120,40,30,.35)'],[1.25,'#b8582e'],[.75,'#f0a04a'],[.28,'rgba(255,244,206,.95)']]){g.strokeStyle=c;g.lineCap=g.lineJoin='round';for(let i=0;i<16;i++){const a=pr(C,...P[i].slice(0,3)),b=pr(C,...P[i+1].slice(0,3));if(a.D<.2||b.D<.2)continue;g.lineWidth=Math.max(.6,a.s*P[i][3]*k);g.beginPath();g.moveTo(a.x-(k<.5?a.s*.003:0),a.y);g.lineTo(b.x-(k<.5?b.s*.003:0),b.y);g.stroke()}}}
   // drops: thrown out of the glass, each one on its own arc
   return top}
 const TT=Array.from({length:44},(_,i)=>{const a=i*2.4,v=.25+.5*sR(i,4301);return{t0:1.6+3.4*sR(i,4302),vx:v*Math.cos(a),vz:v*Math.sin(a)*.8,vy:1.05+.95*sR(i,4303),r:.0045+.0085*sR(i,4304)**2,i}});
@@ -29,9 +41,9 @@ function sendok(g,C,tv){const u=Math.max(0,tv-JATUH),x=2.36-.04*u,y=Math.max(.05
 // warm silhouette on the far left: calls and waves; no face, lit from behind
 function melambai(g,C,tv){const k=ada(tv,.25,3.9,.45,.6),p=pr(C,.2,0,1.75);if(p.D<.5)return;const w=Math.sin(tv*6.4)*.09*k;siluet(g,p.x,p.y,p.s*1.02,h=>sosok(h,{br:.01*Math.sin(tv*1.8),lean:.35*k,ht:.05*k,L:[[-.3,-1.0],[-.23,-.78]],R:[[lerp(.3,.42,k),lerp(-1.0,-1.3,k)],[lerp(.24,.4,k)+w,lerp(-.78,-1.68,k)]]}),{c1:[128,58,60],c2:[80,36,56],rims:[[.5,-1.9,[255,214,140],.95,.95],[-.35,-1.5,[255,170,110],.6,.7],[0,-.5,[255,160,110],.3,.8]]})}
 // everything in the room. o: kepala 0..1 (large detailed heads), putih, tua, visitor(g) drawn at depth o.zv
-function ruang(g,C,tv,t,o={}){M.ruangMakan(g,C,tv,{});if(C.x<1.6||o.kiri)N.sayapKiri(g,C,tv);melambai(g,C,tv);M.keluarga(g,C,tv,{lambai:0,ibu:IBUS});
+function ruang(g,C,tv,t,o={}){M.ruangMakan(g,C,tv,{});if(C.x<1.6||o.kiri)N.sayapKiri(g,C,tv);melambai(g,C,tv);M.keluarga(g,C,tv,{lambai:0,ibu:IBUS,tuang:1});
   const kp=o.kepala||0,K=[];if(kp>0)for(const[w,q]of[['B',HB],['I',HI]]){const p=pr(C,...q);if(p.D<.18)continue;g.save();g.globalAlpha*=kp;g.translate(p.x,p.y);g.scale(p.s,p.s);g.rotate((w==='B'?-.05:.06)+(o.miring||0)*(w==='B'?1:-1));const k=F.wajah(g,w,tv,{putih:(w==='I'?o.putihI??o.putih:o.putih)||0,tua:o.tua??.45,senyum:1});g.restore();const c=Math.cos(w==='B'?-.05:.06),s=Math.sin(w==='B'?-.05:.06);for(const v of k)K.push([p.x+(v[0]*c-v[1]*s)*p.s,p.y+(v[0]*s+v[1]*c)*p.s,p.s,v[2]])}
-  if(C.z<.9){M.mejaPanjang(g,C,tv,{x0:M.XB,x1:4.35});M.hidangan(g,C,tv,{kosong:0,uap:tv});teko3(g,C,tv);teh(g,C,tv)}
+  teko3(g,C,tv,kp);if(C.z<.9){M.mejaPanjang(g,C,tv,{x0:M.XB,x1:4.35});teh(g,C,tv);M.hidangan(g,C,tv,{kosong:0,uap:tv,gelas:GELAS})}
   percik(g,C,tv);sendok(g,C,tv);return K}
 // grain, soft vignette and light leaks of an old phone video
 function bintik(g,t,a){if(a<=0)return;const n=Math.floor(t*24);g.save();g.globalAlpha=a;for(let i=0;i<420;i++){const x=sR(i+n*13%997,4311)*W,y=sR(i+n*29%991,4312)*H,l=sR(i,4313);g.fillStyle=l>.5?'rgba(255,240,214,.16)':'rgba(40,10,30,.2)';g.fillRect(x,y,3,3)}for(let i=0;i<3;i++){const x=sR(i+(n>>3),4314)*W;g.fillStyle='rgba(255,236,206,.05)';g.fillRect(x,0,2,H)}g.restore()}

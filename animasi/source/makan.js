@@ -26,7 +26,7 @@ const DUDUKI=(g,C,x,z,f,t,o,turun=.32)=>{const p=pr(C,x,0,z);if(p.D<.5)return;at
 function keluarga(g,C,t,o={}){const d=o.diam||0,lam=o.lambai||0,n=x=>.02*Math.sin(t*1.6+x)*(1-d);
   D.kursi(g,C,KURSI,1.42,'#6a3142','#a05560');for(const x of[1.55,2.5,3.45])D.kursi(g,C,x,1.6,'#5a2a3c','#7a3f50');
   DUDUKI(g,C,1.55,1.42,ADIK,t,{h:.86,laugh:d<.5,ph:1,d:lerp(.3,-.6,d),R:[lerp(.24,.2,d)+n(1),lerp(-1.02+.1*Math.sin(t*3.1),-.9,d)-.5*lam],L:[-.22,-.92],tilt:lerp(.05*Math.sin(t*1.9),-.1,d)},.16);
-  DUDUKI(g,C,2.5,1.42,BAPAK,t,{h:1,laugh:d<.5,ph:2,d:lerp(-.2,-.6,d),R:[.24,lerp(-1.0+.05*Math.sin(t*2.2),-.92,d)-.5*lam],L:[-.24,-.95],tilt:lerp(.03*Math.sin(t*1.3),-.08,d)});
+  DUDUKI(g,C,2.5,1.42,BAPAK,t,{h:1,laugh:d<.5,ph:2,d:lerp(-.2,-.6,d),R:[.24,lerp(-1.0+.05*Math.sin(t*2.2),-.92,d)-.5*lam],L:[-.24,-.95],tanpaL:o.tuang,tilt:lerp(.03*Math.sin(t*1.3),-.08,d)});
   DUDUKI(g,C,3.45,1.42,o.ibu||IBU,t,{h:.95,laugh:d<.5,ph:3,d:lerp(-.3,-.6,d),L:[-.26,lerp(-1.05+.07*Math.sin(t*2.7+1),-.93,d)-.45*lam],R:[.22,-.93],tilt:lerp(.04*Math.sin(t*1.6),-.09,d)},.3)}
 const mk=(g,c,x,y,r)=>disc(g,c,x,y,r,r*.5);
 const LAUK=[[1.12,.38,.17,'nasi'],[1.62,.3,.2,'sop'],[2.1,.62,.19,'ikan'],[2.12,.24,.16,'tempe'],[2.62,.36,.19,'sayur'],[3.1,.28,.15,'sambal'],[3.5,.44,.18,'telur'],[1.5,.72,.13,0],[2.5,.78,.13,0],[3.42,.76,.13,0]];
@@ -41,8 +41,8 @@ function piringKosong(g,t,k=0){R.piring(g,.19,0,t);const c='#e8c9a8';st(g,.014,c
 // table: cold wood up to xb, warm cloth after it
 function mejaPanjang(g,C,t,o={}){const x0=o.x0,x1=o.x1,c=o.dingin,y=Y;if(c){const wm=o.warm||0,mc=a=>rgb(mixc(a,mixc(a,[214,118,96],.62),wm));for(const x of[x0+.08,-.3])for(const z of[Z1-.05,Z0+.05])wall(g,C,x,x+.07,0,y-.06,z,mc([58,62,140]));floorY(g,C,x0,x1,y,Z0,Z1,mc([98,104,190]));wall(g,C,x0,x1,y-.09,y,Z0,mc([74,80,164]));wall(g,C,x0,x1,y-.012,y,Z0-.002,'rgba(178,194,255,.75)');for(let i=0;i<7;i++)floorY(g,C,x0+.02,x1,y+.001,Z0+.06+i*.115,Z0+.066+i*.115,'rgba(170,186,255,.13)');return}
   floorY(g,C,x0,x1,y,Z0,Z1,'#c46a5e');floorY(g,C,x0,x1,y+.001,Z0+.12,Z1-.12,'#d27c68');wall(g,C,x0,x1,y-.46,y,Z0,'#a34e52');for(let i=0;x0+i*.22<x1-.01;i++){const x=x0+i*.22,e=Math.min(x1,x+.22);poly(g,C,[[x,y-.46,Z0-.005],[(x+e)/2,y-.54,Z0-.005],[e,y-.46,Z0-.005]],'#a34e52');wall(g,C,x+.07,x+.15,y-.2,y-.12,Z0-.006,'#f0a07c');wall(g,C,x+.07,x+.15,y-.36,y-.28,Z0-.006,'#e08a70')}wall(g,C,x0,x1,y-.014,y,Z0-.003,'#ffd0a0')}
-function hidangan(g,C,t,o={}){const kp=o.kosong||0;for(const q of[...LAUK].sort((a,b)=>b[1]-a[1])){at(g,C,q[0],Y,q[1],g=>lauk(g,q[3],q[2],t))}at(g,C,KURSI,Y,.42,g=>piringKosong(g,t,kp));
-  for(const[x,z]of[[KURSI+.34,.6],[1.85,.8],[2.85,.68],[3.75,.62]]){const p=pr(C,x,Y,z);if(p.D>.3)I.gelas(g,p.x,p.y,p.s*.09,p.s*.15,.6,t,0,1)}
+function hidangan(g,C,t,o={}){const kp=o.kosong||0,gls=Q=>{for(const[x,z]of Q){const p=pr(C,x,Y,z);if(p.D>.3)I.gelas(g,p.x,p.y,p.s*.09,p.s*.15,.6,t,0,1)}};if(o.gelas)gls(o.gelas.filter(q=>q[1]>.7));for(const q of[...LAUK].sort((a,b)=>b[1]-a[1])){at(g,C,q[0],Y,q[1],g=>lauk(g,q[3],q[2],t))}at(g,C,KURSI,Y,.42,g=>piringKosong(g,t,kp));
+  gls(o.gelas?o.gelas.filter(q=>q[1]<=.7):[[KURSI+.34,.6],[1.85,.8],[2.85,.68],[3.75,.62]]);
   for(const[x,z,k]of[[1.12,.38,1],[1.62,.3,1.5],[2.1,.62,.8],[2.62,.36,.8],[3.5,.44,.6]])for(let i=0;i<5;i++){const v=((o.uap??t)*.32+i/5+x)%1,p=pr(C,x+.06*Math.sin(v*6+i*2+x),Y+.14+.75*v,z);if(p.D>.4)glow(g,p.x,p.y,p.s*(.05+.14*v),[255,236,214],.24*k*Math.sin(Math.PI*v))}}
 // the caller: from behind, phone at the ear. o: x,z, br, ht, turun (shoulders sink)
 function pemanggil(g,C,t,o={}){const x=o.x??2.95,z=o.z??-.72,p=pr(C,x,0,z);if(p.D<.45)return;const br=.01*Math.sin(t*1.7)-(o.turun||0)*.03;g.fillStyle='rgba(60,20,40,.4)';g.beginPath();g.ellipse(p.x,p.y,p.s*.34,p.s*.09,0,0,TAU);g.fill();

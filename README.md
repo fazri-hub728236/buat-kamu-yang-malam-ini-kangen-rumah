@@ -13,12 +13,17 @@ Seluruh gambar dibuat dengan kode JavaScript (`@napi-rs/canvas`), tanpa aset gam
 | Bab 2 (21.00) + Bab 3 (23.00) | 180.0-423.33 s | Selesai |
 | Bab 4 (01.00) + Bab 5 (03.00) | 423.33-670.0 s | Selesai |
 | Bab 6 (05.00) + Penutup | 670.0-843.33 s | Selesai |
-| Teks, tanda air, penyatuan semua bagian | 0-843.33 s | Belum |
+| Teks, tanda air, penyatuan semua bagian | 0-843.33 s | Selesai |
 
 ## Isi
 
 | Berkas | Isi |
 |---|---|
+| `Buat Kamu yang Malam Ini Kangen Rumah - YouTube.mp4` | **Video akhir** 1080p, 14 menit 3 detik, dengan teks dan tanda air |
+| `Buat Kamu yang Malam Ini Kangen Rumah - 720p.mp4` | Versi ringan video akhir |
+| `Teks Naskah.srt` | Teks seluruh narasi dengan waktunya |
+| `Bahan Thumbnail/` | Lima gambar bersih 1920x1080 tanpa teks dan tanda air |
+| `Cek Teks.jpg` | Satu gambar untuk setiap teks di video akhir |
 | `Bagian 1 - Pembuka dan Bab 1.mp4` | Hasil akhir 1080p, detik 0-180 |
 | `Bagian 2 - Bab 2 dan 3.mp4` | Hasil akhir 1080p, detik 180-423,33 |
 | `Bagian 3 - Bab 4 dan 5.mp4` | Hasil akhir 1080p, detik 423,33-670 |
@@ -45,6 +50,8 @@ Seluruh gambar dibuat dengan kode JavaScript (`@napi-rs/canvas`), tanpa aset gam
 | `kenangan.js` | Meja makan lama, dari dua sisi |
 | `ranjang.js`, `hurufrumah.js`, `tetangga.js` | Ranjang sakit dan kamar kecil, huruf yang jadi rumah, rumah kos terbuka dan tetangga |
 | `tiga.js` | Dasar Bagian 3: daftar shot dengan transisi bentuk, warna gelap yang bersih |
+| `baju.js` | Lengan baju yang menyatu, dengan siku membulat dan lipatan kain |
+| `peluk.js` | Memeluk diri sendiri: kedua lengan melingkar, jari melengkung di lengan seberang |
 | `video12.js`, `wajah.js`, `foto32.js` | Video dua belas detik di meja makan, rambut yang memutih helai demi helai, foto lama dan foto baru |
 | `lentera.js`, `lima.js` | Badai kalender dan 50 lentera (10 x 5), bangku panjang untuk lima menit |
 | `jauh.js` | Penerbangan kota, sungai, sawah, sampai rumah, dan cahaya yang menyusuri jalan |
@@ -59,6 +66,9 @@ Seluruh gambar dibuat dengan kode JavaScript (`@napi-rs/canvas`), tanpa aset gam
 | `render.js` | Gambar contoh dan keluaran frame mentah |
 | `potong.js` | Render paralel per 90 frame (dengan batas di awal tiap bagian), bisa dilanjutkan, melewati segmen yang tidak berubah |
 | `gabung.sh <1\|2\|3\|4>` | Menyatukan segmen satu bagian dengan potongan audionya, lalu membuat pratinjau |
+| `teks.txt`, `teks.js` | Semua teks (pemenggalan baris dan kata yang disorot), penggambar teks dan tanda air, pembuat `.srt` |
+| `akhir.js` | Video akhir: semua bagian, teks, dan tanda air dalam satu kali encode, dengan `Audio Final.wav` sebagai satu trek utuh |
+| `thumbnail.js` | Lima gambar bersih untuk thumbnail |
 | `pisah.sh <1\|2\|3\|4>` | Memotong video jadi kembali ke segmen tanpa rugi, supaya revisi hanya merender yang berubah |
 
 ## Menjalankan
@@ -73,6 +83,8 @@ node potong.js 0 5400 7 && bash gabung.sh 1               # Bagian 1, 7 proses
 node potong.js 5400 12700 7 && bash gabung.sh 2           # Bagian 2
 node potong.js 12700 20100 7 && bash gabung.sh 3          # Bagian 3
 node potong.js 20100 25300 7 && bash gabung.sh 4          # Bagian 4
+node akhir.js 2                                           # video akhir 1080p dan 720p, dan Teks Naskah.srt
+node thumbnail.js                                         # Bahan Thumbnail
 ```
 
 `Audio Final.wav` tidak ikut di repo ini karena ukurannya besar.

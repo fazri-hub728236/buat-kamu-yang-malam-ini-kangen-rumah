@@ -1,33 +1,48 @@
 // Scene 57 (803-815): "hug yourself". The character folds its own arms around itself, the child in its heart hugs back, and everything that helped through this night circles slowly around the two of them.
-const I=require('./inti.js'),P=require('./pagi.js'),AN=require('./anatomi.js'),T=require('./tiga.js'),Z=require('./surat.js'),A5=require('./adegan5.js'),A48=require('./adegan48.js'),A55=require('./adegan55.js'),A56=require('./adegan56.js'),N=require('./lentera.js'),{L,D,sj,ej,lin,ada,kf,lihat,goyang,bokeh,sinar,bintang,tokoh,kedip,pose}=I;
+const I=require('./inti.js'),P=require('./pagi.js'),AN=require('./anatomi.js'),T=require('./tiga.js'),Z=require('./surat.js'),A5=require('./adegan5.js'),A48=require('./adegan48.js'),A55=require('./adegan55.js'),A56=require('./adegan56.js'),PL=require('./peluk.js'),N=require('./lentera.js'),{L,D,sj,ej,lin,ada,kf,lihat,goyang,bokeh,sinar,bintang,tokoh,kedip,pose}=I;
 const {W,H,CX,CY,TAU,cl,lerp,sm,ease,mixc,rgb,pr,glow,at,st,disc,sR,fig,BAPAK,IBU,ADIK,HEART}=L;
-const GR={j:[[.42,.62,.30],[.44,.66,.32],[.46,.70,.34],[.50,.74,.36]],s:.05,t:[.20,.12,.15,.12,.3]},PELUK=804.30,DETAK=805.60,lp=(a,b,k)=>[lerp(a[0],b[0],k),lerp(a[1],b[1],k)],detak=t=>ada(t,DETAK,DETAK+.10,.05,.22)+.75*ada(t,DETAK+.30,DETAK+.40,.05,.35);
-// arms around oneself: k 0 hands in the lap, .5 arms open, 1 crossed. dy = shift of the upper body
-function lenganPeluk(k,dy,t){const br=.006*Math.sin(t*1.6),b=cl(k*2),c=cl(k*2-1),E=lp(lp([.245,-1.10+dy],[.33,-1.17+dy],sm(b)),[.200,-1.035+dy],sm(c)),Hd=lp(lp([.10,-1.17+dy],[.42,-1.36+dy],sm(b)),[-.088,-1.265+dy+br],sm(c)),E2=lp(lp([-.245,-1.10+dy],[-.33,-1.18+dy],sm(b)),[-.200,-1.025+dy],sm(c)),H2=lp(lp([-.10,-1.17+dy],[-.42,-1.37+dy],sm(b)),[.088,-1.225+dy+br],sm(c));return{ra:[E,Hd],la:[E2,H2],c:sm(c)}}
-const peluklah=(q,A,isi)=>{const k=A.c,ps=AN.campur('santai',GR,k);for(const s of[-1,1]){const a=s<0?A.la:A.ra,an=Math.atan2(a[1][1]-a[0][1],a[1][0]-a[0][0]);L.lenganMuka(q,a,s,{pose:ps,u:lerp(1.05,1.22,k),isi,ang:an+s*.30*k,yaw:k>.5?0:undefined})}};
+const PELUK=804.30,DETAK=805.60,lp=(a,b,k)=>[lerp(a[0],b[0],k),lerp(a[1],b[1],k)],detak=t=>ada(t,DETAK,DETAK+.10,.05,.22)+.75*ada(t,DETAK+.30,DETAK+.40,.05,.35);
+// the hug rocks very slowly from side to side; g = how much
+const goyangP=(t,g)=>g*(.022+.030*Math.sin((t-804.6)*TAU/3.6));
 // ---------- the hug, still on the roof ----------
-const KA=[[802.4,[.55,1.36,-.35,.06,1.10,3,1040]],[804.4,[.30,1.26,.38,.02,1.02,3,1100]],[807,[-.14,1.20,.86,-.02,1.0,3,1130]]];
+const KA=[[802.4,[.55,1.36,-.35,.06,1.10,3,1040]],[804.4,[.26,1.22,.72,.02,1.04,3,1100]],[807,[-.10,1.12,1.40,-.01,.99,3,1130]]];
 function peluk(o,t){const C=T.kam(t,KA,.4),k=lerp(0,.5,sj(t,803.15,803.75))+lerp(0,.5,ej(t,803.7,PELUK+.12)),d=detak(t),h=sj(t,PELUK-.1,PELUK+.8);A56.dak(o,C,t,.31,{hangat:.80,sx:330});for(const q of A56.URUT)A56.orangB(o,C,t,q);I.kaburKan(o,o.canvas,lerp(1.5,5,sj(t,803,804)),1);const c=pr(C,0,1.02,2.72);
   glow(o,c.x,c.y,c.s*1.5,[255,190,130],.30*h+.25*d);
   // the page it was reading opens its wings and flies on
   {const e=lin(t,803.05,804.9),p=pr(C,0,.92,2.5);if(e<1)Z.lipatan?P.burung(o,p.x+e*760,p.y-e*680+60*Math.sin(e*6),p.s*lerp(.05,.20,sm(e*3)),t,{d:1,r:-.3,v:1.4,a:sm(e*8)*(1-sm((e-.8)/.2))}):0}
-  const A=lenganPeluk(k,.27,t),Q=A5.duduk_(t,1,{rh:A.ra[1],lh:A.la[1],ht:lerp(.0,.09,h)+.02*Math.sin(t*.9)*h,hy:.012*h,ex:-.01*h});Q.ra=A.ra;Q.la=A.la;Q.tr={tanpa:1};Q.tl={tanpa:1};const g0=pr(C,0,0,2.3);disc(o,'rgba(40,14,60,.35)',g0.x,g0.y,g0.s*.26,g0.s*.06);
-  tokoh(o,C,0,0,2.72,Q,t,{...T.TK,mouth:kf(t,[[803,.7],[804.2,.3],[805.2,.9]]),blink:Math.max(kedip(t),sj(t,803.9,804.35)),tears:.35,aura:.22+.2*h,auraC:[255,206,160],dim:0,hati:.10*h+.42*d,hs:1+.12*d,rims:[[-.7,-1.3,[255,206,150],.6,1.0],[0,-1.0,[255,190,170],.12*h+.3*d,.5]],shade:[[190,110,140],.07],lagi:q=>peluklah(q,A)});
+  // both arms wrap around the body, each hand on the opposite upper arm; the shoulders rise a little, the head leans to one side
+  const ck=sm(cl(k*2-1)),fi=goyangP(t,ck),HP=[0,-.53],tb=(x,y)=>[HP[0]+x*Math.cos(fi)-y*Math.sin(fi),HP[1]+x*Math.sin(fi)+y*Math.cos(fi)],nap=.006*Math.sin(t*1.75),NK=tb(0,-.640-nap),KP=tb(.030*ck,-.852+.014*ck-nap*1.4),Q=pose({hip:HP,neck:NK,head:KP,ht:fi+.15*ck+.012*Math.sin(t*.9),ex:-.006*ck,rl:[[.1,-.5],[.09,-.02]],ll:[[-.1,-.5],[-.09,-.02]]});Q.tanpaLengan=1;const g0=pr(C,0,0,2.3);disc(o,'rgba(40,14,60,.35)',g0.x,g0.y,g0.s*.26,g0.s*.06);
   for(const[a,m]of[[DETAK,1],[DETAK+.30,.6]]){const u=lin(t,a,a+1.0);if(u<=0||u>=1)continue;o.save();o.translate(c.x,c.y);o.strokeStyle=rgb([255,190,200],.75*m*(1-u));o.lineWidth=c.s*.030*(1-u)+1;const s=c.s*(.25+1.5*ease(u));o.beginPath();for(let i=0;i<=50;i++){const w=i/50*TAU,x=.0625*16*Math.sin(w)**3*s,y=-.0625*(13*Math.cos(w)-5*Math.cos(2*w)-2*Math.cos(3*w)-Math.cos(4*w))*s;o[i?'lineTo':'moveTo'](x,y)}o.stroke();o.restore()}
+  tokoh(o,C,0,0,2.72,Q,t,{...T.TK,mouth:kf(t,[[803,.7],[804.2,.3],[805.2,.9]]),blink:Math.max(kedip(t),sj(t,803.9,804.35)),tears:.35,aura:.22+.2*h,auraC:[255,206,160],dim:0,hati:.10*h+.42*d,hs:1+.12*d,rims:[[-.7,-1.3,[255,206,150],.6,1.0],[0,-1.0,[255,190,170],.12*h+.3*d,.5]],shade:[[190,110,140],.07],lagi:q=>PL.pelukDiri(q,NK,fi,k,t)});
   for(let i=0;i<34;i++){const a=PELUK+.9*sR(i,8701),q=lin(t,a,a+1.6);if(q<=0||q>=1)continue;const w=sR(i,8702)*TAU,r=c.s*lerp(.25,1.1,ease(q));P.titik(o,c.x+r*Math.cos(w),c.y+r*.8*Math.sin(w)-c.s*.25*q,2.6,[255,226,180],Math.sin(Math.PI*q))}
   I.debu(o,t,50,[255,226,190],.7);bokeh(o,t,10,[[255,206,140],[255,170,170],[210,180,255]],.55,321,14,30,110);return{x:c.x,y:c.y-c.s*.02,s:c.s}}
 // ---------- inside the heart: the child holds on to the arms ----------
-const NAIK=807.35,GG={j:[[.16,.22,.10],[.18,.24,.12],[.20,.27,.13],[.24,.32,.15]],s:.045,t:[.30,.10,.12,.10,.35]};
-function dalam(o,t){const u=lin(t,806.0,810.4),d=.5+.5*Math.sin((t-DETAK)*TAU/1.1-1),k=ej(t,806.7,NAIK+.25),s=lerp(385,430,ease(u)),x=CX+lerp(30,-26,u),y=lerp(500,480,u)+5*Math.sin(t*.9);A48.RONGGA(o,t,1,3-6*u);for(let i=0;i<5;i++)sinar(o,x+(i-2)*340,-160,Math.PI/2+(2-i)*.16+.03*Math.sin(t*.5+i),1500,30,170,[255,200,150],.13);bokeh(o,t,9,[[255,190,140],[255,150,190]],.5,57,8,30,120);
-  A48.hatiIkat(o,x,y,s,t,{anak:0});
-  // the child, held from outside
-  const S=s*.80,yc=y+s*1.16,ny=.04*sj(t,NAIK,NAIK+.6),A={ra:[lp([.24,-1.06],[.285,-1.17],k),lp([.42,-1.32],[.36,-.93],k)],la:[lp([-.24,-1.06],[-.285,-1.18],k),lp([-.42,-1.32],[-.37,-.95],k)]},Q=pose({hip:[0,-.80],neck:[0,-1.40+ny*.4],head:[.0+.03*k,-1.66+ny],ht:.14*k+.02*Math.sin(t*1.1),ra:A.ra,la:A.la,rl:[[.08,-.4],[.075,-.02]],ll:[[-.08,-.4],[-.075,-.02]],tr:{tanpa:1},tl:{tanpa:1}});
-  o.save();o.beginPath();o.rect(0,0,W,y+s*.70);o.clip();o.translate(x,yc);o.scale(S,S);glow(o,0,-1.15,.95,[255,226,190],.40);L.me6(o,Q,t,{dim:0,mouth:lerp(.5,1,k),blink:Math.max(kedip(t),sj(t,NAIK-.2,NAIK+.2)),hz:1.2,noheart:0});o.restore();
-  // two large arms fold over the heart; hands rest on it
-  const nf=6*Math.sin(t*1.5),mk=ej(t,805.9,807.0),wn=AN.PUTIH,ax=x,ay=y+s*.64;for(const e of[-1,1]){const X=ax-e*s*.40,Y=ay+(e<0?16:-30)+nf+(1-mk)*260;AN.tangan(o,X+(1-mk)*e*420,Y,205,-e*1.24,GG,{cermin:e<0,lengan:{ke:[X+e*1120,Y+520],w1:.36},bay:{a:.34*mk,r:.10,x:.02,y:.09},rims:[[0,-1.2,[255,206,170],.55,1.8]]})}
-  // small arms lie over the big ones
-  if(k>.02){o.save();o.translate(x,yc);o.scale(S,S);o.globalAlpha=1;L.lenganMuka(o,A.ra,1,{pose:AN.campur('santai','pegang',k*.6),u:1.1});L.lenganMuka(o,A.la,-1,{pose:AN.campur('santai','pegang',k*.6),u:1.1});o.restore()}
-  const hg=ada(t,NAIK,NAIK+.4,.3,1.6);glow(o,x,y,s*2.3,[255,190,130],.30*hg+.10*d);for(let i=0;i<46;i++){const a=NAIK+1.6*sR(i,8711),q=lin(t,a,a+1.5);if(q<=0||q>=1)continue;const w=sR(i,8712)*TAU;P.titik(o,x+s*lerp(.5,2.2,ease(q))*Math.cos(w),y+s*lerp(.4,1.5,ease(q))*Math.sin(w)-60*q,3,[255,230,180],Math.sin(Math.PI*q))}
+const NAIK=807.35,GK={j:[[.52,.86,.44],[.56,.92,.48],[.62,.96,.50],[.70,.98,.50]],s:.26,t:[.60,.28,.24,.28,.35]};
+function dalam(o,t){const u=lin(t,806.0,810.4),d=.5+.5*Math.sin((t-DETAK)*TAU/1.1-1),k=ej(t,806.75,NAIK+.35),tp=ej(t,805.60,806.95),s=lerp(478,522,ease(u)),x=CX+lerp(16,-14,u),y=lerp(492,474,u)+4*Math.sin(t*.9);A48.RONGGA(o,t,1,3-6*u);for(let i=0;i<5;i++)sinar(o,x+(i-2)*340,-160,Math.PI/2+(2-i)*.16+.03*Math.sin(t*.5+i),1500,30,170,[255,200,150],.13);bokeh(o,t,9,[[255,190,140],[255,150,190]],.5,57,8,30,120);
+  A48.hatiIkat(o,x,y,s,t,{anak:0});glow(o,x,y-s*.05,s*1.05,[255,214,190],.34);const hg=ada(t,NAIK,NAIK+.4,.3,1.6);glow(o,x,y,s*1.7,[255,190,130],.24*hg+.07*d);
+  // both of them on their own layer: they rock together, slowly, around the place where they sit
+  const V=I.kanvas('dekap57'),g=V.g,fi=goyangP(t,1)*.9,nf=.5+.5*Math.sin(t*1.75),Z=lerp(1.0,1.07,ease(u)),B=620*Z,K_=352*Z,bx=x,by=y+s*.80,R_=(a,b)=>[bx+a*Math.cos(fi)-b*Math.sin(fi),by+a*Math.sin(fi)+b*Math.cos(fi)];
+  // the big one behind: it is the character itself, the same arms as before; its cheek rests on the child's head
+  const N0=R_(-6*Z,-404*Z-3*nf),NB=[N0[0],N0[1]],tunduk=ej(t,806.5,807.7),Pb=pose({hip:[0,0],neck:[0,-.655],head:[-.030-.020*tunduk,-.868+.022*tunduk],ht:-.10-.10*tunduk,ex:.006,rl:[[.03,.3],[.03,.6]],ll:[[-.03,.3],[-.03,.6]]});Pb.tanpaLengan=1;g.save();g.translate(N0[0],N0[1]);g.rotate(fi);g.scale(B,B);g.translate(0,.655);L.me6(g,Pb,t,{dim:0,mouth:.9,blink:1,noheart:1});g.restore();
+  // it stands behind: a little rosier and darker than the child
+  const teduh=(c,al)=>{g.save();g.globalCompositeOperation='source-atop';g.fillStyle=rgb(c,al);g.fillRect(0,0,W,H);g.restore()};teduh([236,170,206],.20);
+  // arms: k 0 open, 1 closed around the child
+  const pb=(a,b)=>{const q=[a*B,b*B];return[NB[0]+q[0]*Math.cos(fi)-q[1]*Math.sin(fi),NB[1]+q[0]*Math.sin(fi)+q[1]*Math.cos(fi)]},bk=(a,b)=>PL.q3(a,PL.lp(a,b,.5).map((v,i)=>v+[0,.16][i]),b,tp),kn={S:[.072,.060],E:bk([.395,.215],[.252,.352]),W:bk([.560,.040],[.018,.366-.004*nf])},kr={S:[-.072,.060],E:bk([-.395,.205],[-.250,.384]),W:bk([-.560,.030],[-.014,.450-.004*nf])},rr=[.045*B,.044*B,.034*B],uB=.128*B,WB={c0:[253,241,247],c1:[230,220,243]},HB_={c0:[253,242,248],c1:[240,231,247],c2:[247,237,247]};PL.bahu(g,(a,b)=>Array.isArray(a)?pb(...a):pb(a,b),{kn,kr},.045,'#fbeef5');
+  const lk=(a,m,tahap)=>{const S1=pb(...a.S),E1=pb(...a.E),W1=pb(...a.W),J=PL.alur(S1,E1,W1,rr,.34),an=Math.atan2(W1[1]-E1[1],W1[0]-E1[0]);if(tahap===1){PL.tabung(g,J,{bay:.8,w:WB});return}PL.tabung(g,J.slice(16),{ys:J.map(p=>p.y),bay:1,lipat:0,mulus:1,w:WB});PL.tanganP(g,W1[0]-Math.cos(an)*uB*.05,W1[1]-Math.sin(an)*uB*.05,an+m*lerp(0,.10,tp),uB,AN.campur(PL.LEPAS,GK,tp),m,{bay:tp,warna:HB_})};
+  lk(kr,-1,1);lk(kn,1,1);
+  // the child sits in front, leans back and lets its head sink against the arm
+  const reb=k,Nc=R_(2*Z,-262*Z-2*nf),Pc=pose({hip:[0,-.80],neck:[0,-1.40],head:[.052*reb,-1.655+.022*reb],ht:.05+.20*reb+.012*Math.sin(t*1.1),rl:[[.08,-.4],[.075,-.02]],ll:[[-.08,-.4],[-.075,-.02]]});Pc.tanpaLengan=1;const T0=[Nc[0],Nc[1]];
+  {const c=Nc,rx=K_*.24;g.save();g.globalCompositeOperation='source-atop';g.filter=`blur(${22*Z}px)`;g.fillStyle='rgba(120,110,190,.36)';g.beginPath();g.arc(c[0]+K_*.05*reb,c[1]-K_*.235,K_*.205,0,TAU);g.fill();g.restore()}
+  g.save();g.translate(T0[0],T0[1]);g.rotate(fi);g.scale(K_,K_);g.translate(0,1.40);L.me6(g,Pc,t,{dim:0,mouth:lerp(.5,1,k),blink:Math.max(kedip(t),sj(t,NAIK-.35,NAIK+.05))});g.restore();
+  const pc=(a,b)=>{const q=[a*K_,b*K_];return[T0[0]+q[0]*Math.cos(fi)-q[1]*Math.sin(fi),T0[1]+q[0]*Math.sin(fi)+q[1]*Math.cos(fi)]},rc=[.036*K_,.031*K_,.027*K_];
+  // small arms, then the big ones over them, then the small hands on top: the child holds on
+  const ak=(m,tahap)=>{const S1=pc(m*.062,.062),E1=pc(m*lerp(.165,.150,k),lerp(.335,.355,k)),W1=pc(m*lerp(.080,.075,k),lerp(.215,.250,k)),J=PL.alur(S1,E1,W1,rc,.34),an=Math.atan2(W1[1]-E1[1],W1[0]-E1[0]);if(tahap===1)PL.tabung(g,J,{bay:.8});return{J,W1,an}};
+  ak(-1,1);ak(1,1);lk(kr,-1,2);lk(kn,1,2);
+  for(const m of[-1,1]){const w=pc(m*lerp(.080,.100,k),lerp(.215,.205,k)),uu=.098*K_,a0=-.95,a1=-.62;PL.tanganP(g,w[0],w[1],m>0?Math.PI-lerp(a0,a1,k)+fi:lerp(a0,a1,k)+fi,uu,AN.campur(PL.LEPAS,PL.RANGKUL,k),m,{bay:k})}
+  // light of the heart on both; the lower edge melts into the glow
+  g.save();g.globalCompositeOperation='source-atop';for(const[a,b,r_,c,al]of[[x-s*.55,y-s*.75,s*1.0,[255,206,176],.26],[x+s*.7,y+s*.1,s*.8,[255,170,190],.26]]){const G=g.createRadialGradient(a,b,0,a,b,r_);G.addColorStop(0,rgb(c,al));G.addColorStop(1,rgb(c,0));g.fillStyle=G;g.fillRect(0,0,W,H)}g.globalCompositeOperation='destination-in';const M_=g.createLinearGradient(0,by-78*Z,0,by+46*Z);M_.addColorStop(0,'rgba(0,0,0,1)');M_.addColorStop(1,'rgba(0,0,0,0)');g.fillStyle=M_;g.fillRect(0,0,W,H);g.restore();
+  I.kaburKan(o,V.c,20,.16,'lighter');o.drawImage(V.c,0,0);
+  for(let i=0;i<46;i++){const a=NAIK+1.6*sR(i,8711),q=lin(t,a,a+1.5);if(q<=0||q>=1)continue;const w=sR(i,8712)*TAU;P.titik(o,x+s*lerp(.8,2.0,ease(q))*Math.cos(w),y+s*lerp(.7,1.3,ease(q))*Math.sin(w)-60*q,3,[255,230,180],Math.sin(Math.PI*q))}
   I.debu(o,t,50,[255,226,200],.8);return{x,y}}
 // ---------- never really alone ----------
 const HADIR=[]; // who stands behind: x, z, kind
@@ -52,8 +67,8 @@ function semua(o,t){const u=lin(t,...KC),e=sm(u),an=lerp(.62,-.50,e),r=lerp(3.3,
   if(y1>0){const sG=pr(C,0,0,2.4).s;h_.save();h_.globalCompositeOperation='destination-in';const G=h_.createLinearGradient(0,y0-sG*.62,0,y1+2);G.addColorStop(0,'rgba(0,0,0,1)');G.addColorStop(1,'rgba(0,0,0,.10)');h_.fillStyle=G;h_.fillRect(0,0,W,H);h_.restore();I.kaburKan(o,V.c,14,.55,'lighter');o.save();o.globalAlpha=.90;o.drawImage(V.c,0,0);o.restore();for(const q of titikB)P.titik(o,q[0],q[1],2.6,[255,240,200],q[2])}
   // ring of light on the water, the character, its reflection
   const g0=pr(C,0,0,0),el=Math.max(.1,Math.abs(C.y/g0.D)),d=.5+.5*Math.sin((t-DETAK)*TAU/1.1-1);for(let i=0;i<3;i++){const q=((t*.35+i/3)%1);o.strokeStyle=rgb([255,216,160],.45*(1-q));o.lineWidth=g0.s*.02*(1-q)+1;o.beginPath();o.ellipse(g0.x,g0.y,g0.s*(.3+2.4*q),g0.s*(.3+2.4*q)*el,0,0,TAU);o.stroke()}glow(o,g0.x,g0.y,g0.s*1.2,[255,206,150],.5,g0.s*.34);
-  const A=lenganPeluk(1,0,t),Q=pose({hip:[0,-.80],neck:[0,-1.455-.004*Math.sin(t*1.6)],head:[.0,-1.672],ht:.09+.02*Math.sin(t*.9),ex:-.05*Math.sin(an),ra:A.ra,la:A.la,rl:[[.062,-.41],[.085,-.02]],ll:[[-.062,-.41],[-.085,-.02]],tr:{tanpa:1},tl:{tanpa:1}});
-  const kw={...T.TK,mouth:.9,blink:lerp(1,Math.max(kedip(t),0),sj(t,813.2,813.7)),tears:.2,aura:.30,auraC:[255,214,170],dim:0,hati:.10+.18*d,rims:[[0,-2,[255,226,180],.5,.8],[Math.sign(an)*-.6,-1.0,[255,190,140],.55,.9]],shade:[[190,110,150],.06],lagi:q=>peluklah(q,A)};
+  const fi=goyangP(t,1),nap=.006*Math.sin(t*1.75),HP=[0,-.80],tb=(x,y)=>[HP[0]+x*Math.cos(fi)-y*Math.sin(fi),HP[1]+x*Math.sin(fi)+y*Math.cos(fi)],NK=tb(0,-.650-nap),KP=tb(.030,-.858-nap*1.4),Q=pose({hip:HP,neck:NK,head:KP,ht:fi+.14+.012*Math.sin(t*.9),ex:-.05*Math.sin(an),rl:[[.062,-.41],[.085,-.02]],ll:[[-.062,-.41],[-.085,-.02]]});Q.tanpaLengan=1;
+  const kw={...T.TK,mouth:.9,blink:lerp(1,Math.max(kedip(t),0),sj(t,813.2,813.7)),tears:.2,aura:.30,auraC:[255,214,170],dim:0,hati:.10+.18*d,rims:[[0,-2,[255,226,180],.5,.8],[Math.sign(an)*-.6,-1.0,[255,190,140],.55,.9]],shade:[[190,110,150],.06],lagi:q=>PL.pelukDiri(q,NK,fi,1,t)};
   o.save();o.globalAlpha=.30;o.translate(0,2*g0.y);o.scale(1,-1);tokoh(o,C,0,0,0,Q,t,{...kw,aura:0,hati:0});o.restore();tokoh(o,C,0,0,0,Q,t,kw);
   // the child waves from inside: a tiny light next to the heart
   const hp=pr(C,.02,1.14,0);glow(o,hp.x,hp.y,hp.s*.34,[255,226,190],.16+.14*d);
@@ -61,4 +76,6 @@ function semua(o,t){const u=lin(t,...KC),e=sm(u),an=lerp(.62,-.50,e),r=lerp(3.3,
 const S=[{a:0,f:A56.baca},{a:803.42,d:.42,f:peluk},{a:806.45,d:.5,f:dalam,p:T.iris(q=>q.x,q=>q.y),c:[255,190,200]},{a:810.15,d:.6,f:semua}];
 function gambar(o,t){return T.urut(o,t,S,'tr57')}
 function frame(t,o){o.save();gambar(o,t);o.restore();T.selesai(o,t,{b:.16,k:.24})}
-module.exports={frame,gambar,semua,lenganPeluk,peluklah};
+// the same self-hug, sitting, for the window in the city (scene 58)
+function pelukDuduk(t,HP=[0,-.53]){const fi=goyangP(t,1),nap=.006*Math.sin(t*1.75),tb=(x,y)=>[HP[0]+x*Math.cos(fi)-y*Math.sin(fi),HP[1]+x*Math.sin(fi)+y*Math.cos(fi)],NK=tb(0,-.640-nap),KP=tb(.030,-.838-nap*1.4),Q=pose({hip:HP,neck:NK,head:KP,ht:fi+.15+.012*Math.sin(t*.9),ex:.03,rl:[[.1,-.5],[.09,-.02]],ll:[[-.1,-.5],[-.09,-.02]]});Q.tanpaLengan=1;return{Q,lagi:q=>PL.pelukDiri(q,NK,fi,1,t)}}
+module.exports={frame,gambar,semua,pelukDuduk};

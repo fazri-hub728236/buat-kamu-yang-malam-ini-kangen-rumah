@@ -266,9 +266,70 @@ Puncak perasaan seluruh video. Aturan tambahan: tidak ada bingkai yang sama dua 
 - **Aksi**: percik cahaya yang sama dari Bagian 1 duduk di sebelahnya; berdua melihat ke cakrawala; 667.60 segaris biru fajar.
 - **Transisi**: bingkai bersih untuk 05.00.
 
-## Garis besar bagian berikutnya
+## BAB 6: 05.00
 
-| Bagian | Waktu | Jam | Isi | Yang harus tetap nyambung |
-|---|---|---|---|---|
-| Bab 6 | 670-749 | 05.00 | Langit mulai biru, demam turun. Jujur lewat pesan. Menangis. Buat yang pesannya tidak akan dibalas: nyalakan lampu di kamar sendiri. | Kontak bernama hati dari adegan 11 |
-| Penutup | 753-822 | Fajar | Pertanyaan pembuka dijawab: kalimatnya saja yang berubah. Peluk diri. Nyalakan satu lampu, buat kamu. | Gelang cahaya dari adegan 2, kota dari adegan 1 |
+Warnanya bergerak satu arah: biru tua, ungu, merah muda, emas, lalu malam yang hangat. Semua tangan, kaki, dan langkah memakai `anatomi.js`.
+
+### 47. Garis fajar (670.0-683.0)
+- **Lapisan**: tirai; jendela; kabut; atap yang beruap sehabis hujan; pedagang pagi; kereta dengan jendela menyala; burung; langit yang berubah.
+- **Kamera**: melanjutkan gambar terakhir Bagian 3 tanpa potongan, lalu masuk ke garis cahaya di bawah tirai (671.95).
+- **Efek besar**: demam keluar dari badan sebagai percik merah kecil dan berubah jadi debu pagi (674.55).
+- **Aksi**: ayam jauh 673.6; duduk dan mengambil HP 676.6; "Nggak hapus apa-apa": tombol hapus ditutup pelan oleh jempol.
+
+### 48. Empat kalimat jujur (683.0-692.3)
+- **Lapisan**: layar HP; huruf; benang cahaya di sekeliling hati; hati; debu emas; jendela.
+- **Aksi**: mengetik 683.0-690.6. Tiap kalimat memutus satu benang yang mengikat hati. "Aku kangen." menyala sendirian.
+- **Efek besar**: 691.20 pesannya terangkat dari layar jadi burung besar dari cahaya emas, mengitari kamar, lalu keluar jendela.
+
+### 49. "Iya. Kami tahu." (692.3-705.3)
+- **Lapisan**: burung; kota; sungai; sawah; atap; teras; tangan; lampu.
+- **Kamera**: balasan 692.40 dari dekat, terbang di belakang burung (694.95), mendarat di teras (696.35).
+- **Aksi**: beberapa tangan memegang satu HP bersama-sama; pesan kedua 697.80.
+- **Efek besar**: di pagi yang pucat, lampu teras itu masih menyala (702.05).
+
+### 50. Akhirnya menangis (705.3-714.1)
+- **Aksi**: air mata jatuh dan jadi hujan pagi yang halus dan emas; tanaman di ambang jendela membuka satu bunga; kucing bersandar di potnya (708.5).
+- **Efek besar**: dilihat dari luar, satu jendela bersinar di antara ribuan (711.35). Kameranya mundur pelan. Tidak ada yang buru-buru.
+
+### 51. Buat yang pesannya tidak akan dibalas (714.1-732.7)
+- **Lapisan**: HP dengan kontak yang isinya cuma hati, sama seperti di Bagian 1; surat dekat; surat jauh; kamar; jendela; gedung; bintang.
+- **Aksi**: menulis 719.4-727.5; surat-surat naik memenuhi kamar seperti salju yang jatuh terbalik.
+- **Efek besar**: 728.05 semuanya mengalir keluar jendela, jadi perahu kertas, burung, dan lentera, lalu masing-masing menyalakan satu bintang. Sosok dari cahaya bintang membuka tangannya. Tidak ada balasan, cuma cahaya.
+
+### 52. Dititipkan (732.7-753.3)
+- **Aksi**: berdiri dan berjalan 733.2, sakelar 737.3, kamar menyala.
+- **Efek besar 1**: "Dulu, ada seseorang" (739.75): satu tangan menyalakan lampu teras di banyak malam yang berbeda, dan anak di jalan tumbuh besar dalam cahayanya.
+- **Efek besar 2**: "Sekarang, dia titipkan lampu itu ke kamu" (747.7): dua pasang tangan bertemu melewati waktu dan menyerahkan satu nyala kecil. Detak jantung 748.80.
+
+## PENUTUP
+
+### 53. Terbang lagi, tapi fajar (753.3-766.0)
+- **Kamera**: jalur terbang yang sama dengan gambar pertama film ini, sekarang dalam cahaya pagi.
+- **Efek besar**: 757.90 gelang emas dari lapangan masa kecil menyapu seluruh kota; di jalan, orang-orang mengangkat kepala (760.35).
+- **Transisi**: satu gelang membuka jadi tiga, masing-masing menyimpan satu kenangan (763.3).
+
+### 54. Kalimatnya saja yang berubah (766.0-778.0)
+- **Aksi**: "Sudah makan?" 766.1 dari meja makan; "Jangan tidur malam-malam" 768.0 dari telepon; "Kalau sakit, bilang, ya" 770.2 dari ranjang sakit.
+- **Efek besar**: tiga gelang terbang bersama dan jadi pintu depan rumah masa kecil (772.45). "Pulang. Sudah malam." 775.0: gelang yang paling besar; tokoh dewasa dan anak yang dulu berdiri berdampingan.
+- **Tahan**: 777-778, diam.
+
+### 55. Telepon hari ini (778.0-791.0)
+- **Lapisan**: lima ruang yang terbuka seperti rumah boneka (mahasiswa, perawat, pekerja bangunan, penjaga toko, pengemudi); gedung; kota; matahari.
+- **Aksi**: lampu teras kecil menyala di dada tiap orang; satu per satu mengangkat HP-nya.
+- **Efek besar**: 787.35 benang cahaya berlari ke ratusan rumah di antara sawah.
+
+### 56. Tulis di sini (791.0-803.0)
+- **Lapisan**: teras atap; lampu gantung; kota malam; surat dekat; surat jauh; orang.
+- **Aksi**: tangan menulis dengan pensil (794.45), baris demi baris; surat dari segala arah berdatangan 795.50.
+- **Efek besar**: surat-surat itu berkumpul di sekeliling tokoh seperti orang banyak yang hangat; orang-orang duduk dan membaca bersama. Tulisannya sengaja tidak bisa dibaca.
+
+### 57. Peluk dirimu (803.0-815.0)
+- **Aksi**: memeluk diri sendiri 804.30; detak jantung 805.60 sebagai gelang berbentuk hati.
+- **Efek besar 1**: di dalam hati, anak yang dulu balas memeluk (806.45).
+- **Efek besar 2**: 50 lentera, bintang, surat, dan burung dari seluruh film berputar pelan (810.15); semua orang berdiri di belakangnya sebagai cahaya lembut.
+
+### 58. Satu lampu, buat kamu (815.0-843.33)
+- **Lapisan**: kamar yang sama tapi hangat (tanaman, foto, kucing, semangkuk makanan, seprai bersih); jendela; dinding gedung; kota; langit.
+- **Aksi**: tangan menarik tali lampu kecil 819.2, bentuknya sama persis dengan lampu teras; kunang-kunang memenuhi kamar 821.6.
+- **Kamera**: keluar dari jendela (823.75), mundur sampai seluruh kota kelihatan, dan jendela demi jendela menyalakan lampu kecilnya.
+- **Kartu akhir**: 829.0 "Peluk Pelan", hati merah muda, "@pelukpelan" di tengah; kiri dan kanan kosong untuk elemen layar akhir YouTube. Memudar ke hitam di 2,5 detik terakhir.

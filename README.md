@@ -12,7 +12,8 @@ Seluruh gambar dibuat dengan kode JavaScript (`@napi-rs/canvas`), tanpa aset gam
 | Pembuka + Bab 1 | 0.0-180.0 s | Selesai |
 | Bab 2 (21.00) + Bab 3 (23.00) | 180.0-423.33 s | Selesai |
 | Bab 4 (01.00) + Bab 5 (03.00) | 423.33-670.0 s | Selesai |
-| Bab 6 sampai Penutup | 670.0-843.33 s | Belum |
+| Bab 6 (05.00) + Penutup | 670.0-843.33 s | Selesai |
+| Teks, tanda air, penyatuan semua bagian | 0-843.33 s | Belum |
 
 ## Isi
 
@@ -21,8 +22,10 @@ Seluruh gambar dibuat dengan kode JavaScript (`@napi-rs/canvas`), tanpa aset gam
 | `Bagian 1 - Pembuka dan Bab 1.mp4` | Hasil akhir 1080p, detik 0-180 |
 | `Bagian 2 - Bab 2 dan 3.mp4` | Hasil akhir 1080p, detik 180-423,33 |
 | `Bagian 3 - Bab 4 dan 5.mp4` | Hasil akhir 1080p, detik 423,33-670 |
-| `Bagian 1 - Pratinjau 720p.mp4`, `Bagian 2 - Pratinjau 720p.mp4`, `Bagian 3 - Pratinjau 720p.mp4` | Pratinjau ringan |
+| `Bagian 4 - Bab 6 dan Penutup.mp4` | Hasil akhir 1080p, detik 670-843,33 |
+| `Bagian 1` sampai `Bagian 4 - Pratinjau 720p.mp4` | Pratinjau ringan |
 | `Cek Perbaikan.jpg` | Empat gambar cek perbaikan Bagian 2: laba-laba, semut, dapur, wajan |
+| `Cek Tangan dan Kaki.jpg` | Semua pose tangan, 8 langkah jalan biasa, dan 8 langkah berjinjit |
 | `Storyboard.md` | Lapisan, kamera, efek, dan transisi tiap adegan |
 | `Waktu Kejadian.txt` | Detik setiap aksi Bagian 1 yang perlu efek suara |
 | `Daftar Efek Suara.txt` | Efek suara yang sudah ada di audio, dan sumber rekamannya |
@@ -47,12 +50,16 @@ Seluruh gambar dibuat dengan kode JavaScript (`@napi-rs/canvas`), tanpa aset gam
 | `jauh.js` | Penerbangan kota, sungai, sawah, sampai rumah, dan cahaya yang menyusuri jalan |
 | `jamtua.js`, `kamarkecil.js`, `korsel.js` | Jam tua, kamar masa kecil, komidi putar usia |
 | `mejaatas.js`, `jalandepan.js` | Meja makan dari atas seperti jam, jalan depan rumah pada malam hari |
-| `adegan1.js` sampai `adegan46.js` | Satu berkas untuk tiap adegan |
+| `anatomi.js`, `cek-anatomi.js` | Kerangka tangan dan kaki untuk semua orang: ruas jari, jempol, tumit, langkah yang terkunci di lantai; dan lembar ceknya |
+| `pagi.js` | Langit fajar dan warna pagi untuk ruang yang biasanya malam |
+| `seribu.js` | Ribuan jendela kota, dilihat dari luar |
+| `surat.js`, `cincin.js` | Surat yang jadi perahu, burung, dan lentera; gelang emas dari sebuah suara |
+| `adegan1.js` sampai `adegan58.js` | Satu berkas untuk tiap adegan |
 | `urutan.js` | Urutan adegan dan detik selesainya |
 | `render.js` | Gambar contoh dan keluaran frame mentah |
-| `potong.js` | Render paralel per 90 frame, bisa dilanjutkan, melewati segmen yang tidak berubah |
-| `gabung.sh <1\|2\|3>` | Menyatukan segmen satu bagian dengan potongan audionya, lalu membuat pratinjau |
-| `pisah.sh <1\|2\|3>` | Memotong video jadi kembali ke segmen tanpa rugi, supaya revisi hanya merender yang berubah |
+| `potong.js` | Render paralel per 90 frame (dengan batas di awal tiap bagian), bisa dilanjutkan, melewati segmen yang tidak berubah |
+| `gabung.sh <1\|2\|3\|4>` | Menyatukan segmen satu bagian dengan potongan audionya, lalu membuat pratinjau |
+| `pisah.sh <1\|2\|3\|4>` | Memotong video jadi kembali ke segmen tanpa rugi, supaya revisi hanya merender yang berubah |
 
 ## Menjalankan
 
@@ -65,6 +72,7 @@ node render.js sheet contoh.jpg 4 560 10.4 24.5 81 172   # lembar gambar contoh
 node potong.js 0 5400 7 && bash gabung.sh 1               # Bagian 1, 7 proses
 node potong.js 5400 12700 7 && bash gabung.sh 2           # Bagian 2
 node potong.js 12700 20100 7 && bash gabung.sh 3          # Bagian 3
+node potong.js 20100 25300 7 && bash gabung.sh 4          # Bagian 4
 ```
 
 `Audio Final.wav` tidak ikut di repo ini karena ukurannya besar.
